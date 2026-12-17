@@ -1,0 +1,268 @@
+/*
+  app.css - all styling for Rig Book.
+
+  Design rules (from Meta's Ray-Ban Display docs):
+    - The display is ADDITIVE: black pixels are see-through, bright pixels
+      glow over the real world. So the background is pure black and only
+      text, lines and outlines are bright.
+    - Lay out from the real viewport, not a fixed 600 x 600, so the same page
+      also works on a phone and an iPad.
+    - Focus must be obvious by more than color: we use a thick outline plus
+      a lit background on the focused control.
+*/
+
+/* ---------- Colors in one place ---------- */
+:root {
+  --bg: #000;
+  --text: #ffffff;
+  --muted: #b8c4cc;
+  --accent: #4dfcff;     /* cyan: primary actions, headings */
+  --focus: #ffea00;      /* yellow: focus outline */
+  --warn: #ff9e3d;
+
+  /* Part colors (used by the SVG symbols) */
+  --braid: #ffd400;
+  --mono: #4dfcff;
+  --fluoro: #66ff99;
+  --wire: #e6e6e6;
+  --metal: #ffffff;
+  --lead: #c9d3dc;
+  --bead: #ff5c8a;
+  --hook: #ff9e3d;
+  --cord: #ffd9a0;
+  --jig: #ff5cf0;
+  --lure: #ff7b5c;
+  --light: #fff36b;
+  --knot: #ffffff;
+
+  /* Type scales with the screen: about 27px on the glasses (600 px),
+     20px minimum on phones, 34px maximum on a big iPad. */
+  font-size: clamp(20px, 4.5vmin, 34px);
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+html, body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.3;
+}
+
+body {
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+/* ---------- Top bar ---------- */
+.topbar {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.4rem 0.6rem;
+  border-bottom: 2px solid #333;
+}
+.title {
+  margin: 0;
+  font-size: 1.15rem;
+  color: var(--accent);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-width: 0;
+}
+
+main {
+  padding: 0.6rem;
+  outline: none;
+}
+
+h2 { font-size: 1.1rem; color: var(--accent); margin: 0.8rem 0 0.4rem; }
+
+a { color: var(--accent); }
+
+/* ---------- Buttons and button-like links ---------- */
+.btn, .back, .rig-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.3em;
+  padding: 0.3em 0.8em;
+  border: 3px solid var(--muted);
+  border-radius: 0.5em;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}
+.back { min-height: 2em; padding: 0.2em 0.6em; flex: none; }
+.btn.primary { border-color: var(--accent); color: var(--accent); }
+.btn:disabled { opacity: 0.35; cursor: default; }
+
+/* Focus: thick yellow outline + lit background, so it is never color alone. */
+a:focus-visible, button:focus-visible, input:focus-visible, .check:focus-within {
+  outline: 5px solid var(--focus);
+  outline-offset: 3px;
+  background: #262626;
+}
+/* Some browsers only fire :focus (not :focus-visible) for arrow-key focus. */
+a:focus, button:focus { outline: 5px solid var(--focus); outline-offset: 3px; background: #262626; }
+
+/* ---------- Home ---------- */
+.rig-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.5rem; }
+.rig-link {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+  text-align: left;
+}
+.rig-name { font-size: 1.05rem; }
+.rig-sub { font-weight: 400; color: var(--muted); font-size: 0.85rem; }
+.home-foot { margin-top: 1.2rem; }
+.small-link { font-size: 0.9rem; }
+.status { color: var(--muted); font-size: 0.85rem; }
+
+/* ---------- Diagrams ---------- */
+.rig-svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+/* Shared SVG look: rounded, fairly thick lines in the part's color. */
+.rig-svg * {
+  stroke: currentColor;
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  fill: none;
+}
+.rig-svg .thick { stroke-width: 4.5; }
+.rig-svg .solid { fill: currentColor; }
+.rig-svg .dim { fill: currentColor; fill-opacity: 0.25; }
+.rig-svg .nofill { fill: none; }
+.rig-svg .ghost { opacity: 0.22; }
+.rig-svg text { stroke: none; fill: currentColor; font-family: inherit; font-weight: 700; }
+.rig-svg .num-text { font-size: 22px; color: var(--text); }
+.rig-svg .num-text.small { font-size: 18px; }
+.rig-svg .sym-q { font-size: 22px; color: var(--metal); }
+
+.c-braid { color: var(--braid); }
+.c-mono { color: var(--mono); }
+.c-fluoro { color: var(--fluoro); }
+.c-wire { color: var(--wire); }
+.c-metal { color: var(--metal); }
+.c-lead { color: var(--lead); }
+.c-bead { color: var(--bead); }
+.c-hook { color: var(--hook); }
+.c-cord { color: var(--cord); stroke-dasharray: 4 4; }
+.c-jig { color: var(--jig); }
+.c-lure { color: var(--lure); }
+.c-light { color: var(--light); }
+.c-knot { color: var(--knot); }
+.c-num { color: var(--muted); }
+.rig-svg .c-black { color: #000; stroke: #000; }
+
+/* ---------- Overview ---------- */
+.overview {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: 0.8rem;
+  align-items: start;
+}
+.overview-art {
+  /* Whole rig fits on one screen beside the list. */
+  height: calc(100dvh - 4.5rem);
+  max-height: 900px;
+}
+.summary { margin: 0 0 0.6rem; color: var(--muted); }
+.actions { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.6rem; }
+.part-list, .branch-list { list-style: none; margin: 0; padding: 0; }
+.part-list li { display: grid; grid-template-columns: 2.2em minmax(0, 1fr); padding: 0.25rem 0; }
+.part-list > li { border-bottom: 1px solid #222; }
+.part-list .branch-list { grid-column: 2; }
+
+.pnum {
+  font-weight: 700;
+  color: var(--accent);
+}
+.notset { color: var(--warn); font-style: italic; }
+.warning { border: 2px solid var(--warn); color: var(--warn); padding: 0.5rem; margin-top: 0.8rem; border-radius: 0.4rem; }
+.origin, .sources { color: var(--muted); font-size: 0.85rem; margin-top: 1rem; }
+.sources ul { padding-left: 1.1rem; }
+
+/* ---------- Rig card (one section per screen) ---------- */
+.step {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  grid-template-rows: minmax(0, 1fr) auto;
+  grid-template-areas: "art info" "nav nav";
+  gap: 0.6rem;
+  /* Fill the screen under the top bar. If a part has long notes the whole
+     page scrolls (one scroll area, as Meta recommends), and moving to
+     Next scrolls it back into view. */
+  min-height: calc(100dvh - 4.2rem);
+}
+.step-art { grid-area: art; height: calc(100dvh - 8.4rem); min-height: 8rem; }
+.step-info { grid-area: info; min-width: 0; }
+.step-nav { grid-area: nav; display: flex; gap: 0.6rem; }
+.step-nav .btn { flex: 1; font-size: 1.1rem; }
+.counter { margin: 0; color: var(--muted); font-size: 0.85rem; }
+.part-name { margin: 0.1rem 0 0; font-size: 1.4rem; color: var(--text); }
+.part-type { margin: 0 0 0.4rem; color: var(--muted); font-size: 0.85rem; }
+.field { margin: 0.25rem 0; font-size: 1.1rem; }
+.field-name { color: var(--muted); font-size: 0.8rem; display: block; }
+.field.join { color: var(--accent); }
+.note { color: var(--muted); font-size: 0.9rem; margin: 0.3rem 0; }
+.branch ul { margin: 0.2rem 0; padding-left: 1.1rem; }
+.via { display: block; color: var(--muted); font-size: 0.85rem; }
+
+/* ---------- Parts list ---------- */
+.bag-list, .knot-list { list-style: none; margin: 0; padding: 0; }
+.bag-list li { margin-bottom: 0.4rem; }
+.check {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.4rem 0.5rem;
+  border: 2px solid #333;
+  border-radius: 0.4rem;
+}
+.check input { width: 1.4em; height: 1.4em; flex: none; accent-color: var(--accent); }
+.check input:checked + span { opacity: 0.45; text-decoration: line-through; }
+.bag-detail { display: block; color: var(--muted); font-size: 0.9rem; }
+.knot-list li { padding: 0.2rem 0; border-bottom: 1px solid #222; }
+
+/* ---------- Symbol test page ---------- */
+.symbol-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(7rem, 1fr));
+  gap: 0.6rem;
+}
+.symbol-grid li {
+  border: 2px solid #333;
+  border-radius: 0.4rem;
+  padding: 0.3rem;
+  text-align: center;
+  font-size: 0.8rem;
+}
+.symbol-svg { height: 6rem; }
+
+/* ---------- Narrow screens (phone portrait): stack things ---------- */
+@media (max-width: 520px) and (orientation: portrait) {
+  .overview { grid-template-columns: 1fr; }
+  .overview-art { height: 55vh; }
+  .step {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr auto;
+    grid-template-areas: "art" "info" "nav";
+  }
+  .step-art { height: 40vh; }
+}

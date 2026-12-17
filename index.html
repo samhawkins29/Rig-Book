@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!--
+    Lay out from the device's real screen width. Meta's docs ask for this exact
+    viewport and say not to block zoom (no user-scalable=no).
+  -->
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=2,shrink-to-fit=no">
+  <meta name="theme-color" content="#000000">
+  <!-- Marks the page as built for Meta Ray-Ban Display (mentioned in Meta's build overview). -->
+  <meta name="mrbd-web-app-capable" content="yes">
+  <meta name="description" content="Hands-free fishing rig diagrams for Meta Ray-Ban Display, phone and iPad.">
+  <title>Rig Book</title>
+
+  <!-- Lets a phone or iPad "Add to Home Screen" and open it full screen. -->
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <!--
+    The whole app is one page. js/app.js reads the address (the part after #)
+    and draws the matching screen into <main>. Think of each screen as a View
+    that gets rebuilt when the route changes.
+  -->
+  <header class="topbar" id="topbar">
+    <!-- Shown on every screen except Home. Calls the browser's own Back. -->
+    <button type="button" class="back" id="back-button" hidden>&#8592; Back</button>
+    <h1 class="title" id="screen-title">Rig Book</h1>
+  </header>
+
+  <main id="app" tabindex="-1">
+    <p class="status">Loading rigs&hellip;</p>
+  </main>
+
+  <!--
+    Plain script files, loaded in order. No build step and no framework.
+    "defer" means they run after the page HTML has been read.
+  -->
+  <script src="js/symbols.js" defer></script>
+  <script src="js/diagram.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

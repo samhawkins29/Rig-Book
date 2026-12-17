@@ -1,0 +1,18 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor and IDE folders
+.vscode/
+.idea/
+*.swp
+*~
+
+# Logs and local tooling (in case a local server or tool is added later)
+*.log
+node_modules/
+
+# Local secrets, never commit these
+.env
+.env.*
