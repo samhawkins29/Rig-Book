@@ -8,6 +8,8 @@
     #/rig/<id>/step/<n>    Rig card: section n of the rig (1 = top)
     #/rig/<id>/parts       Parts list: what to pull from the tackle bag
     #/symbols              Test page showing every part symbol
+    #/knots                All knot and crimp guides
+    #/knot/<id>/step/<n>   Knot guide: step n of how to tie it (see knots.js)
 
   NAVIGATION AND BACK
     - Moving between screens uses ordinary links (<a href="#/...">). The
@@ -50,6 +52,7 @@
   let depth = 0;            // how many Rig Book screens are behind this one
   let lastRigId = null;     // so Home can put focus back on the rig you came from
   let focusAfterRender = null; // id of the control to focus after the next draw
+  let knotReturnHash = null; // rig screen that opened a knot guide (refocus its button on Back)
 
   /* ------------------------------------------------------------------ */
   /* Small helpers                                                       */
@@ -71,6 +74,14 @@
   function connectionText(c) {
     if (!c) return '<span class="notset">Not set</span>';
     return val(c.name);
+  }
+
+  // A "How to tie" link for a connection, or '' if no guide fits it.
+  // It is an ordinary link, so Back returns to this exact rig screen.
+  function knotLink(c, upper, lower, id) {
+    const k = RigKnots.forConnection(c, upper, lower);
+    if (!k) return '';
+    return `<a class="btn knot-btn"${id ? ` id="${id}"` : ''} href="#/knot/${encodeURIComponent(k.id)}/step/1">How to tie: ${esc(k.name)}</a>`;
   }
 
   function findRig(id) {
@@ -165,6 +176,7 @@
       html += '</ul></section>';
     });
     html += `<footer class="home-foot">
+               <a class="btn" id="knots-link" href="#/knots">Knot guides</a>
                <a class="small-link" href="#/symbols">Part symbols</a>
                <p class="status" id="offline-status"></p>
              </footer>`;
@@ -251,6 +263,7 @@
     } else {
       const c = rig.connections[i - 1];
       joinHtml = `<div class="field join"><span class="field-name">Joined above with</span> ${connectionText(c)}</div>`;
+      joinHtml += knotLink(c, rig.parts[i - 1], p, 'knot-btn');
       if (c && c.notes) joinHtml += `<p class="note">${esc(c.notes)}</p>`;
     }
 
@@ -260,8 +273,10 @@
       branchHtml = '<div class="branch"><div class="field-name">Branch</div><ul>';
       p.branch.parts.forEach((bp, j) => {
         const c = (p.branch.connections || [])[j];
+        const prev = j === 0 ? p : p.branch.parts[j - 1];
         branchHtml += `<li>${shortLabel(bp)}
-                       <span class="via">with ${connectionText(c)}</span></li>`;
+                       <span class="via">with ${connectionText(c)}</span>
+                       ${knotLink(c, prev, bp, '')}</li>`;
       });
       branchHtml += '</ul></div>';
     }
@@ -303,6 +318,10 @@
 
     // A disabled button can't take focus (on part 1), so fall back to Next.
     if (!focusAfterRender || (focusAfterRender === 'prev-btn' && isFirst)) focusAfterRender = 'next-btn';
+    // Coming Back from a knot guide: put focus on the button that opened it.
+    if (knotReturnHash === location.hash && document.getElementById('knot-btn')) focusAfterRender = 'knot-btn';
+    knotReturnHash = null;
+    app.querySelectorAll('.knot-btn').forEach((a) => a.addEventListener('click', () => { knotReturnHash = location.hash; }));
   }
 
   function renderParts(rig) {
@@ -319,15 +338,19 @@
     });
 
     // Every knot and crimp, listed once each.
+    // Each entry remembers the knot guide that fits it (or null).
     const knots = [];
-    const addKnot = (c) => {
+    const addKnot = (c, upper, lower) => {
       if (!c) return;
       const name = c.name === null || c.name === undefined ? null : c.name;
       if (name === '' ) return;
-      if (!knots.some((k) => k === name)) knots.push(name);
+      if (!knots.some((k) => k.name === name)) knots.push({ name, guide: RigKnots.forConnection(c, upper, lower) });
     };
-    (rig.connections || []).forEach(addKnot);
-    rig.parts.forEach((p) => { if (p.branch) (p.branch.connections || []).forEach(addKnot); });
+    (rig.connections || []).forEach((c, i) => addKnot(c, rig.parts[i], rig.parts[i + 1]));
+    rig.parts.forEach((p) => {
+      if (!p.branch) return;
+      (p.branch.connections || []).forEach((c, j) => addKnot(c, j === 0 ? p : p.branch.parts[j - 1], p.branch.parts[j]));
+    });
 
     let html = '<ul class="bag-list">';
     items.forEach((p, k) => {
@@ -344,7 +367,9 @@
 
     if (knots.length) {
       html += '<h2>Knots and crimps</h2><ul class="knot-list">';
-      knots.forEach((k) => { html += `<li>${val(k)}</li>`; });
+      knots.forEach((k) => {
+        html += `<li>${val(k.name)}${k.guide ? ` <a class="small-link" href="#/knot/${encodeURIComponent(k.guide.id)}/step/1">How to tie</a>` : ''}</li>`;
+      });
       html += '</ul>';
     }
 
@@ -365,6 +390,70 @@
     html += `<li>${RigDiagram.symbolSvg('assist-hook', { count: 2 })}<span>Twin assist hooks</span></li>`;
     html += '</ul>';
     app.innerHTML = html;
+  }
+
+  /* ---------------- Knot guides (data in data/knots.json) ---------------- */
+
+  // All knots, grouped by what they join.
+  function renderKnotList() {
+    titleEl.textContent = 'Knot guides';
+    let html = '';
+    RigKnots.kinds().forEach((kind) => {
+      const list = RigKnots.all().filter((k) => k.kind === kind.id);
+      if (!list.length) return;
+      html += `<section class="group"><h2>${esc(kind.label)}</h2><ul class="rig-list">`;
+      list.forEach((k) => {
+        html += `<li><a class="rig-link" id="knot-${esc(k.id)}" href="#/knot/${encodeURIComponent(k.id)}/step/1">
+                   <span class="rig-name">${esc(k.name)}</span>
+                   <span class="rig-sub">${esc(k.use || '')}</span></a></li>`;
+      });
+      html += '</ul></section>';
+    });
+    app.innerHTML = html || '<p class="status">Knot guides not loaded. Connect once to download them.</p>';
+    const first = RigKnots.all()[0];
+    if (first) focusAfterRender = 'knot-' + first.id;
+  }
+
+  // One step of one knot. Next/Previous replace the history entry (like the
+  // rig card), so Back leaves the guide and returns to the rig screen.
+  function renderKnotStep(knot, n) {
+    const total = knot.steps.length;
+    const i = Math.min(Math.max(n, 1), total) - 1;
+    const isFirst = i === 0, isLast = i === total - 1;
+    titleEl.textContent = knot.name;
+    const credit = (knot.sources || []).map((s) => s.title.split(':')[0]).join(', ');
+    const sources = (knot.sources || []).map((s) =>
+      `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a></li>`).join('');
+
+    app.innerHTML = `
+      <div class="step knot-step">
+        <div class="step-art">${RigKnots.stepSvg(knot, i)}</div>
+        <div class="step-info">
+          <p class="counter">Step ${i + 1} of ${total}</p>
+          <p class="knot-text">${esc(knot.steps[i].text)}</p>
+          ${isLast && knot.note ? `<p class="note">${esc(knot.note)}</p>` : ''}
+          ${isFirst ? '<p class="knot-legend"><span class="lg-a">main line</span> <span class="lg-b">tag or leader</span></p>' : ''}
+          <p class="knot-credit">From: ${esc(credit)}</p>
+        </div>
+        <nav class="step-nav">
+          <button type="button" class="btn" id="prev-btn" ${isFirst ? 'disabled' : ''}>&#8592; Previous</button>
+          <button type="button" class="btn primary" id="next-btn">${isLast ? 'Done' : 'Next &#8594;'}</button>
+        </nav>
+      </div>
+      <section class="sources"><h2>Sources</h2><ul>${sources}</ul></section>`;
+
+    const base = `#/knot/${encodeURIComponent(knot.id)}/step/`;
+    document.getElementById('prev-btn').addEventListener('click', () => {
+      if (isFirst) return;
+      focusAfterRender = 'prev-btn';
+      replaceRoute(base + i);
+    });
+    document.getElementById('next-btn').addEventListener('click', () => {
+      if (isLast) { backBtn.click(); return; }   // Done: back to where you came from
+      focusAfterRender = 'next-btn';
+      replaceRoute(base + (i + 2));
+    });
+    if (!focusAfterRender || (focusAfterRender === 'prev-btn' && isFirst)) focusAfterRender = 'next-btn';
   }
 
   function renderNotFound() {
@@ -388,6 +477,8 @@
 
     if (route === '') renderHome();
     else if (route === 'symbols') renderSymbols();
+    else if (route === 'knots') renderKnotList();
+    else if (route === 'knot' && RigKnots.get(parts[1])) renderKnotStep(RigKnots.get(parts[1]), parseInt(parts[3], 10) || 1);
     else if (route === 'rig' && findRig(parts[1])) {
       const rig = findRig(parts[1]);
       if (parts[2] === 'step') renderStep(rig, parseInt(parts[3], 10) || 1);
@@ -444,6 +535,7 @@
     // After a reload the browser keeps our saved depth, so reuse it.
     if (history.state && typeof history.state.depth === 'number') depth = history.state.depth;
     else history.replaceState({ depth: 0 }, '');
+    const knotsLoaded = RigKnots.load();   // knot guides download alongside the rigs
     try {
       const res = await fetch('data/rigs.json');
       if (!res.ok) throw new Error('HTTP ' + res.status);
@@ -453,6 +545,7 @@
       app.innerHTML = `<p class="warning">Could not load the rigs (${esc(err.message)}). Connect once to download them.</p>`;
       return;
     }
+    await knotsLoaded;
     window.addEventListener('hashchange', onHashChange);
     render();
     registerServiceWorker();

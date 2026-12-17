@@ -1,0 +1,2973 @@
+{
+ "version": 1,
+ "about": "Knot and crimp guides. Each step's art is drawn by js/knots.js.",
+ "kinds": [
+  {
+   "id": "line-to-leader",
+   "label": "Line to leader"
+  },
+  {
+   "id": "terminal",
+   "label": "To a hook or swivel"
+  },
+  {
+   "id": "loop",
+   "label": "Loops"
+  },
+  {
+   "id": "wire",
+   "label": "Wire and crimps"
+  }
+ ],
+ "knots": [
+  {
+   "id": "uni-knot",
+   "name": "Uni knot",
+   "aka": [
+    "Duncan loop",
+    "Dunkin knot"
+   ],
+   "kind": "terminal",
+   "use": "Line to a hook, swivel or lure. Also the base of the uni-to-uni.",
+   "match": [
+    "uni knot",
+    "dunkin",
+    "duncan"
+   ],
+   "steps": [
+    {
+     "text": "Pass about 6 in of line through the eye.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 8 V168"
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M100 168 C100 188 120 188 120 168"
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M120 168 V60"
+      },
+      {
+       "k": "eye",
+       "x": 100,
+       "y": 168,
+       "r": 9
+      },
+      {
+       "k": "text",
+       "x": 150,
+       "y": 110,
+       "t": "6 in"
+      }
+     ]
+    },
+    {
+     "text": "Lay the tag back up the line and curl it into a loop.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 8 V168"
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M100 168 C100 188 120 188 120 168"
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M120 168 V50 C120 18 62 18 62 58 C62 88 92 98 116 92"
+      },
+      {
+       "k": "eye",
+       "x": 100,
+       "y": 168,
+       "r": 9
+      }
+     ]
+    },
+    {
+     "text": "Wrap the tag around both lines, inside the loop, 5 times. Heavy line: 3 to 4.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 8 V168"
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M100 168 C100 188 120 188 120 168"
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M120 168 V48 C120 16 66 16 66 52 C66 70 80 76 96 78"
+      },
+      {
+       "k": "coil",
+       "c": "b",
+       "x": 110,
+       "y1": 80,
+       "y2": 145,
+       "n": 5,
+       "w": 20
+      },
+      {
+       "k": "eye",
+       "x": 100,
+       "y": 168,
+       "r": 9
+      },
+      {
+       "k": "text",
+       "x": 160,
+       "y": 112,
+       "t": "5x"
+      }
+     ]
+    },
+    {
+     "text": "Wet it. Pull the tag to snug the wraps into a tight barrel.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 8 V168"
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M100 168 C100 188 120 188 120 168"
+      },
+      {
+       "k": "coil",
+       "c": "b",
+       "x": 110,
+       "y1": 112,
+       "y2": 150,
+       "n": 5,
+       "w": 14
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M120 112 L150 72"
+      },
+      {
+       "k": "arrow",
+       "d": "M156 66 L178 40"
+      },
+      {
+       "k": "eye",
+       "x": 100,
+       "y": 168,
+       "r": 9
+      }
+     ]
+    },
+    {
+     "text": "Pull the main line so the knot slides down to the eye. Trim the tag.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 8 V168"
+      },
+      {
+       "k": "coil",
+       "c": "b",
+       "x": 100,
+       "y1": 128,
+       "y2": 156,
+       "n": 5,
+       "w": 12
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M110 128 L120 118"
+      },
+      {
+       "k": "eye",
+       "x": 100,
+       "y": 168,
+       "r": 9
+      },
+      {
+       "k": "arrow",
+       "d": "M70 120 V40"
+      },
+      {
+       "k": "text",
+       "x": 140,
+       "y": 116,
+       "t": "trim"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Animated Knots by Grog",
+     "url": "https://www.animatedknots.com/uni-knot"
+    },
+    {
+     "title": "Take Me Fishing: Duncan (uni) knot",
+     "url": "https://www.takemefishing.org/how-to-fish/how-tie-fishing-knots/how-to-tie-a-duncan-knot/"
+    },
+    {
+     "title": "Outdoor Life: How to tie a uni knot",
+     "url": "https://www.outdoorlife.com/fishing/how-to-tie-uni-knot/"
+    }
+   ],
+   "note": "Duncan loop, Dunkin knot and uni knot are the same knot. Wraps: 5 to 6 on light line, 3 to 5 on heavy."
+  },
+  {
+   "id": "palomar",
+   "name": "Palomar knot",
+   "kind": "terminal",
+   "use": "Line or braid to a hook, swivel or jig. Very strong and easy.",
+   "match": [
+    "palomar"
+   ],
+   "steps": [
+    {
+     "text": "Double 6 in of line and push the loop through the eye.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M94 8 V180 C94 194 106 194 106 180 V8"
+      },
+      {
+       "k": "eye",
+       "x": 100,
+       "y": 160,
+       "r": 9
+      },
+      {
+       "k": "text",
+       "x": 140,
+       "y": 186,
+       "t": "loop"
+      }
+     ]
+    },
+    {
+     "text": "Tie a loose overhand knot with the doubled line. Let the hook hang below.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M94 8 V70"
+      },
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M106 8 V70"
+      },
+      {
+       "k": "knot",
+       "c": "a",
+       "x": 100,
+       "y": 84,
+       "r": 14
+      },
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M94 98 V140 C94 150 106 150 106 140 V98"
+      },
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 98 V60"
+      },
+      {
+       "k": "eye",
+       "x": 100,
+       "y": 160,
+       "r": 9
+      },
+      {
+       "k": "hook",
+       "x": 100,
+       "y": 160
+      }
+     ]
+    },
+    {
+     "text": "Pass the loop all the way over the hook.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M96 8 V70"
+      },
+      {
+       "k": "knot",
+       "c": "a",
+       "x": 100,
+       "y": 84,
+       "r": 14
+      },
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 98 V150"
+      },
+      {
+       "k": "eye",
+       "x": 100,
+       "y": 160,
+       "r": 9
+      },
+      {
+       "k": "hook",
+       "x": 100,
+       "y": 160
+      },
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M106 90 C150 100 160 160 120 196"
+      },
+      {
+       "k": "arrow",
+       "d": "M160 110 C176 150 160 190 130 198"
+      }
+     ]
+    },
+    {
+     "text": "Wet it, pull both ends to snug it at the eye. Trim the tag.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 8 V150"
+      },
+      {
+       "k": "knot",
+       "c": "a",
+       "x": 100,
+       "y": 150,
+       "r": 8
+      },
+      {
+       "k": "eye",
+       "x": 100,
+       "y": 160,
+       "r": 9
+      },
+      {
+       "k": "hook",
+       "x": 100,
+       "y": 160
+      },
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M106 146 L124 128"
+      },
+      {
+       "k": "arrow",
+       "d": "M70 120 V40"
+      },
+      {
+       "k": "text",
+       "x": 140,
+       "y": 120,
+       "t": "trim"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Animated Knots by Grog",
+     "url": "https://www.animatedknots.com/palomar-knot"
+    },
+    {
+     "title": "Wikipedia: Palomar knot",
+     "url": "https://en.wikipedia.org/wiki/Palomar_knot"
+    },
+    {
+     "title": "Berkley: Tying the knot",
+     "url": "https://berkley-fishing.com/berkley-tying-the-knot"
+    }
+   ]
+  },
+  {
+   "id": "improved-clinch",
+   "name": "Improved clinch knot",
+   "aka": [
+    "Clinch knot"
+   ],
+   "kind": "terminal",
+   "use": "Mono or fluoro to a hook, lure or cork. Best under about 25 lb.",
+   "match": [
+    "clinch"
+   ],
+   "steps": [
+    {
+     "text": "Pass the line through the eye.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 8 V168"
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M100 168 C100 188 120 188 120 168"
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M120 168 V70"
+      },
+      {
+       "k": "eye",
+       "x": 100,
+       "y": 168,
+       "r": 9
+      }
+     ]
+    },
+    {
+     "text": "Wrap the tag around the main line 5 times. Heavy line: 4.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 8 V168"
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M100 168 C100 188 120 188 120 168"
+      },
+      {
+       "k": "twist",
+       "x": 106,
+       "y1": 70,
+       "y2": 150,
+       "n": 5,
+       "w": 10,
+       "c1": "a",
+       "c2": "b"
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M110 70 L130 52"
+      },
+      {
+       "k": "eye",
+       "x": 100,
+       "y": 168,
+       "r": 9
+      },
+      {
+       "k": "text",
+       "x": 150,
+       "y": 110,
+       "t": "5x"
+      }
+     ]
+    },
+    {
+     "text": "Push the tag through the small loop next to the eye.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 8 V168"
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M100 168 C100 188 120 188 120 168"
+      },
+      {
+       "k": "twist",
+       "x": 106,
+       "y1": 70,
+       "y2": 150,
+       "n": 5,
+       "w": 10,
+       "c1": "a",
+       "c2": "b"
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M112 70 C150 60 150 170 110 166"
+      },
+      {
+       "k": "eye",
+       "x": 100,
+       "y": 168,
+       "r": 9
+      },
+      {
+       "k": "arrow",
+       "d": "M160 80 C170 130 150 170 124 176"
+      }
+     ]
+    },
+    {
+     "text": "Then tuck it back through the big loop you just made.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 8 V168"
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M100 168 C100 188 120 188 120 168"
+      },
+      {
+       "k": "twist",
+       "x": 106,
+       "y1": 70,
+       "y2": 150,
+       "n": 5,
+       "w": 10,
+       "c1": "a",
+       "c2": "b"
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M112 70 C150 60 150 170 110 166 C80 160 80 120 112 110"
+      },
+      {
+       "k": "eye",
+       "x": 100,
+       "y": 168,
+       "r": 9
+      },
+      {
+       "k": "arrow",
+       "d": "M70 160 C60 130 70 110 96 104"
+      }
+     ]
+    },
+    {
+     "text": "Wet it, pull the main line to seat it, trim the tag.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 8 V168"
+      },
+      {
+       "k": "twist",
+       "x": 100,
+       "y1": 128,
+       "y2": 158,
+       "n": 5,
+       "w": 7,
+       "c1": "a",
+       "c2": "b"
+      },
+      {
+       "k": "eye",
+       "x": 100,
+       "y": 168,
+       "r": 9
+      },
+      {
+       "k": "arrow",
+       "d": "M70 120 V40"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Animated Knots by Grog",
+     "url": "https://www.animatedknots.com/improved-clinch-knot"
+    },
+    {
+     "title": "NetKnots",
+     "url": "https://www.netknots.com/fishing_knots/improved-clinch-knot"
+    }
+   ],
+   "note": "The plain clinch knot skips the last tuck."
+  },
+  {
+   "id": "trilene",
+   "name": "Trilene knot",
+   "kind": "terminal",
+   "use": "Mono or fluoro to a hook or swivel. Two passes through the eye.",
+   "match": [
+    "trilene"
+   ],
+   "steps": [
+    {
+     "text": "Pass the line through the eye twice, the same way, making a double loop.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 8 V168"
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M100 168 C100 188 120 188 120 168"
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M120 168 C120 152 92 150 92 168 C92 190 124 190 124 168 V80"
+      },
+      {
+       "k": "eye",
+       "x": 100,
+       "y": 168,
+       "r": 9
+      },
+      {
+       "k": "text",
+       "x": 150,
+       "y": 140,
+       "t": "2x"
+      }
+     ]
+    },
+    {
+     "text": "Wrap the tag around the main line 5 times.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 8 V168"
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M100 168 C100 190 124 190 124 168"
+      },
+      {
+       "k": "twist",
+       "x": 108,
+       "y1": 70,
+       "y2": 150,
+       "n": 5,
+       "w": 10,
+       "c1": "a",
+       "c2": "b"
+      },
+      {
+       "k": "eye",
+       "x": 100,
+       "y": 168,
+       "r": 9
+      },
+      {
+       "k": "text",
+       "x": 150,
+       "y": 110,
+       "t": "5x"
+      }
+     ]
+    },
+    {
+     "text": "Push the tag back through the double loop at the eye.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 8 V168"
+      },
+      {
+       "k": "twist",
+       "x": 108,
+       "y1": 70,
+       "y2": 150,
+       "n": 5,
+       "w": 10,
+       "c1": "a",
+       "c2": "b"
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M112 70 C150 60 150 176 104 172"
+      },
+      {
+       "k": "eye",
+       "x": 100,
+       "y": 168,
+       "r": 9
+      },
+      {
+       "k": "arrow",
+       "d": "M162 90 C170 140 150 176 124 182"
+      }
+     ]
+    },
+    {
+     "text": "Wet it, pull tight against the eye, trim leaving 1/8 in.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 8 V168"
+      },
+      {
+       "k": "twist",
+       "x": 100,
+       "y1": 128,
+       "y2": 158,
+       "n": 5,
+       "w": 7,
+       "c1": "a",
+       "c2": "b"
+      },
+      {
+       "k": "eye",
+       "x": 100,
+       "y": 168,
+       "r": 9
+      },
+      {
+       "k": "arrow",
+       "d": "M70 120 V40"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Animated Knots by Grog",
+     "url": "https://www.animatedknots.com/trilene-knot"
+    },
+    {
+     "title": "Berkley: Tying the knot",
+     "url": "https://berkley-fishing.com/berkley-tying-the-knot"
+    }
+   ]
+  },
+  {
+   "id": "snell",
+   "name": "Snell knot",
+   "kind": "terminal",
+   "use": "Leader to a hook shank. Pulls the hook point toward the fish, great with circle hooks.",
+   "match": [
+    "snell"
+   ],
+   "steps": [
+    {
+     "text": "Pass the leader through the hook eye twice, the same way, leaving a loop along the shank.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 8 V40"
+      },
+      {
+       "k": "hook",
+       "x": 100,
+       "y": 40
+      },
+      {
+       "k": "eye",
+       "x": 100,
+       "y": 40,
+       "r": 9
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M100 40 C90 40 84 50 84 70 V130 C84 140 112 140 112 128 V50 C112 44 106 40 100 40"
+      }
+     ]
+    },
+    {
+     "text": "Hold the loop on the shank and wrap it around shank and line 5 to 8 times, working toward the bend.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 8 V40"
+      },
+      {
+       "k": "hook",
+       "x": 100,
+       "y": 40
+      },
+      {
+       "k": "eye",
+       "x": 100,
+       "y": 40,
+       "r": 9
+      },
+      {
+       "k": "coil",
+       "c": "b",
+       "x": 100,
+       "y1": 52,
+       "y2": 120,
+       "n": 7,
+       "w": 16
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M86 120 V140 C86 150 114 150 114 140 V120"
+      },
+      {
+       "k": "text",
+       "x": 150,
+       "y": 86,
+       "t": "7x"
+      }
+     ]
+    },
+    {
+     "text": "Pull the main line to shrink the loop under the wraps.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 8 V40"
+      },
+      {
+       "k": "hook",
+       "x": 100,
+       "y": 40
+      },
+      {
+       "k": "eye",
+       "x": 100,
+       "y": 40,
+       "r": 9
+      },
+      {
+       "k": "coil",
+       "c": "b",
+       "x": 100,
+       "y1": 52,
+       "y2": 120,
+       "n": 7,
+       "w": 14
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M100 120 V128"
+      },
+      {
+       "k": "arrow",
+       "d": "M70 80 V12"
+      }
+     ]
+    },
+    {
+     "text": "Wet it, pull both ends tight, trim. The line should leave from the inside of the eye.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 8 V40"
+      },
+      {
+       "k": "hook",
+       "x": 100,
+       "y": 40
+      },
+      {
+       "k": "eye",
+       "x": 100,
+       "y": 40,
+       "r": 9
+      },
+      {
+       "k": "coil",
+       "c": "b",
+       "x": 100,
+       "y1": 52,
+       "y2": 104,
+       "n": 7,
+       "w": 10
+      },
+      {
+       "k": "arrow",
+       "d": "M70 80 V12"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Animated Knots by Grog",
+     "url": "https://www.animatedknots.com/snell-knot"
+    },
+    {
+     "title": "Take Me Fishing: Snell knot",
+     "url": "https://www.takemefishing.org/how-to-fish/how-tie-fishing-knots/how-to-tie-a-snell-knot/"
+    }
+   ]
+  },
+  {
+   "id": "non-slip-loop",
+   "name": "Non-slip loop knot",
+   "aka": [
+    "Kreh loop",
+    "Loop knot"
+   ],
+   "kind": "terminal",
+   "use": "An open loop at a lure or jig so it swings freely.",
+   "match": [
+    "loop knot",
+    "overhand loop"
+   ],
+   "steps": [
+    {
+     "text": "Tie a loose overhand knot about 6 in from the end.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 8 V80"
+      },
+      {
+       "k": "knot",
+       "c": "a",
+       "x": 100,
+       "y": 94,
+       "r": 14
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M100 108 V170"
+      }
+     ]
+    },
+    {
+     "text": "Pass the tag through the eye, then back through the overhand knot.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 8 V80"
+      },
+      {
+       "k": "knot",
+       "c": "a",
+       "x": 100,
+       "y": 94,
+       "r": 14
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M96 108 V168 C96 186 116 186 116 168 V100 L124 70"
+      },
+      {
+       "k": "eye",
+       "x": 106,
+       "y": 172,
+       "r": 9
+      }
+     ]
+    },
+    {
+     "text": "Wrap the tag around the main line. 4 to 5 wraps on light line, 2 to 3 on heavy leader.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 8 V80"
+      },
+      {
+       "k": "knot",
+       "c": "a",
+       "x": 100,
+       "y": 94,
+       "r": 14
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M96 108 V168 C96 186 116 186 116 168 V108"
+      },
+      {
+       "k": "eye",
+       "x": 106,
+       "y": 172,
+       "r": 9
+      },
+      {
+       "k": "coil",
+       "c": "b",
+       "x": 100,
+       "y1": 30,
+       "y2": 76,
+       "n": 4,
+       "w": 14
+      },
+      {
+       "k": "text",
+       "x": 150,
+       "y": 50,
+       "t": "4x"
+      }
+     ]
+    },
+    {
+     "text": "Push the tag back through the overhand knot the same way it came out.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 8 V80"
+      },
+      {
+       "k": "knot",
+       "c": "a",
+       "x": 100,
+       "y": 94,
+       "r": 14
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M96 108 V168 C96 186 116 186 116 168 V108"
+      },
+      {
+       "k": "eye",
+       "x": 106,
+       "y": 172,
+       "r": 9
+      },
+      {
+       "k": "coil",
+       "c": "b",
+       "x": 100,
+       "y1": 30,
+       "y2": 76,
+       "n": 4,
+       "w": 14
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M110 30 C150 40 140 90 106 96"
+      },
+      {
+       "k": "arrow",
+       "d": "M160 50 C164 80 150 100 126 104"
+      }
+     ]
+    },
+    {
+     "text": "Pull the tag first, then the main line, so the loop stays small. Trim.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 8 V100"
+      },
+      {
+       "k": "coil",
+       "c": "b",
+       "x": 100,
+       "y1": 96,
+       "y2": 118,
+       "n": 4,
+       "w": 10
+      },
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M96 118 V160 C96 182 116 182 116 160 V118"
+      },
+      {
+       "k": "eye",
+       "x": 106,
+       "y": 172,
+       "r": 9
+      },
+      {
+       "k": "arrow",
+       "d": "M70 90 V20"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Animated Knots by Grog",
+     "url": "https://www.animatedknots.com/non-slip-mono-knot"
+    },
+    {
+     "title": "Outdoor Life: How to tie a loop knot",
+     "url": "https://www.outdoorlife.com/fishing/how-to-tie-a-loop-knot/"
+    }
+   ],
+   "note": "Where a rig says \"overhand loop knot\" to a lure or hook eye, this is the common overhand-based loop. Check with the rig's source if unsure."
+  },
+  {
+   "id": "fg-knot",
+   "name": "FG knot",
+   "kind": "line-to-leader",
+   "use": "Braid to fluoro or mono leader. Thin and smooth through the guides.",
+   "match": [
+    "fg knot"
+   ],
+   "steps": [
+    {
+     "text": "Hold the braid tight. Lay the leader across it.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 8 V196"
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M40 150 L160 70"
+      },
+      {
+       "k": "text",
+       "x": 30,
+       "y": 30,
+       "t": "braid"
+      },
+      {
+       "k": "text",
+       "x": 150,
+       "y": 180,
+       "t": "leader"
+      }
+     ]
+    },
+    {
+     "text": "Wrap the leader around the braid, alternating over and under. About 16 wraps.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 8 V196"
+      },
+      {
+       "k": "coil",
+       "c": "b",
+       "x": 100,
+       "y1": 50,
+       "y2": 140,
+       "n": 8,
+       "w": 18
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M118 140 L150 180"
+      },
+      {
+       "k": "text",
+       "x": 150,
+       "y": 96,
+       "t": "16x"
+      },
+      {
+       "k": "text",
+       "x": 30,
+       "y": 30,
+       "t": "braid"
+      }
+     ]
+    },
+    {
+     "text": "Pinch the wraps. Tie a half hitch with the braid tag around both lines.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 8 V196"
+      },
+      {
+       "k": "coil",
+       "c": "b",
+       "x": 100,
+       "y1": 70,
+       "y2": 150,
+       "n": 8,
+       "w": 14
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M100 150 V196"
+      },
+      {
+       "k": "knot",
+       "c": "a",
+       "x": 100,
+       "y": 50,
+       "r": 9
+      },
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M108 46 L140 30"
+      }
+     ]
+    },
+    {
+     "text": "Pull the braid hard to bury the tag in the wraps. Trim the leader tag close.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 8 V196"
+      },
+      {
+       "k": "coil",
+       "c": "b",
+       "x": 100,
+       "y1": 80,
+       "y2": 150,
+       "n": 8,
+       "w": 12
+      },
+      {
+       "k": "knot",
+       "c": "a",
+       "x": 100,
+       "y": 62,
+       "r": 7
+      },
+      {
+       "k": "arrow",
+       "d": "M70 60 V14"
+      },
+      {
+       "k": "arrow",
+       "d": "M70 160 V194"
+      }
+     ]
+    },
+    {
+     "text": "Finish with half hitches around the braid only, about 4 to 6. Trim.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 8 V196"
+      },
+      {
+       "k": "coil",
+       "c": "b",
+       "x": 100,
+       "y1": 100,
+       "y2": 160,
+       "n": 8,
+       "w": 11
+      },
+      {
+       "k": "coil",
+       "c": "a",
+       "x": 100,
+       "y1": 40,
+       "y2": 96,
+       "n": 5,
+       "w": 9
+      },
+      {
+       "k": "text",
+       "x": 152,
+       "y": 66,
+       "t": "hitches"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Animated Knots by Grog",
+     "url": "https://www.animatedknots.com/fg-knot"
+    },
+    {
+     "title": "NetKnots",
+     "url": "https://www.netknots.com/fishing_knots/fg-knot"
+    },
+    {
+     "title": "AFTCO: How to tie an FG knot",
+     "url": "https://www.aftco.com/blogs/tackle-how-to/how-to-tie-an-fg-knot"
+    }
+   ],
+   "note": "Sources give 12 to 20 wraps; AFTCO says 16. NetKnots goes by length: 1/2 to 3/4 in of wraps."
+  },
+  {
+   "id": "pr-knot",
+   "name": "PR knot (PR bobbin)",
+   "kind": "line-to-leader",
+   "use": "Braid to heavy leader with a bobbin tool. Very strong.",
+   "match": [
+    "pr knot",
+    "pr bobbin"
+   ],
+   "steps": [
+    {
+     "text": "Spool about 5 ft of braid through the bobbin. Lay 10 in of leader along the braid and pinch both.",
+     "art": [
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M100 8 V140"
+      },
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M92 196 V40"
+      },
+      {
+       "k": "bobbin",
+       "x": 150,
+       "y": 150
+      },
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M92 40 L150 140"
+      },
+      {
+       "k": "text",
+       "x": 30,
+       "y": 100,
+       "t": "10 in"
+      }
+     ]
+    },
+    {
+     "text": "Spin the bobbin down the leader in a loose spiral, 10 to 12 turns.",
+     "art": [
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M100 8 V190"
+      },
+      {
+       "k": "spiral",
+       "c": "a",
+       "x": 100,
+       "y1": 30,
+       "y2": 170,
+       "n": 11,
+       "w": 16
+      },
+      {
+       "k": "bobbin",
+       "x": 150,
+       "y": 180
+      },
+      {
+       "k": "text",
+       "x": 150,
+       "y": 60,
+       "t": "loose"
+      }
+     ]
+    },
+    {
+     "text": "Reverse. Spin back up in tight, packed wraps for 2 to 3 in.",
+     "art": [
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M100 8 V190"
+      },
+      {
+       "k": "coil",
+       "c": "a",
+       "x": 100,
+       "y1": 70,
+       "y2": 150,
+       "n": 10,
+       "w": 12
+      },
+      {
+       "k": "bobbin",
+       "x": 150,
+       "y": 50
+      },
+      {
+       "k": "arrow",
+       "d": "M150 150 V80"
+      },
+      {
+       "k": "text",
+       "x": 30,
+       "y": 110,
+       "t": "tight"
+      }
+     ]
+    },
+    {
+     "text": "Cut the braid off the bobbin. Tie 2 half hitches, then a 3-turn hitch around the leader.",
+     "art": [
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M100 8 V190"
+      },
+      {
+       "k": "coil",
+       "c": "a",
+       "x": 100,
+       "y1": 80,
+       "y2": 150,
+       "n": 10,
+       "w": 12
+      },
+      {
+       "k": "knot",
+       "c": "a",
+       "x": 100,
+       "y": 62,
+       "r": 8
+      },
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M108 58 L140 40"
+      }
+     ]
+    },
+    {
+     "text": "Finish with more half hitches and trim. Optional: melt the leader stub into a ball.",
+     "art": [
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M100 8 V190"
+      },
+      {
+       "k": "coil",
+       "c": "a",
+       "x": 100,
+       "y1": 90,
+       "y2": 160,
+       "n": 10,
+       "w": 12
+      },
+      {
+       "k": "coil",
+       "c": "a",
+       "x": 100,
+       "y1": 40,
+       "y2": 86,
+       "n": 5,
+       "w": 9
+      },
+      {
+       "k": "text",
+       "x": 152,
+       "y": 60,
+       "t": "hitches"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Salt Water Sportsman: PR bobbin and cat's paw",
+     "url": "https://www.saltwatersportsman.com/?p=69285"
+    },
+    {
+     "title": "AFTCO: How to tie a PR knot",
+     "url": "https://aftco.com/blogs/tackle-how-to/how-to-tie-a-pr-knot"
+    }
+   ],
+   "note": "Turn counts differ by source: AFTCO uses 15 to 20 turns total. Tie it at home and test it first."
+  },
+  {
+   "id": "uni-to-uni",
+   "name": "Uni-to-uni knot",
+   "aka": [
+    "Double uni"
+   ],
+   "kind": "line-to-leader",
+   "use": "Join braid or mono to a leader. Simple and reliable.",
+   "match": [
+    "uni-to-uni",
+    "double uni"
+   ],
+   "steps": [
+    {
+     "text": "Overlap the two lines by about 6 in.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M94 8 V150"
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M106 196 V50"
+      },
+      {
+       "k": "text",
+       "x": 30,
+       "y": 30,
+       "t": "line"
+      },
+      {
+       "k": "text",
+       "x": 150,
+       "y": 186,
+       "t": "leader"
+      }
+     ]
+    },
+    {
+     "text": "With the leader tag, tie a uni knot around both lines: 4 wraps.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M94 8 V150"
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M106 196 V100"
+      },
+      {
+       "k": "coil",
+       "c": "b",
+       "x": 100,
+       "y1": 50,
+       "y2": 96,
+       "n": 4,
+       "w": 16
+      },
+      {
+       "k": "text",
+       "x": 150,
+       "y": 72,
+       "t": "4x"
+      }
+     ]
+    },
+    {
+     "text": "With the line tag, tie a uni the other way. 4 wraps, or 8 if it is braid.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M94 8 V100"
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M106 196 V100"
+      },
+      {
+       "k": "coil",
+       "c": "b",
+       "x": 100,
+       "y1": 50,
+       "y2": 96,
+       "n": 4,
+       "w": 16
+      },
+      {
+       "k": "coil",
+       "c": "a",
+       "x": 100,
+       "y1": 104,
+       "y2": 150,
+       "n": 8,
+       "w": 16
+      },
+      {
+       "k": "text",
+       "x": 150,
+       "y": 128,
+       "t": "8x"
+      }
+     ]
+    },
+    {
+     "text": "Wet it. Snug each knot, then pull the lines apart so the knots jam together. Trim.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 8 V100"
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M100 196 V100"
+      },
+      {
+       "k": "coil",
+       "c": "b",
+       "x": 100,
+       "y1": 70,
+       "y2": 98,
+       "n": 4,
+       "w": 12
+      },
+      {
+       "k": "coil",
+       "c": "a",
+       "x": 100,
+       "y1": 102,
+       "y2": 130,
+       "n": 8,
+       "w": 12
+      },
+      {
+       "k": "arrow",
+       "d": "M60 70 V20"
+      },
+      {
+       "k": "arrow",
+       "d": "M60 130 V180"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Take Me Fishing: Double uni knot",
+     "url": "https://www.takemefishing.org/how-to-fish/fishing-knots-and-rigs/double-uni-knots/"
+    },
+    {
+     "title": "Outdoor Life: How to tie a uni knot",
+     "url": "https://www.outdoorlife.com/fishing/how-to-tie-uni-knot/"
+    }
+   ]
+  },
+  {
+   "id": "no-name",
+   "name": "No-name knot",
+   "aka": [
+    "Bristol knot"
+   ],
+   "kind": "line-to-leader",
+   "use": "Bimini double line to a heavy leader (tarpon).",
+   "match": [
+    "no-name",
+    "no name",
+    "bristol"
+   ],
+   "steps": [
+    {
+     "text": "Tie a short Bimini first. Pass 6 in of leader up through the Bimini loop.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M94 8 V120 C94 140 106 140 106 120 V8"
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M100 196 V130 C100 120 112 118 112 100 V70"
+      }
+     ]
+    },
+    {
+     "text": "Wrap the leader tag up around both legs of the loop: 5 to 8 wraps on mono, 10 to 16 on braid.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M94 8 V130 C94 150 106 150 106 130 V8"
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M100 196 V140"
+      },
+      {
+       "k": "coil",
+       "c": "b",
+       "x": 100,
+       "y1": 60,
+       "y2": 126,
+       "n": 7,
+       "w": 16
+      },
+      {
+       "k": "text",
+       "x": 150,
+       "y": 92,
+       "t": "7x"
+      }
+     ]
+    },
+    {
+     "text": "Bring the tag back down through the loop the same way it came in.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M94 8 V130 C94 150 106 150 106 130 V8"
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M100 196 V140"
+      },
+      {
+       "k": "coil",
+       "c": "b",
+       "x": 100,
+       "y1": 60,
+       "y2": 126,
+       "n": 7,
+       "w": 16
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M114 60 C150 70 150 140 102 140"
+      },
+      {
+       "k": "arrow",
+       "d": "M164 80 C170 120 150 150 124 156"
+      }
+     ]
+    },
+    {
+     "text": "Wet it and pull the leader and double line together slowly. Trim.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M96 8 V130"
+      },
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M104 8 V130"
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M100 196 V130"
+      },
+      {
+       "k": "coil",
+       "c": "b",
+       "x": 100,
+       "y1": 90,
+       "y2": 128,
+       "n": 7,
+       "w": 12
+      },
+      {
+       "k": "arrow",
+       "d": "M60 80 V20"
+      },
+      {
+       "k": "arrow",
+       "d": "M60 140 V190"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Salt Water Sportsman: Bristol (no-name) knot",
+     "url": "https://www.saltwatersportsman.com/?p=50057"
+    },
+    {
+     "title": "PDB Magazine: How to tie the Bristol knot",
+     "url": "https://pdbmagazine.com/2023/03/how-to-tie-the-bristol"
+    }
+   ]
+  },
+  {
+   "id": "cats-paw",
+   "name": "Cat's paw (wind-on)",
+   "aka": [
+    "Loop to wind-on"
+   ],
+   "kind": "line-to-leader",
+   "use": "Double line or braid loop to a wind-on leader loop.",
+   "match": [
+    "wind-on connection",
+    "to wind-on",
+    "wind-on leader loop"
+   ],
+   "steps": [
+    {
+     "text": "Make a loop in the main line (Bimini). Lay it next to the wind-on leader's loop.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M94 8 V90 C94 110 106 110 106 90 V8"
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M94 196 V120 C94 100 106 100 106 120 V196"
+      },
+      {
+       "k": "text",
+       "x": 150,
+       "y": 40,
+       "t": "double"
+      },
+      {
+       "k": "text",
+       "x": 150,
+       "y": 180,
+       "t": "wind-on"
+      }
+     ]
+    },
+    {
+     "text": "Push the main line loop through the wind-on loop.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M94 8 V120 C94 140 106 140 106 120 V8"
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M94 196 V110 C94 90 106 90 106 110 V196"
+      },
+      {
+       "k": "arrow",
+       "d": "M150 60 V120"
+      }
+     ]
+    },
+    {
+     "text": "Pass the whole leader through the main line loop. Repeat 5 times.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M94 8 V100 C94 120 106 120 106 100 V8"
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M94 196 V110 C94 90 106 90 106 110 V196"
+      },
+      {
+       "k": "arrow",
+       "d": "M120 160 C170 150 170 90 112 104"
+      },
+      {
+       "k": "text",
+       "x": 150,
+       "y": 40,
+       "t": "5x"
+      }
+     ]
+    },
+    {
+     "text": "Pull both sides slowly so it cinches into a small, tight join.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 8 V96"
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M100 196 V104"
+      },
+      {
+       "k": "coil",
+       "c": "a",
+       "x": 100,
+       "y1": 92,
+       "y2": 108,
+       "n": 3,
+       "w": 10
+      },
+      {
+       "k": "arrow",
+       "d": "M60 70 V20"
+      },
+      {
+       "k": "arrow",
+       "d": "M60 130 V180"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Salt Water Sportsman: PR bobbin and cat's paw",
+     "url": "https://www.saltwatersportsman.com/?p=69285"
+    },
+    {
+     "title": "AFTCO: How to rig a wind-on leader",
+     "url": "https://aftco.com/blogs/tackle-how-to/how-to-rig-a-wind-on-leader"
+    }
+   ],
+   "note": "AFTCO uses a simple loop-to-loop (one or two passes). SWS uses the 5-pass cat's paw."
+  },
+  {
+   "id": "bimini-twist",
+   "name": "Bimini twist",
+   "kind": "loop",
+   "use": "A strong double-line loop at the end of the main line.",
+   "match": [
+    "bimini"
+   ],
+   "steps": [
+    {
+     "text": "Double 3 to 4 ft of line. Spin the loop to put in 20 twists.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M96 8 V60"
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M104 8 V60"
+      },
+      {
+       "k": "twist",
+       "x": 100,
+       "y1": 60,
+       "y2": 130,
+       "n": 10,
+       "w": 7,
+       "c1": "a",
+       "c2": "b"
+      },
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M94 130 V180 C94 196 106 196 106 180 V130"
+      },
+      {
+       "k": "text",
+       "x": 150,
+       "y": 96,
+       "t": "20x"
+      }
+     ]
+    },
+    {
+     "text": "Put the loop over your knee or feet. Spread the two ends apart to pack the twists.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M60 8 L96 70"
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M140 8 L104 70"
+      },
+      {
+       "k": "twist",
+       "x": 100,
+       "y1": 70,
+       "y2": 130,
+       "n": 10,
+       "w": 6,
+       "c1": "a",
+       "c2": "b"
+      },
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M94 130 V180 C94 196 106 196 106 180 V130"
+      },
+      {
+       "k": "arrow",
+       "d": "M50 30 L30 14"
+      },
+      {
+       "k": "arrow",
+       "d": "M150 30 L170 14"
+      }
+     ]
+    },
+    {
+     "text": "Ease off the tag end so it rolls down over the twists, top to bottom.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 8 V60"
+      },
+      {
+       "k": "coil",
+       "c": "b",
+       "x": 100,
+       "y1": 60,
+       "y2": 130,
+       "n": 10,
+       "w": 9
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M140 8 L110 60"
+      },
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M94 130 V180 C94 196 106 196 106 180 V130"
+      },
+      {
+       "k": "arrow",
+       "d": "M160 50 L160 120"
+      }
+     ]
+    },
+    {
+     "text": "Lock it: a half hitch on one leg of the loop, then the other.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 8 V60"
+      },
+      {
+       "k": "coil",
+       "c": "b",
+       "x": 100,
+       "y1": 60,
+       "y2": 120,
+       "n": 10,
+       "w": 9
+      },
+      {
+       "k": "knot",
+       "c": "b",
+       "x": 94,
+       "y": 132,
+       "r": 6
+      },
+      {
+       "k": "knot",
+       "c": "b",
+       "x": 106,
+       "y": 132,
+       "r": 6
+      },
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M94 138 V180 C94 196 106 196 106 180 V138"
+      }
+     ]
+    },
+    {
+     "text": "Finish with a multi-turn hitch around both legs. Trim the tag.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 8 V50"
+      },
+      {
+       "k": "coil",
+       "c": "b",
+       "x": 100,
+       "y1": 50,
+       "y2": 106,
+       "n": 10,
+       "w": 9
+      },
+      {
+       "k": "coil",
+       "c": "b",
+       "x": 100,
+       "y1": 110,
+       "y2": 140,
+       "n": 4,
+       "w": 12
+      },
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M94 140 V180 C94 196 106 196 106 180 V140"
+      },
+      {
+       "k": "text",
+       "x": 150,
+       "y": 126,
+       "t": "hitch"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "NetKnots",
+     "url": "https://www.netknots.com/fishing_knots/bimini-twist"
+    },
+    {
+     "title": "Animated Knots by Grog",
+     "url": "https://www.animatedknots.com/bimini-twist-knot"
+    },
+    {
+     "title": "AFTCO: How to tie a Bimini twist",
+     "url": "https://www.aftco.com/blogs/tackle-how-to/how-to-tie-a-bimini-twist-knot"
+    }
+   ],
+   "note": "AFTCO says 20 to 25 twists. Animated Knots suggests about 30 for mono and more for braid."
+  },
+  {
+   "id": "dropper-loop",
+   "name": "Dropper loop",
+   "kind": "loop",
+   "use": "A loop standing off the main line for a hook (chicken rigs).",
+   "match": [
+    "dropper loop"
+   ],
+   "steps": [
+    {
+     "text": "Make a big loop in the line where you want the dropper.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 8 V60 C100 90 40 90 40 120 C40 160 160 160 160 120 C160 90 100 90 100 60"
+      },
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 130 V196"
+      }
+     ]
+    },
+    {
+     "text": "Hold where the lines cross. Twist the loop around the crossing about 6 times.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 8 V60"
+      },
+      {
+       "k": "twist",
+       "x": 100,
+       "y1": 60,
+       "y2": 120,
+       "n": 6,
+       "w": 10,
+       "c1": "a",
+       "c2": "a"
+      },
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 120 V196"
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M94 90 C40 100 40 160 100 170 C160 160 160 100 106 90"
+      },
+      {
+       "k": "text",
+       "x": 160,
+       "y": 50,
+       "t": "6x"
+      }
+     ]
+    },
+    {
+     "text": "Open a gap in the middle of the twists. Push the loop through it.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 8 V60"
+      },
+      {
+       "k": "twist",
+       "x": 100,
+       "y1": 60,
+       "y2": 120,
+       "n": 6,
+       "w": 10,
+       "c1": "a",
+       "c2": "a"
+      },
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 120 V196"
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M100 90 C140 120 150 160 100 170"
+      },
+      {
+       "k": "arrow",
+       "d": "M60 150 C60 110 80 96 96 92"
+      }
+     ]
+    },
+    {
+     "text": "Hold the loop with your teeth, wet it, and pull both ends of the line apart.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 8 V196"
+      },
+      {
+       "k": "twist",
+       "x": 100,
+       "y1": 80,
+       "y2": 110,
+       "n": 6,
+       "w": 6,
+       "c1": "a",
+       "c2": "a"
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M104 95 C150 80 170 110 104 104"
+      },
+      {
+       "k": "arrow",
+       "d": "M60 70 V20"
+      },
+      {
+       "k": "arrow",
+       "d": "M60 130 V180"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Animated Knots by Grog",
+     "url": "https://www.animatedknots.com/dropper-loop-knot"
+    },
+    {
+     "title": "NetKnots",
+     "url": "https://www.netknots.com/fishing_knots/dropper-loop"
+    }
+   ]
+  },
+  {
+   "id": "surgeons-loop",
+   "name": "Surgeon's loop",
+   "kind": "loop",
+   "use": "Quick loop at the end of a leader, often for the sinker.",
+   "match": [
+    "surgeon"
+   ],
+   "steps": [
+    {
+     "text": "Double the end of the line.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 8 V60"
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M114 60 V30"
+      },
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 60 V170 C100 190 114 190 114 170 V60"
+      }
+     ]
+    },
+    {
+     "text": "Tie an overhand knot with the doubled line.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 8 V60"
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M114 60 V30"
+      },
+      {
+       "k": "knot",
+       "c": "a",
+       "x": 107,
+       "y": 90,
+       "r": 16
+      },
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 106 V170 C100 190 114 190 114 170 V106"
+      }
+     ]
+    },
+    {
+     "text": "Pass the loop through the knot a second time.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 8 V60"
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M114 60 V30"
+      },
+      {
+       "k": "knot",
+       "c": "a",
+       "x": 107,
+       "y": 90,
+       "r": 16
+      },
+      {
+       "k": "knot",
+       "c": "a",
+       "x": 107,
+       "y": 90,
+       "r": 10
+      },
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 106 V170 C100 190 114 190 114 170 V106"
+      },
+      {
+       "k": "arrow",
+       "d": "M150 170 C170 120 150 90 126 92"
+      }
+     ]
+    },
+    {
+     "text": "Set the loop size, wet it, pull all four strands tight. Trim.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M107 8 V90"
+      },
+      {
+       "k": "knot",
+       "c": "a",
+       "x": 107,
+       "y": 100,
+       "r": 8
+      },
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 108 V170 C100 190 114 190 114 170 V108"
+      },
+      {
+       "k": "arrow",
+       "d": "M60 80 V20"
+      },
+      {
+       "k": "arrow",
+       "d": "M60 140 V190"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Animated Knots by Grog",
+     "url": "https://www.animatedknots.com/surgeons-loop-knot"
+    },
+    {
+     "title": "NetKnots",
+     "url": "https://www.netknots.com/fishing_knots/surgeons-end-loop"
+    }
+   ]
+  },
+  {
+   "id": "girth-hitch",
+   "name": "Girth hitch (loop to loop)",
+   "aka": [
+    "Loop to loop"
+   ],
+   "kind": "loop",
+   "use": "Join two loops, or hang a sinker on an end loop for quick changes.",
+   "match": [
+    "girth hitch",
+    "loop to loop",
+    "loop-to-loop"
+   ],
+   "steps": [
+    {
+     "text": "Push the line's loop through the other loop (or the sinker's eye).",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M94 8 V120 C94 140 106 140 106 120 V8"
+      },
+      {
+       "k": "sinker",
+       "x": 100,
+       "y": 150
+      }
+     ]
+    },
+    {
+     "text": "Pass the sinker, or the far end of the other line, through your loop.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M94 8 V100 C94 160 150 170 150 130 C150 100 106 100 106 100 V8"
+      },
+      {
+       "k": "sinker",
+       "x": 100,
+       "y": 150
+      },
+      {
+       "k": "arrow",
+       "d": "M60 160 C70 190 140 190 160 160"
+      }
+     ]
+    },
+    {
+     "text": "Pull so the two loops lock end to end, like a square knot. Not folded over.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M96 8 V120"
+      },
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M104 8 V120"
+      },
+      {
+       "k": "knot",
+       "c": "a",
+       "x": 100,
+       "y": 128,
+       "r": 7
+      },
+      {
+       "k": "sinker",
+       "x": 100,
+       "y": 158
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "NetKnots: Loop to loop",
+     "url": "https://www.netknots.com/index.php?cID=359"
+    },
+    {
+     "title": "Take Me Fishing: Loop to loop connection",
+     "url": "https://www.takemefishing.org/how-to-fish/how-tie-fishing-knots/loop-to-loop-knot-connection"
+    }
+   ]
+  },
+  {
+   "id": "bowline",
+   "name": "Bowline",
+   "kind": "loop",
+   "use": "A fixed loop that does not slip. Used for breakaway rigging on the swordfish drop.",
+   "match": [
+    "bowline",
+    "bow line"
+   ],
+   "steps": [
+    {
+     "text": "Make a small loop near the end, with the end on top.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 8 V80"
+      },
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 80 C70 80 70 120 100 120 C130 120 130 90 106 86 L120 170"
+      }
+     ]
+    },
+    {
+     "text": "Bring the end up through the small loop from underneath.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 8 V80"
+      },
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 80 C70 80 70 120 100 120 C130 120 130 90 106 86"
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M120 170 C160 160 140 100 100 100 L104 60"
+      },
+      {
+       "k": "arrow",
+       "d": "M150 140 C150 110 130 96 112 94"
+      }
+     ]
+    },
+    {
+     "text": "Pass the end around behind the standing line.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 8 V80"
+      },
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 80 C70 80 70 120 100 120 C130 120 130 90 106 86"
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M100 100 L106 50 C110 36 80 36 84 50 L92 70"
+      },
+      {
+       "k": "arrow",
+       "d": "M130 40 C100 20 70 30 76 48"
+      }
+     ]
+    },
+    {
+     "text": "Bring the end back down through the small loop. Pull tight.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 8 V96"
+      },
+      {
+       "k": "knot",
+       "c": "a",
+       "x": 100,
+       "y": 104,
+       "r": 9
+      },
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M94 112 V160 C94 186 120 186 120 160 V112"
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M104 112 L108 130"
+      },
+      {
+       "k": "arrow",
+       "d": "M60 60 V20"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Animated Knots by Grog",
+     "url": "https://www.animatedknots.com/bowline-knot"
+    },
+    {
+     "title": "Royal Museums Greenwich: How to tie a bowline",
+     "url": "https://www.rmg.co.uk/stories/topics/how-tie-bowline-knot"
+    }
+   ]
+  },
+  {
+   "id": "haywire-twist",
+   "name": "Haywire twist",
+   "kind": "wire",
+   "use": "Single-strand wire to a hook, swivel or lure.",
+   "match": [
+    "haywire"
+   ],
+   "steps": [
+    {
+     "text": "Pass about 6 in of wire through the eye and bend it back over the wire.",
+     "art": [
+      {
+       "k": "line",
+       "c": "w",
+       "d": "M100 8 V168"
+      },
+      {
+       "k": "line",
+       "c": "w",
+       "d": "M100 168 C100 188 120 188 120 168 L70 100"
+      },
+      {
+       "k": "eye",
+       "x": 100,
+       "y": 168,
+       "r": 9
+      }
+     ]
+    },
+    {
+     "text": "Pinch the cross. Twist both wires together, crossing wider than 90 degrees. 4 to 5 twists.",
+     "art": [
+      {
+       "k": "line",
+       "c": "w",
+       "d": "M100 8 V100"
+      },
+      {
+       "k": "twist",
+       "x": 104,
+       "y1": 100,
+       "y2": 160,
+       "n": 5,
+       "w": 9,
+       "c1": "w",
+       "c2": "w"
+      },
+      {
+       "k": "line",
+       "c": "w",
+       "d": "M100 160 V168 C100 188 120 188 120 168 L108 160"
+      },
+      {
+       "k": "line",
+       "c": "w",
+       "d": "M104 100 L60 70"
+      },
+      {
+       "k": "eye",
+       "x": 100,
+       "y": 168,
+       "r": 9
+      },
+      {
+       "k": "text",
+       "x": 150,
+       "y": 130,
+       "t": "5x"
+      }
+     ]
+    },
+    {
+     "text": "Bend the tag straight out. Make 4 to 5 tight barrel wraps with no gaps.",
+     "art": [
+      {
+       "k": "line",
+       "c": "w",
+       "d": "M100 8 V100"
+      },
+      {
+       "k": "coil",
+       "c": "w",
+       "x": 100,
+       "y1": 70,
+       "y2": 100,
+       "n": 5,
+       "w": 8
+      },
+      {
+       "k": "twist",
+       "x": 104,
+       "y1": 100,
+       "y2": 160,
+       "n": 5,
+       "w": 9,
+       "c1": "w",
+       "c2": "w"
+      },
+      {
+       "k": "line",
+       "c": "w",
+       "d": "M100 160 V168 C100 188 120 188 120 168 L108 160"
+      },
+      {
+       "k": "line",
+       "c": "w",
+       "d": "M108 70 L150 70"
+      },
+      {
+       "k": "eye",
+       "x": 100,
+       "y": 168,
+       "r": 9
+      },
+      {
+       "k": "text",
+       "x": 150,
+       "y": 90,
+       "t": "5x"
+      }
+     ]
+    },
+    {
+     "text": "Bend the tag into a handle. Rock it back and forth until it snaps at the last wrap. Do not cut it.",
+     "art": [
+      {
+       "k": "line",
+       "c": "w",
+       "d": "M100 8 V100"
+      },
+      {
+       "k": "coil",
+       "c": "w",
+       "x": 100,
+       "y1": 70,
+       "y2": 100,
+       "n": 5,
+       "w": 8
+      },
+      {
+       "k": "twist",
+       "x": 104,
+       "y1": 100,
+       "y2": 160,
+       "n": 5,
+       "w": 9,
+       "c1": "w",
+       "c2": "w"
+      },
+      {
+       "k": "line",
+       "c": "w",
+       "d": "M100 160 V168 C100 188 120 188 120 168 L108 160"
+      },
+      {
+       "k": "line",
+       "c": "w",
+       "d": "M108 70 L130 70 L130 40 L150 40"
+      },
+      {
+       "k": "eye",
+       "x": 100,
+       "y": 168,
+       "r": 9
+      },
+      {
+       "k": "arrow",
+       "d": "M160 70 C176 50 176 30 160 14"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "NetKnots",
+     "url": "https://www.netknots.com/fishing_knots/haywire-twist"
+    },
+    {
+     "title": "Cast and Spear: Haywire twist",
+     "url": "https://castandspear.com/haywire-twist/"
+    }
+   ],
+   "note": "NetKnots says at least 3 1/2 twists and about 5 barrel wraps. Cutters leave a sharp burr."
+  },
+  {
+   "id": "crimp",
+   "name": "Crimp a loop",
+   "aka": [
+    "Crimp sleeve"
+   ],
+   "kind": "wire",
+   "use": "Heavy mono or cable to a hook or swivel with a sleeve. Common from 80 lb up.",
+   "match": [
+    "crimp"
+   ],
+   "steps": [
+    {
+     "text": "Pick a sleeve that fits the leader snugly. Slide it on.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M100 8 V180"
+      },
+      {
+       "k": "sleeve",
+       "x": 100,
+       "y": 100,
+       "w": 22,
+       "h": 40
+      },
+      {
+       "k": "text",
+       "x": 140,
+       "y": 100,
+       "t": "sleeve"
+      }
+     ]
+    },
+    {
+     "text": "Pass the leader through the eye (add chafe tube or a thimble), then back through the sleeve.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M96 8 V168 C96 190 110 190 110 168 V60"
+      },
+      {
+       "k": "sleeve",
+       "x": 103,
+       "y": 100,
+       "w": 22,
+       "h": 40
+      },
+      {
+       "k": "eye",
+       "x": 103,
+       "y": 168,
+       "r": 9
+      },
+      {
+       "k": "arrow",
+       "d": "M140 170 C150 140 140 110 122 100"
+      }
+     ]
+    },
+    {
+     "text": "Make the loop small, just big enough not to kink. Leave a short tag.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M96 8 V150 C96 170 110 170 110 150 V80"
+      },
+      {
+       "k": "sleeve",
+       "x": 103,
+       "y": 110,
+       "w": 22,
+       "h": 40
+      },
+      {
+       "k": "eye",
+       "x": 103,
+       "y": 158,
+       "r": 9
+      }
+     ]
+    },
+    {
+     "text": "Crimp with the matching die. Long sleeve: 2 crimps, each 2 to 4 mm from the ends. Keep off the very edge.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M96 8 V150 C96 170 110 170 110 150 V80"
+      },
+      {
+       "k": "sleeve",
+       "x": 103,
+       "y": 110,
+       "w": 22,
+       "h": 40
+      },
+      {
+       "k": "press",
+       "x": 103,
+       "y": 96
+      },
+      {
+       "k": "press",
+       "x": 103,
+       "y": 124
+      },
+      {
+       "k": "eye",
+       "x": 103,
+       "y": 158,
+       "r": 9
+      }
+     ]
+    },
+    {
+     "text": "Melt the tag into a blob with a lighter. Test pull hard.",
+     "art": [
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M96 8 V150 C96 170 110 170 110 150 V88"
+      },
+      {
+       "k": "sleeve",
+       "x": 103,
+       "y": 110,
+       "w": 22,
+       "h": 40
+      },
+      {
+       "k": "blob",
+       "x": 110,
+       "y": 86
+      },
+      {
+       "k": "eye",
+       "x": 103,
+       "y": 158,
+       "r": 9
+      },
+      {
+       "k": "arrow",
+       "d": "M60 80 V20"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Sport Fishing: How to make good crimps",
+     "url": "https://www.sportfishingmag.com/story/gear/how-to-make-good-crimps/"
+    },
+    {
+     "title": "Salt Water Sportsman: Crimping on mono and cable",
+     "url": "https://saltwatersportsman.com/crimping-on-mono-and-cable"
+    }
+   ],
+   "note": "Double-barrel copper sleeves for 130 lb and under, oval aluminum for 150 lb and up (Sport Fishing). For cable, bury the tag inside the sleeve."
+  }
+ ]
+}

@@ -6,8 +6,8 @@
     - On install, it downloads every file the app needs into a cache.
     - On every request, it answers from the cache first, and falls back to
       the network only for files it does not have.
-    - data/rigs.json is the exception: it is fetched from the network first
-      (falling back to the saved copy), so new rigs appear without a bump.
+    - data/rigs.json and data/knots.json are the exception: they are fetched from the network first
+      (falling back to the saved copy), so new rigs and knots appear without a bump.
     - When you change any other app file, bump CACHE_VERSION below. The browser
       sees sw.js changed, installs the new version, and the old cache is
       deleted on activate.
@@ -15,7 +15,7 @@
   Note: the very first visit must be online.
 */
 
-const CACHE_VERSION = 'v1';  // bump to v2, v3... after changing app files
+const CACHE_VERSION = 'v2';  // bump to v2, v3... after changing app files
 const CACHE_PREFIX = 'rigbook-';               // only ever touch our own caches
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
 
@@ -25,10 +25,13 @@ const APP_FILES = [
   './',
   'index.html',
   'css/app.css',
+  'css/knots.css',
   'js/symbols.js',
   'js/diagram.js',
+  'js/knots.js',
   'js/app.js',
   'data/rigs.json',
+  'data/knots.json',
   'manifest.webmanifest',
   'icons/icon.svg',
   'icons/icon-192.png',
@@ -69,7 +72,7 @@ self.addEventListener('fetch', (event) => {
 
   // The rig data: try the network first so new rigs show up right away,
   // and fall back to the saved copy when offline.
-  if (url.pathname.endsWith('/data/rigs.json')) {
+  if (url.pathname.endsWith('/data/rigs.json') || url.pathname.endsWith('/data/knots.json')) {
     event.respondWith(
       fetch(req, { cache: 'no-cache' }).then((res) => {
         if (res.ok) {
