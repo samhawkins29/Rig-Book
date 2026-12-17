@@ -8,6 +8,8 @@
     #/rig/<id>/step/<n>    Rig card: section n of the rig (1 = top)
     #/rig/<id>/parts       Parts list: what to pull from the tackle bag
     #/symbols              Test page showing every part symbol
+    #/rig/<id>/pics/<n>    Picture gallery: diagram, 3D view, tackle layout,
+                           knot steps and photos, one per screen
     #/knots                All knot and crimp guides
     #/knot/<id>/step/<n>   Knot guide: step n of how to tie it (see knots.js)
 
@@ -88,11 +90,25 @@
     return rigs.find((r) => r.id === id);
   }
 
+  // Small marker for sizes filled in from a sizing chart (not the rig's own source).
+  function matched(p) {
+    return p && p.sizeFrom === 'chart' ? ' <span class="matched" title="Matched from a sizing chart">matched</span>' : '';
+  }
+
+  // Who a rig comes from, in a few words: "Capt. Billy Wells, Mexican Gulf Fishing Co."
+  function creditLine(rig) {
+    if (rig.origin === 'samuel') return "Samuel's own setup";
+    const who = [rig.captain, rig.boat].filter(Boolean).join(', ');
+    if (who) return who;
+    const s = (rig.sources || [])[0];
+    return s ? (s.title || '').split(':')[0] : 'Researched';
+  }
+
   // Short label for a part: "Shock leader, 200 lb".
   function shortLabel(p) {
     const name = p.label || RigSymbols.typeName(p.type);
     const count = p.count > 1 ? ` &times;${p.count}` : '';
-    const size = p.size ? `, ${esc(p.size)}` : (p.size === null ? ', <span class="notset">size not set</span>' : '');
+    const size = p.size ? `, ${esc(p.size)}${matched(p)}` : (p.size === null ? ', <span class="notset">size not set</span>' : '');
     const length = p.length ? `, ${esc(p.length)}` : '';
     return `${esc(name)}${count}${size}${length}`;
   }
@@ -158,16 +174,72 @@
   /* Screens                                                             */
   /* ------------------------------------------------------------------ */
 
+  /*
+    SORTING ON HOME
+    One "Sort" button cycles through four ways to group the rigs. A single
+    tap on the glasses changes it, and the choice is remembered.
+  */
+  const SORTS = [
+    { id: 'type', label: 'Type' },
+    { id: 'captain', label: 'Captain' },
+    { id: 'level', label: 'Level' },
+    { id: 'fish', label: 'Fish' }
+  ];
+
+  function getSort() {
+    try { return localStorage.getItem('rigbook.sort') || 'type'; } catch (e) { return 'type'; }
+  }
+  function setSort(id) {
+    try { localStorage.setItem('rigbook.sort', id); } catch (e) { /* storage can fail; ignore */ }
+  }
+
+  // Returns [{ label, rigs: [...] }] for the chosen sort.
+  function groupRigs(sortId) {
+    const groups = [];
+    const add = (label, r) => {
+      let g = groups.find((x) => x.label === label);
+      if (!g) { g = { label, rigs: [] }; groups.push(g); }
+      g.rigs.push(r);
+    };
+    if (sortId === 'type') {
+      CATEGORIES.forEach((cat) => rigs.filter((r) => r.category === cat.id).forEach((r) => add(cat.label, r)));
+    } else if (sortId === 'captain') {
+      rigs.filter((r) => r.origin === 'samuel').forEach((r) => add('My rigs', r));
+      rigs.filter((r) => r.origin !== 'samuel' && r.captain)
+        .sort((a, b) => a.captain.localeCompare(b.captain))
+        .forEach((r) => add(r.captain, r));
+      rigs.filter((r) => r.origin !== 'samuel' && !r.captain).forEach((r) => add('Other sources', r));
+    } else if (sortId === 'level') {
+      rigs.filter((r) => r.origin === 'samuel').forEach((r) => add('My rigs', r));
+      ['popular', 'advanced', 'captain'].forEach((t) =>
+        rigs.filter((r) => r.origin !== 'samuel' && r.tier === t).forEach((r) => add(TIERS[t], r)));
+      rigs.filter((r) => r.origin !== 'samuel' && !TIERS[r.tier]).forEach((r) => add('Other', r));
+    } else {
+      // Fish: grouped by the first target species, A to Z.
+      const fish = (r) => {
+        const f = (r.targets || [])[0] || 'Other';
+        return f.charAt(0).toUpperCase() + f.slice(1).toLowerCase();   // "wahoo" and "Wahoo" group together
+      };
+      rigs.slice().sort((a, b) => fish(a).localeCompare(fish(b))).forEach((r) => add(fish(r), r));
+    }
+    return groups;
+  }
+
   function renderHome() {
     titleEl.textContent = 'Rig Book';
-    let html = '';
-    CATEGORIES.forEach((cat) => {
-      const list = rigs.filter((r) => r.category === cat.id);
-      if (!list.length) return;
-      html += `<section class="group"><h2>${cat.label}</h2><ul class="rig-list">`;
+    const sortId = getSort();
+    const sort = SORTS.find((s) => s.id === sortId) || SORTS[0];
+    let html = `<div class="sort-row">
+                  <button type="button" class="btn" id="sort-btn">Sort: ${sort.label}</button>
+                  <a class="btn" id="knots-top" href="#/knots">Knots</a>
+                </div>`;
+    groupRigs(sort.id).forEach((group) => {
+      const list = group.rigs;
+      html += `<section class="group"><h2>${esc(group.label)}</h2><ul class="rig-list">`;
       list.forEach((r) => {
-        const tag = r.origin === 'samuel' ? 'My rig' : (TIERS[r.tier] || '');
-        const targets = [tag, (r.targets || []).join(', ')].filter(Boolean).join(' · ');
+        // One short line under the name: who it is from and the fish.
+        const from = r.origin === 'samuel' ? 'My rig' : (r.captain || TIERS[r.tier] || '');
+        const targets = [from, (r.targets || []).join(', ')].filter(Boolean).join(' · ');
         html += `<li><a class="rig-link" id="rig-${esc(r.id)}" href="#/rig/${encodeURIComponent(r.id)}">
                    <span class="rig-name">${esc(r.name)}</span>
                    ${targets ? `<span class="rig-sub">${esc(targets)}</span>` : ''}
@@ -182,8 +254,15 @@
              </footer>`;
     app.innerHTML = html;
     updateOfflineStatus();
+    document.getElementById('sort-btn').addEventListener('click', () => {
+      const next = SORTS[(SORTS.indexOf(sort) + 1) % SORTS.length];
+      setSort(next.id);
+      lastRigId = null;
+      focusAfterRender = 'sort-btn';   // stay on the button so you can tap again
+      render();
+    });
     // Put focus back on the rig you just left, so Back feels natural.
-    if (lastRigId) focusAfterRender = 'rig-' + lastRigId;
+    if (lastRigId && !focusAfterRender) focusAfterRender = 'rig-' + lastRigId;
   }
 
   function renderOverview(rig) {
@@ -210,9 +289,11 @@
       <div class="overview">
         <div class="overview-art">${RigDiagram.overviewSvg(rig)}</div>
         <div class="overview-info">
+          <p class="credit-line">From: ${esc(creditLine(rig))}</p>
           ${rig.summary ? `<p class="summary">${esc(rig.summary)}</p>` : ''}
           <nav class="actions">
             <a class="btn primary" id="start-btn" href="${base}/step/1">Step through</a>
+            <a class="btn" id="pics-btn" href="${base}/pics/1">Pictures</a>
             <a class="btn" id="parts-btn" href="${base}/parts">Parts list</a>
           </nav>
           ${list}
@@ -263,6 +344,8 @@
     } else {
       const c = rig.connections[i - 1];
       joinHtml = `<div class="field join"><span class="field-name">Joined above with</span> ${connectionText(c)}</div>`;
+      // Crimp sleeves carry their own size (sometimes matched from a chart).
+      if (c && c.size) joinHtml += `<div class="field"><span class="field-name">Sleeve</span> ${esc(c.size)}${matched(c)}</div>`;
       joinHtml += knotLink(c, rig.parts[i - 1], p, 'knot-btn');
       if (c && c.notes) joinHtml += `<p class="note">${esc(c.notes)}</p>`;
     }
@@ -292,7 +375,7 @@
           <p class="counter">Part ${i + 1} of ${total}</p>
           <h2 class="part-name">${esc(p.label || RigSymbols.typeName(p.type))}${p.count > 1 ? ` &times;${p.count}` : ''}</h2>
           ${p.label && p.label !== RigSymbols.typeName(p.type) ? `<p class="part-type">${esc(RigSymbols.typeName(p.type))}</p>` : ''}
-          ${field('Size', p.size)}
+          ${p.size ? `<div class="field"><span class="field-name">Size</span> ${esc(p.size)}${matched(p)}</div>` : field('Size', p.size)}
           ${field('Length', p.length)}
           ${joinHtml}
           ${p.notes ? `<p class="note">${esc(p.notes)}</p>` : ''}
@@ -456,6 +539,91 @@
     if (!focusAfterRender || (focusAfterRender === 'prev-btn' && isFirst)) focusAfterRender = 'next-btn';
   }
 
+  /* ---------------- Picture gallery ---------------- */
+
+  /*
+    Build the list of pictures for one rig. Each picture is
+    { title, text, credit, html } where html is an <svg> or <img>.
+    Everything except photos is drawn from the rig data, so it works offline.
+  */
+  function rigPictures(rig) {
+    const credit = creditLine(rig);
+    const pics = [
+      { title: 'Rig diagram', text: 'The whole rig, top to bottom.', credit, html: RigDiagram.overviewSvg(rig) }
+    ];
+    if (window.RigRender3D) {
+      pics.push({ title: '3D view', text: 'How the rig hangs in the water.', credit: credit + ' (drawn by Rig Book)', html: RigRender3D.hanging(rig) });
+      pics.push({ title: 'Tackle laid out', text: 'Everything to pull from the bag.', credit: credit + ' (drawn by Rig Book)', html: RigRender3D.flatLay(rig) });
+    }
+    // Photos (need a connection the first time; then cached).
+    (rig.photos || []).forEach((ph) => {
+      pics.push({
+        title: 'Photo',
+        text: ph.caption || '',
+        credit: [ph.credit, ph.license].filter(Boolean).join(', '),
+        link: ph.page,
+        html: `<img class="pic-photo" src="${esc(ph.src)}" alt="${esc(ph.caption || 'Photo')}"
+                    onerror="this.replaceWith(Object.assign(document.createElement('p'),{className:'status',textContent:'Photo needs a connection the first time.'}))">`
+      });
+    });
+    // Every knot used in this rig, one picture per step.
+    const seen = [];
+    const addKnot = (c, upper, lower) => {
+      const k = window.RigKnots && RigKnots.forConnection(c, upper, lower);
+      if (!k || seen.includes(k.id)) return;
+      seen.push(k.id);
+      const from = (k.sources || []).map((s) => s.title.split(':')[0]).join(', ');
+      k.steps.forEach((st, i) => {
+        pics.push({ title: `${k.name}, step ${i + 1} of ${k.steps.length}`, text: st.text, credit: from, html: RigKnots.stepSvg(k, i) });
+      });
+    };
+    (rig.connections || []).forEach((c, i) => addKnot(c, rig.parts[i], rig.parts[i + 1]));
+    rig.parts.forEach((p) => {
+      if (!p.branch || !p.branch.connections) return;
+      p.branch.connections.forEach((c, j) => addKnot(c, j === 0 ? p : p.branch.parts[j - 1], p.branch.parts[j]));
+    });
+    return pics;
+  }
+
+  // One picture per screen. Next/Previous replace the history entry, like the rig card.
+  function renderPictures(rig, n) {
+    lastRigId = rig.id;
+    const pics = rigPictures(rig);
+    const total = pics.length;
+    const i = Math.min(Math.max(n, 1), total) - 1;
+    const pic = pics[i];
+    const isFirst = i === 0, isLast = i === total - 1;
+    titleEl.textContent = rig.name;
+
+    app.innerHTML = `
+      <div class="gallery">
+        <div class="pic-art">${pic.html}</div>
+        <div class="pic-caption">
+          <span class="counter">${i + 1} / ${total}</span>
+          <strong>${esc(pic.title)}</strong>
+          ${pic.text ? `<span class="pic-text">${esc(pic.text)}</span>` : ''}
+          <span class="pic-credit">Source: ${pic.link ? `<a href="${esc(pic.link)}" target="_blank" rel="noopener">${esc(pic.credit)}</a>` : esc(pic.credit)}</span>
+        </div>
+        <nav class="step-nav">
+          <button type="button" class="btn" id="prev-btn" ${isFirst ? 'disabled' : ''}>&#8592; Previous</button>
+          <button type="button" class="btn primary" id="next-btn">${isLast ? 'Done' : 'Next &#8594;'}</button>
+        </nav>
+      </div>`;
+
+    const base = `#/rig/${encodeURIComponent(rig.id)}/pics/`;
+    document.getElementById('prev-btn').addEventListener('click', () => {
+      if (isFirst) return;
+      focusAfterRender = 'prev-btn';
+      replaceRoute(base + i);
+    });
+    document.getElementById('next-btn').addEventListener('click', () => {
+      if (isLast) { backBtn.click(); return; }
+      focusAfterRender = 'next-btn';
+      replaceRoute(base + (i + 2));
+    });
+    if (!focusAfterRender || (focusAfterRender === 'prev-btn' && isFirst)) focusAfterRender = 'next-btn';
+  }
+
   function renderNotFound() {
     titleEl.textContent = 'Not found';
     app.innerHTML = '<p>That screen does not exist.</p><p><a class="btn" id="home-link" href="#/">Home</a></p>';
@@ -483,6 +651,7 @@
       const rig = findRig(parts[1]);
       if (parts[2] === 'step') renderStep(rig, parseInt(parts[3], 10) || 1);
       else if (parts[2] === 'parts') renderParts(rig);
+      else if (parts[2] === 'pics') renderPictures(rig, parseInt(parts[3], 10) || 1);
       else renderOverview(rig);
     } else renderNotFound();
 

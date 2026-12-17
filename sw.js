@@ -15,7 +15,7 @@
   Note: the very first visit must be online.
 */
 
-const CACHE_VERSION = 'v2';  // bump to v2, v3... after changing app files
+const CACHE_VERSION = 'v3';  // bump to v2, v3... after changing app files
 const CACHE_PREFIX = 'rigbook-';               // only ever touch our own caches
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
 
@@ -29,6 +29,7 @@ const APP_FILES = [
   'js/symbols.js',
   'js/diagram.js',
   'js/knots.js',
+  'js/render3d.js',
   'js/app.js',
   'data/rigs.json',
   'data/knots.json',
@@ -55,7 +56,7 @@ self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys().then((names) => Promise.all(
       names
-        .filter((n) => n.startsWith(CACHE_PREFIX) && n !== CACHE_NAME)
+        .filter((n) => n.startsWith(CACHE_PREFIX) && n !== CACHE_NAME && n !== CACHE_PREFIX + 'photos')
         .map((n) => caches.delete(n))
     )).then(() => self.clients.claim())
   );
@@ -65,6 +66,19 @@ self.addEventListener('activate', (event) => {
 self.addEventListener('fetch', (event) => {
   const req = event.request;
   const url = new URL(req.url);
+
+  // Photos from Wikimedia Commons: save a copy the first time each one is
+  // seen, so it shows offline afterwards.
+  if (req.method === 'GET' && url.hostname === 'upload.wikimedia.org') {
+    event.respondWith(
+      caches.open(CACHE_PREFIX + 'photos').then((cache) =>
+        cache.match(req).then((hit) => hit || fetch(req).then((res) => {
+          cache.put(req, res.clone());
+          return res;
+        })))
+    );
+    return;
+  }
 
   // Only handle GET requests for this site. Leave everything else alone
   // (for example the source links to fishing websites).
