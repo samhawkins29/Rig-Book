@@ -33,3 +33,13 @@
 .knot-legend span::before { content: ""; display: inline-block; width: 1.2em; height: 0.25em; margin-right: 0.3em; vertical-align: middle; border-radius: 1em; }
 .lg-a { color: var(--mono); } .lg-a::before { background: var(--mono); }
 .lg-b { color: var(--braid); } .lg-b::before { background: var(--braid); }
+
+/* Size charts (#/knot/<id>/sizes). */
+.size-rules { color: var(--muted); font-size: 0.85rem; padding-left: 1.1rem; margin: 0 0 0.6rem; }
+.size-group { border: 2px solid #333; border-radius: 0.4rem; margin-bottom: 0.4rem; padding: 0 0.5rem; }
+.size-group summary { font-weight: 700; padding: 0.4rem 0; cursor: pointer; }
+.size-group summary:focus { outline: 5px solid var(--focus); outline-offset: 3px; background: #262626; }
+.size-table { border-collapse: collapse; width: 100%; margin-bottom: 0.3rem; }
+.size-table th { text-align: left; color: var(--muted); font-size: 0.8rem; font-weight: 400; }
+.size-table td { padding: 0.15rem 0.4rem 0.15rem 0; border-top: 1px solid #222; }
+.size-table td:last-child { color: var(--accent); font-weight: 700; }

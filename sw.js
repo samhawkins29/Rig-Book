@@ -6,7 +6,7 @@
     - On install, it downloads every file the app needs into a cache.
     - On every request, it answers from the cache first, and falls back to
       the network only for files it does not have.
-    - data/rigs.json and data/knots.json are the exception: they are fetched from the network first
+    - data/rigs.json, data/knots.json and data/sizing.json are the exception: they are fetched from the network first
       (falling back to the saved copy), so new rigs and knots appear without a bump.
     - When you change any other app file, bump CACHE_VERSION below. The browser
       sees sw.js changed, installs the new version, and the old cache is
@@ -32,6 +32,7 @@ const APP_FILES = [
   'js/app.js',
   'data/rigs.json',
   'data/knots.json',
+  'data/sizing.json',
   'manifest.webmanifest',
   'icons/icon.svg',
   'icons/icon-192.png',
@@ -72,7 +73,7 @@ self.addEventListener('fetch', (event) => {
 
   // The rig data: try the network first so new rigs show up right away,
   // and fall back to the saved copy when offline.
-  if (url.pathname.endsWith('/data/rigs.json') || url.pathname.endsWith('/data/knots.json')) {
+  if (url.pathname.endsWith('/data/rigs.json') || url.pathname.endsWith('/data/knots.json') || url.pathname.endsWith('/data/sizing.json')) {
     event.respondWith(
       fetch(req, { cache: 'no-cache' }).then((res) => {
         if (res.ok) {

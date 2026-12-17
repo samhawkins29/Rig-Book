@@ -10,6 +10,7 @@
     #/symbols              Test page showing every part symbol
     #/knots                All knot and crimp guides
     #/knot/<id>/step/<n>   Knot guide: step n of how to tie it (see knots.js)
+    #/knot/<id>/sizes      Sleeve or swivel size chart for that knot
 
   NAVIGATION AND BACK
     - Moving between screens uses ordinary links (<a href="#/...">). The
@@ -433,6 +434,7 @@
           <p class="knot-text">${esc(knot.steps[i].text)}</p>
           ${isLast && knot.note ? `<p class="note">${esc(knot.note)}</p>` : ''}
           ${isFirst ? '<p class="knot-legend"><span class="lg-a">main line</span> <span class="lg-b">tag or leader</span></p>' : ''}
+          ${RigKnots.hasSizes(knot) ? `<a class="btn knot-btn" id="sizes-btn" href="#/knot/${encodeURIComponent(knot.id)}/sizes">${esc(knot.sizes.label || 'Sizes')}</a>` : ''}
           <p class="knot-credit">From: ${esc(credit)}</p>
         </div>
         <nav class="step-nav">
@@ -454,6 +456,13 @@
       replaceRoute(base + (i + 2));
     });
     if (!focusAfterRender || (focusAfterRender === 'prev-btn' && isFirst)) focusAfterRender = 'next-btn';
+  }
+
+  // Sleeve or swivel size chart for a knot (a separate screen; Back returns to the step).
+  function renderKnotSizes(knot) {
+    titleEl.textContent = knot.name + ': ' + (knot.sizes.label || 'Sizes').toLowerCase();
+    app.innerHTML = `<div class="sizes">${RigKnots.sizesHtml(knot)}</div>`;
+    focusAfterRender = 'first-size';
   }
 
   function renderNotFound() {
@@ -478,6 +487,7 @@
     if (route === '') renderHome();
     else if (route === 'symbols') renderSymbols();
     else if (route === 'knots') renderKnotList();
+    else if (route === 'knot' && RigKnots.get(parts[1]) && parts[2] === 'sizes' && RigKnots.hasSizes(RigKnots.get(parts[1]))) renderKnotSizes(RigKnots.get(parts[1]));
     else if (route === 'knot' && RigKnots.get(parts[1])) renderKnotStep(RigKnots.get(parts[1]), parseInt(parts[3], 10) || 1);
     else if (route === 'rig' && findRig(parts[1])) {
       const rig = findRig(parts[1]);
