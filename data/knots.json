@@ -22,6 +22,10 @@
  "knots": [
   {
    "id": "uni-knot",
+   "sizes": {
+    "table": "swivels",
+    "label": "Swivel sizes"
+   },
    "name": "Uni knot",
    "aka": [
     "Duncan loop",
@@ -232,6 +236,10 @@
   },
   {
    "id": "palomar",
+   "sizes": {
+    "table": "swivels",
+    "label": "Swivel sizes"
+   },
    "name": "Palomar knot",
    "kind": "terminal",
    "use": "Line or braid to a hook, swivel or jig. Very strong and easy.",
@@ -407,6 +415,10 @@
   },
   {
    "id": "improved-clinch",
+   "sizes": {
+    "table": "swivels",
+    "label": "Swivel sizes"
+   },
    "name": "Improved clinch knot",
    "aka": [
     "Clinch knot"
@@ -610,6 +622,10 @@
   },
   {
    "id": "trilene",
+   "sizes": {
+    "table": "swivels",
+    "label": "Swivel sizes"
+   },
    "name": "Trilene knot",
    "kind": "terminal",
    "use": "Mono or fluoro to a hook or swivel. Two passes through the eye.",
@@ -2623,6 +2639,10 @@
   },
   {
    "id": "haywire-twist",
+   "sizes": {
+    "table": "swivels",
+    "label": "Swivel sizes"
+   },
    "name": "Haywire twist",
    "kind": "wire",
    "use": "Single-strand wire to a hook, swivel or lure.",
@@ -2808,6 +2828,14 @@
   },
   {
    "id": "crimp",
+   "sizes": {
+    "table": "crimps",
+    "lines": [
+     "mono",
+     "cable"
+    ],
+    "label": "Sleeve sizes"
+   },
    "name": "Crimp a loop",
    "aka": [
     "Crimp sleeve"

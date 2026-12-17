@@ -23,6 +23,11 @@
     { k: "text",   x, y, t }          a short label such as "5x"
   Colors (c): "a" = main line (cyan), "b" = tag or leader (yellow), "w" = wire.
 
+  SIZE CHARTS
+    A knot with "sizes": { "table": "crimps" | "swivels", "lines": [...] }
+    gets a button to a chart from data/sizing.json (made by the rig research,
+    every row has a source link).
+
   MATCHING A RIG CONNECTION TO A KNOT
     1. If the connection in rigs.json has "knot": "<id>", use that knot.
     2. Otherwise look for each knot's "match" words in the connection name
@@ -41,6 +46,7 @@
 
   let knots = [];
   let kinds = [];
+  let sizing = null;   // data/sizing.json: sleeve and swivel charts by line test
 
   // Download data/knots.json once. The app keeps working if it fails;
   // rig connections just won't show a "How to tie" button.
@@ -54,6 +60,63 @@
     } catch (err) {
       console.warn('Knot guides not loaded:', err);
     }
+    // The size charts are optional: without them the "sizes" button is hidden.
+    try {
+      const res = await fetch('data/sizing.json');
+      if (res.ok) sizing = await res.json();
+    } catch (err) {
+      console.warn('Size charts not loaded:', err);
+    }
+  }
+
+  /* ---------------- size charts ---------------- */
+
+  // Does this knot have a size chart we can show? (knot.sizes in knots.json)
+  function hasSizes(knot) {
+    return !!(knot && knot.sizes && sizing && sizing[knot.sizes.table]);
+  }
+
+  // HTML for a knot's size chart: a few rules of thumb, then one fold-out
+  // list per brand ("Momoi: 60-90 lb -> 1.1 mm"). <details> is a real
+  // control, so the glasses can open and close each brand with a tap.
+  function sizesHtml(knot) {
+    if (!hasSizes(knot)) return '';
+    const cfg = knot.sizes;
+    const isCrimp = cfg.table === 'crimps';
+    let rows = sizing[cfg.table];
+    if (cfg.lines) rows = rows.filter((r) => cfg.lines.includes(r.line));
+
+    // Group rows by brand (and line or swivel type), keeping the file's order.
+    const groups = [];
+    rows.forEach((r) => {
+      const name = isCrimp ? `${r.brand} (${r.line === 'cable' ? 'cable' : 'mono / fluoro'})` : `${r.brand}: ${r.type}`;
+      let g = groups.find((x) => x.name === name);
+      if (!g) { g = { name, rows: [], sources: [] }; groups.push(g); }
+      g.rows.push(r);
+      if (r.source && !g.sources.includes(r.source)) g.sources.push(r.source);
+    });
+
+    const word = isCrimp ? 'sleeve' : 'swivel';
+    const rules = (sizing.rules || []).filter((r) => r.rule.toLowerCase().includes(word)).slice(0, 3);
+
+    let html = `<p class="knot-text">Match the ${word} to your ${isCrimp ? 'leader' : 'line'} test. Pick a brand:</p>`;
+    groups.forEach((g, i) => {
+      html += `<details class="size-group"><summary${i === 0 ? ' id="first-size"' : ''}>${esc(g.name)}</summary><table class="size-table">
+        <tr><th>${isCrimp ? 'Leader' : 'Rated'}</th><th>${isCrimp ? 'Sleeve' : 'Size'}</th></tr>`;
+      g.rows.forEach((r) => {
+        html += isCrimp
+          ? `<tr><td>${esc(r.lbRange)}</td><td>${esc(r.sleeve)}</td></tr>`
+          : `<tr><td>${esc(r.lbTest)}</td><td>${esc(r.swivelSize)}</td></tr>`;
+      });
+      html += '</table>';
+      html += g.sources.map((u) => `<a class="small-link" href="${esc(u)}" target="_blank" rel="noopener">Source</a>`).join(' ');
+      html += '</details>';
+    });
+    // Rules of thumb go last, so the charts are the first thing you reach.
+    if (rules.length) {
+      html += '<h2>Tips</h2><ul class="size-rules">' + rules.map((r) => `<li>${esc(r.rule)}</li>`).join('') + '</ul>';
+    }
+    return html;
   }
 
   function get(id) { return knots.find((k) => k.id === id) || null; }
@@ -174,6 +237,8 @@
     all: () => knots,
     kinds: () => kinds,
     forConnection,
-    stepSvg
+    stepSvg,
+    hasSizes,
+    sizesHtml
   };
 })();

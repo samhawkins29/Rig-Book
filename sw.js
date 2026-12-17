@@ -6,7 +6,7 @@
     - On install, it downloads every file the app needs into a cache.
     - On every request, it answers from the cache first, and falls back to
       the network only for files it does not have.
-    - data/rigs.json and data/knots.json are the exception: they are fetched from the network first
+    - data/rigs.json, data/knots.json and data/sizing.json are the exception: they are fetched from the network first
       (falling back to the saved copy), so new rigs and knots appear without a bump.
     - When you change any other app file, bump CACHE_VERSION below. The browser
       sees sw.js changed, installs the new version, and the old cache is
@@ -15,7 +15,7 @@
   Note: the very first visit must be online.
 */
 
-const CACHE_VERSION = 'v3';  // bump to v2, v3... after changing app files
+const CACHE_VERSION = 'v4';  // bump to v2, v3... after changing app files
 const CACHE_PREFIX = 'rigbook-';               // only ever touch our own caches
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
 
@@ -33,6 +33,7 @@ const APP_FILES = [
   'js/app.js',
   'data/rigs.json',
   'data/knots.json',
+  'data/sizing.json',
   'manifest.webmanifest',
   'icons/icon.svg',
   'icons/icon-192.png',
@@ -73,7 +74,9 @@ self.addEventListener('fetch', (event) => {
     event.respondWith(
       caches.open(CACHE_PREFIX + 'photos').then((cache) =>
         cache.match(req).then((hit) => hit || fetch(req).then((res) => {
-          cache.put(req, res.clone());
+          // Keep only good responses. (A cross-site image may come back
+          // "opaque", which can't be checked; we keep those too.)
+          if (res.ok || res.type === 'opaque') cache.put(req, res.clone());
           return res;
         })))
     );
@@ -86,7 +89,7 @@ self.addEventListener('fetch', (event) => {
 
   // The rig data: try the network first so new rigs show up right away,
   // and fall back to the saved copy when offline.
-  if (url.pathname.endsWith('/data/rigs.json') || url.pathname.endsWith('/data/knots.json')) {
+  if (url.pathname.endsWith('/data/rigs.json') || url.pathname.endsWith('/data/knots.json') || url.pathname.endsWith('/data/sizing.json')) {
     event.respondWith(
       fetch(req, { cache: 'no-cache' }).then((res) => {
         if (res.ok) {

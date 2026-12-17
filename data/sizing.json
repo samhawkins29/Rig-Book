@@ -1,0 +1,1297 @@
+{
+ "crimps": [
+  {
+   "line": "mono",
+   "lbRange": "up to 50 lb",
+   "lineDiameter": "up to 0.62 mm",
+   "sleeve": "Jinkai size K",
+   "sleeveType": "aluminum",
+   "brand": "Jinkai",
+   "crimpTool": "Not stated by source; Oval/double-barrel crimper with round dies; hand swage up to ~200 lb, bench swage above 200 lb (per Saltwater Sportsman)",
+   "source": "https://www.tomostackle.com/jinkai-crimping-sleeves-50pk",
+   "notes": "Jinkai chart is published as sleeve LETTER -> Jinkai line test + line DIAMETER; it gives no sleeve inner diameter. Some retailers (fishermansheadquarters.com) list the line-diameter mm figure as if it were the sleeve size."
+  },
+  {
+   "line": "mono",
+   "lbRange": "60-100 lb",
+   "lineDiameter": "0.74-1.00 mm",
+   "sleeve": "Jinkai size J",
+   "sleeveType": "aluminum",
+   "brand": "Jinkai",
+   "crimpTool": "Not stated by source; Oval/double-barrel crimper with round dies; hand swage up to ~200 lb, bench swage above 200 lb (per Saltwater Sportsman)",
+   "source": "https://www.tomostackle.com/jinkai-crimping-sleeves-50pk",
+   "notes": "Jinkai chart is published as sleeve LETTER -> Jinkai line test + line DIAMETER; it gives no sleeve inner diameter. Some retailers (fishermansheadquarters.com) list the line-diameter mm figure as if it were the sleeve size."
+  },
+  {
+   "line": "mono",
+   "lbRange": "120-150 lb",
+   "lineDiameter": "1.04-1.17 mm",
+   "sleeve": "Jinkai size I / LI",
+   "sleeveType": "aluminum",
+   "brand": "Jinkai",
+   "crimpTool": "Not stated by source; Oval/double-barrel crimper with round dies; hand swage up to ~200 lb, bench swage above 200 lb (per Saltwater Sportsman)",
+   "source": "https://www.tomostackle.com/jinkai-crimping-sleeves-50pk",
+   "notes": "Jinkai chart is published as sleeve LETTER -> Jinkai line test + line DIAMETER; it gives no sleeve inner diameter. Some retailers (fishermansheadquarters.com) list the line-diameter mm figure as if it were the sleeve size."
+  },
+  {
+   "line": "mono",
+   "lbRange": "175-250 lb",
+   "lineDiameter": "1.28-1.47 mm",
+   "sleeve": "Jinkai size G / H",
+   "sleeveType": "aluminum",
+   "brand": "Jinkai",
+   "crimpTool": "Not stated by source; Oval/double-barrel crimper with round dies; hand swage up to ~200 lb, bench swage above 200 lb (per Saltwater Sportsman)",
+   "source": "https://www.tomostackle.com/jinkai-crimping-sleeves-50pk",
+   "notes": "Jinkai chart is published as sleeve LETTER -> Jinkai line test + line DIAMETER; it gives no sleeve inner diameter. Some retailers (fishermansheadquarters.com) list the line-diameter mm figure as if it were the sleeve size. Cross-check: brands disagree in this band (Momoi 1.3 mm L for 150-200 and 1.6 mm G for 220-250; Grand Slam 1.7 mm E for 200; Mustad 1.8 mm for 200). Test-fit leader."
+  },
+  {
+   "line": "mono",
+   "lbRange": "175-200 lb",
+   "lineDiameter": "1.28-1.47 mm",
+   "sleeve": "Jinkai size SG (short)",
+   "sleeveType": "aluminum",
+   "brand": "Jinkai",
+   "crimpTool": "Not stated by source; Oval/double-barrel crimper with round dies; hand swage up to ~200 lb, bench swage above 200 lb (per Saltwater Sportsman)",
+   "source": "https://www.tomostackle.com/jinkai-crimping-sleeves-50pk",
+   "notes": "Jinkai chart is published as sleeve LETTER -> Jinkai line test + line DIAMETER; it gives no sleeve inner diameter. Some retailers (fishermansheadquarters.com) list the line-diameter mm figure as if it were the sleeve size."
+  },
+  {
+   "line": "mono",
+   "lbRange": "300 lb",
+   "lineDiameter": "1.56 mm",
+   "sleeve": "Jinkai size F / SF (short)",
+   "sleeveType": "aluminum",
+   "brand": "Jinkai",
+   "crimpTool": "Not stated by source; Oval/double-barrel crimper with round dies; hand swage up to ~200 lb, bench swage above 200 lb (per Saltwater Sportsman)",
+   "source": "https://www.tomostackle.com/jinkai-crimping-sleeves-50pk",
+   "notes": "Jinkai chart is published as sleeve LETTER -> Jinkai line test + line DIAMETER; it gives no sleeve inner diameter. Some retailers (fishermansheadquarters.com) list the line-diameter mm figure as if it were the sleeve size. Cross-check 300 lb: Momoi E 2.0 mm, Hi-Seas Grand Slam D 2.0 mm (250-300), Mustad 2.1 mm, Billfisher brass 2.2B (300-400), AFW 10F8 2.44 mm (250-400) -- broadly consistent at ~2.0-2.2 mm sleeve."
+  },
+  {
+   "line": "mono",
+   "lbRange": "400 lb",
+   "lineDiameter": "1.81 mm",
+   "sleeve": "Jinkai size E",
+   "sleeveType": "aluminum",
+   "brand": "Jinkai",
+   "crimpTool": "Not stated by source; Oval/double-barrel crimper with round dies; hand swage up to ~200 lb, bench swage above 200 lb (per Saltwater Sportsman)",
+   "source": "https://www.tomostackle.com/jinkai-crimping-sleeves-50pk",
+   "notes": "Jinkai chart is published as sleeve LETTER -> Jinkai line test + line DIAMETER; it gives no sleeve inner diameter. Some retailers (fishermansheadquarters.com) list the line-diameter mm figure as if it were the sleeve size."
+  },
+  {
+   "line": "mono",
+   "lbRange": "500 lb",
+   "lineDiameter": "2.00 mm",
+   "sleeve": "Jinkai size D",
+   "sleeveType": "aluminum",
+   "brand": "Jinkai",
+   "crimpTool": "Not stated by source; Oval/double-barrel crimper with round dies; hand swage up to ~200 lb, bench swage above 200 lb (per Saltwater Sportsman)",
+   "source": "https://www.tomostackle.com/jinkai-crimping-sleeves-50pk",
+   "notes": "Jinkai chart is published as sleeve LETTER -> Jinkai line test + line DIAMETER; it gives no sleeve inner diameter. Some retailers (fishermansheadquarters.com) list the line-diameter mm figure as if it were the sleeve size."
+  },
+  {
+   "line": "mono",
+   "lbRange": "600 lb",
+   "lineDiameter": "2.25 mm",
+   "sleeve": "Jinkai size C",
+   "sleeveType": "aluminum",
+   "brand": "Jinkai",
+   "crimpTool": "Not stated by source; Oval/double-barrel crimper with round dies; hand swage up to ~200 lb, bench swage above 200 lb (per Saltwater Sportsman)",
+   "source": "https://www.tomostackle.com/jinkai-crimping-sleeves-50pk",
+   "notes": "Jinkai chart is published as sleeve LETTER -> Jinkai line test + line DIAMETER; it gives no sleeve inner diameter. Some retailers (fishermansheadquarters.com) list the line-diameter mm figure as if it were the sleeve size."
+  },
+  {
+   "line": "mono",
+   "lbRange": "700 lb",
+   "lineDiameter": "2.65 mm",
+   "sleeve": "Jinkai size B",
+   "sleeveType": "aluminum",
+   "brand": "Jinkai",
+   "crimpTool": "Not stated by source; Oval/double-barrel crimper with round dies; hand swage up to ~200 lb, bench swage above 200 lb (per Saltwater Sportsman)",
+   "source": "https://www.tomostackle.com/jinkai-crimping-sleeves-50pk",
+   "notes": "Jinkai chart is published as sleeve LETTER -> Jinkai line test + line DIAMETER; it gives no sleeve inner diameter. Some retailers (fishermansheadquarters.com) list the line-diameter mm figure as if it were the sleeve size."
+  },
+  {
+   "line": "mono",
+   "lbRange": "920 lb",
+   "lineDiameter": "3.00 mm",
+   "sleeve": "Jinkai size A",
+   "sleeveType": "aluminum",
+   "brand": "Jinkai",
+   "crimpTool": "Not stated by source; Oval/double-barrel crimper with round dies; hand swage up to ~200 lb, bench swage above 200 lb (per Saltwater Sportsman)",
+   "source": "https://www.tomostackle.com/jinkai-crimping-sleeves-50pk",
+   "notes": "Jinkai chart is published as sleeve LETTER -> Jinkai line test + line DIAMETER; it gives no sleeve inner diameter. Some retailers (fishermansheadquarters.com) list the line-diameter mm figure as if it were the sleeve size."
+  },
+  {
+   "line": "mono",
+   "lbRange": "16-50 lb",
+   "lineDiameter": null,
+   "sleeve": "0.8 mm (Momoi size S)",
+   "sleeveType": "aluminum (Silver Lock)",
+   "brand": "Momoi",
+   "crimpTool": "Not stated by source; Oval/double-barrel crimper with round dies; hand swage up to ~200 lb, bench swage above 200 lb (per Saltwater Sportsman)",
+   "source": "https://thetackleroom.com/products/momoi-silver-lock-sleeves",
+   "notes": "Momoi page lists two different sizes both labelled 'M' (3.7 mm 700 lb and 1.1 mm 60-90 lb); page does not say whether mm is sleeve ID."
+  },
+  {
+   "line": "mono",
+   "lbRange": "60-90 lb",
+   "lineDiameter": null,
+   "sleeve": "1.1 mm (Momoi size M (small))",
+   "sleeveType": "aluminum (Silver Lock)",
+   "brand": "Momoi",
+   "crimpTool": "Not stated by source; Oval/double-barrel crimper with round dies; hand swage up to ~200 lb, bench swage above 200 lb (per Saltwater Sportsman)",
+   "source": "https://thetackleroom.com/products/momoi-silver-lock-sleeves",
+   "notes": "Momoi page lists two different sizes both labelled 'M' (3.7 mm 700 lb and 1.1 mm 60-90 lb); page does not say whether mm is sleeve ID."
+  },
+  {
+   "line": "mono",
+   "lbRange": "130-150 lb",
+   "lineDiameter": null,
+   "sleeve": "1.3 mm (Momoi size LL (short))",
+   "sleeveType": "aluminum (Silver Lock)",
+   "brand": "Momoi",
+   "crimpTool": "Not stated by source; Oval/double-barrel crimper with round dies; hand swage up to ~200 lb, bench swage above 200 lb (per Saltwater Sportsman)",
+   "source": "https://thetackleroom.com/products/momoi-silver-lock-sleeves",
+   "notes": "Momoi page lists two different sizes both labelled 'M' (3.7 mm 700 lb and 1.1 mm 60-90 lb); page does not say whether mm is sleeve ID."
+  },
+  {
+   "line": "mono",
+   "lbRange": "150-200 lb",
+   "lineDiameter": null,
+   "sleeve": "1.3 mm (Momoi size L)",
+   "sleeveType": "aluminum (Silver Lock)",
+   "brand": "Momoi",
+   "crimpTool": "Not stated by source; Oval/double-barrel crimper with round dies; hand swage up to ~200 lb, bench swage above 200 lb (per Saltwater Sportsman)",
+   "source": "https://thetackleroom.com/products/momoi-silver-lock-sleeves",
+   "notes": "Momoi page lists two different sizes both labelled 'M' (3.7 mm 700 lb and 1.1 mm 60-90 lb); page does not say whether mm is sleeve ID. CONFLICT: Saltwater Sportsman notes a 200 lb mono measuring 1.48 mm will not fit a 1.3 mm sleeve; Hi-Seas Grand Slam uses 1.7 mm and Mustad 1.8 mm for 200 lb. Treat 1.3 mm as 150 lb max unless leader diameter is confirmed."
+  },
+  {
+   "line": "mono",
+   "lbRange": "150 lb",
+   "lineDiameter": null,
+   "sleeve": "1.35 mm (Momoi size H)",
+   "sleeveType": "aluminum (Silver Lock)",
+   "brand": "Momoi",
+   "crimpTool": "Not stated by source; Oval/double-barrel crimper with round dies; hand swage up to ~200 lb, bench swage above 200 lb (per Saltwater Sportsman)",
+   "source": "https://thetackleroom.com/products/momoi-silver-lock-sleeves",
+   "notes": "Momoi page lists two different sizes both labelled 'M' (3.7 mm 700 lb and 1.1 mm 60-90 lb); page does not say whether mm is sleeve ID."
+  },
+  {
+   "line": "mono",
+   "lbRange": "220-250 lb",
+   "lineDiameter": null,
+   "sleeve": "1.6 mm (Momoi size G / SG (short))",
+   "sleeveType": "aluminum (Silver Lock)",
+   "brand": "Momoi",
+   "crimpTool": "Not stated by source; Oval/double-barrel crimper with round dies; hand swage up to ~200 lb, bench swage above 200 lb (per Saltwater Sportsman)",
+   "source": "https://thetackleroom.com/products/momoi-silver-lock-sleeves",
+   "notes": "Momoi page lists two different sizes both labelled 'M' (3.7 mm 700 lb and 1.1 mm 60-90 lb); page does not say whether mm is sleeve ID. Agrees with Saltwater Sportsman / Poveromo (1.6 mm for 220-250 lb). Disagrees with Grand Slam (D 2.0 mm for 250-300) and Billfisher brass (1.9B for 250)."
+  },
+  {
+   "line": "mono",
+   "lbRange": "250 lb",
+   "lineDiameter": null,
+   "sleeve": "1.8 mm (Momoi size F / SF (short))",
+   "sleeveType": "aluminum (Silver Lock)",
+   "brand": "Momoi",
+   "crimpTool": "Not stated by source; Oval/double-barrel crimper with round dies; hand swage up to ~200 lb, bench swage above 200 lb (per Saltwater Sportsman)",
+   "source": "https://thetackleroom.com/products/momoi-silver-lock-sleeves",
+   "notes": "Momoi page lists two different sizes both labelled 'M' (3.7 mm 700 lb and 1.1 mm 60-90 lb); page does not say whether mm is sleeve ID."
+  },
+  {
+   "line": "mono",
+   "lbRange": "300 lb",
+   "lineDiameter": null,
+   "sleeve": "2.0 mm (Momoi size E)",
+   "sleeveType": "aluminum (Silver Lock)",
+   "brand": "Momoi",
+   "crimpTool": "Not stated by source; Oval/double-barrel crimper with round dies; hand swage up to ~200 lb, bench swage above 200 lb (per Saltwater Sportsman)",
+   "source": "https://thetackleroom.com/products/momoi-silver-lock-sleeves",
+   "notes": "Momoi page lists two different sizes both labelled 'M' (3.7 mm 700 lb and 1.1 mm 60-90 lb); page does not say whether mm is sleeve ID."
+  },
+  {
+   "line": "mono",
+   "lbRange": "400-450 lb",
+   "lineDiameter": null,
+   "sleeve": "2.2 mm (Momoi size D)",
+   "sleeveType": "aluminum (Silver Lock)",
+   "brand": "Momoi",
+   "crimpTool": "Not stated by source; Oval/double-barrel crimper with round dies; hand swage up to ~200 lb, bench swage above 200 lb (per Saltwater Sportsman)",
+   "source": "https://thetackleroom.com/products/momoi-silver-lock-sleeves",
+   "notes": "Momoi page lists two different sizes both labelled 'M' (3.7 mm 700 lb and 1.1 mm 60-90 lb); page does not say whether mm is sleeve ID."
+  },
+  {
+   "line": "mono",
+   "lbRange": "480 lb",
+   "lineDiameter": null,
+   "sleeve": "2.5 mm (Momoi size C)",
+   "sleeveType": "aluminum (Silver Lock)",
+   "brand": "Momoi",
+   "crimpTool": "Not stated by source; Oval/double-barrel crimper with round dies; hand swage up to ~200 lb, bench swage above 200 lb (per Saltwater Sportsman)",
+   "source": "https://thetackleroom.com/products/momoi-silver-lock-sleeves",
+   "notes": "Momoi page lists two different sizes both labelled 'M' (3.7 mm 700 lb and 1.1 mm 60-90 lb); page does not say whether mm is sleeve ID."
+  },
+  {
+   "line": "mono",
+   "lbRange": "500 lb",
+   "lineDiameter": null,
+   "sleeve": "2.9 mm (Momoi size B)",
+   "sleeveType": "aluminum (Silver Lock)",
+   "brand": "Momoi",
+   "crimpTool": "Not stated by source; Oval/double-barrel crimper with round dies; hand swage up to ~200 lb, bench swage above 200 lb (per Saltwater Sportsman)",
+   "source": "https://thetackleroom.com/products/momoi-silver-lock-sleeves",
+   "notes": "Momoi page lists two different sizes both labelled 'M' (3.7 mm 700 lb and 1.1 mm 60-90 lb); page does not say whether mm is sleeve ID."
+  },
+  {
+   "line": "mono",
+   "lbRange": "600 lb",
+   "lineDiameter": null,
+   "sleeve": "3.3 mm (Momoi size A)",
+   "sleeveType": "aluminum (Silver Lock)",
+   "brand": "Momoi",
+   "crimpTool": "Not stated by source; Oval/double-barrel crimper with round dies; hand swage up to ~200 lb, bench swage above 200 lb (per Saltwater Sportsman)",
+   "source": "https://thetackleroom.com/products/momoi-silver-lock-sleeves",
+   "notes": "Momoi page lists two different sizes both labelled 'M' (3.7 mm 700 lb and 1.1 mm 60-90 lb); page does not say whether mm is sleeve ID."
+  },
+  {
+   "line": "mono",
+   "lbRange": "700 lb",
+   "lineDiameter": null,
+   "sleeve": "3.7 mm (Momoi size M (large))",
+   "sleeveType": "aluminum (Silver Lock)",
+   "brand": "Momoi",
+   "crimpTool": "Not stated by source; Oval/double-barrel crimper with round dies; hand swage up to ~200 lb, bench swage above 200 lb (per Saltwater Sportsman)",
+   "source": "https://thetackleroom.com/products/momoi-silver-lock-sleeves",
+   "notes": "Momoi page lists two different sizes both labelled 'M' (3.7 mm 700 lb and 1.1 mm 60-90 lb); page does not say whether mm is sleeve ID."
+  },
+  {
+   "line": "mono",
+   "lbRange": "50 lb",
+   "lineDiameter": null,
+   "sleeve": "0.8 mm (Grand Slam size J)",
+   "sleeveType": "aluminum (oval)",
+   "brand": "Hi-Seas Grand Slam (AFW)",
+   "crimpTool": "Standard oval-jaw crimper (Diamond, AFW or similar); heavy-duty crimper such as Diamond CH18 for 2.8 mm and larger (per retailer page)",
+   "source": "https://thetackleroom.com/products/grand-slam-aluminum-crimp-sleeves",
+   "notes": "Retailer page rates by 'leader' test (mono implied; AFW says sleeves are sized to Grand Slam mono leader). The brief's 'Hi-Seas Quick Crimp' line could not be found as a separate product; Grand Slam is Hi-Seas' aluminum mono sleeve."
+  },
+  {
+   "line": "mono",
+   "lbRange": "60-80 lb",
+   "lineDiameter": null,
+   "sleeve": "1.0 mm (Grand Slam size I)",
+   "sleeveType": "aluminum (oval)",
+   "brand": "Hi-Seas Grand Slam (AFW)",
+   "crimpTool": "Standard oval-jaw crimper (Diamond, AFW or similar); heavy-duty crimper such as Diamond CH18 for 2.8 mm and larger (per retailer page)",
+   "source": "https://thetackleroom.com/products/grand-slam-aluminum-crimp-sleeves",
+   "notes": "Retailer page rates by 'leader' test (mono implied; AFW says sleeves are sized to Grand Slam mono leader). The brief's 'Hi-Seas Quick Crimp' line could not be found as a separate product; Grand Slam is Hi-Seas' aluminum mono sleeve."
+  },
+  {
+   "line": "mono",
+   "lbRange": "100 lb",
+   "lineDiameter": null,
+   "sleeve": "1.2 mm (Grand Slam size H)",
+   "sleeveType": "aluminum (oval)",
+   "brand": "Hi-Seas Grand Slam (AFW)",
+   "crimpTool": "Standard oval-jaw crimper (Diamond, AFW or similar); heavy-duty crimper such as Diamond CH18 for 2.8 mm and larger (per retailer page)",
+   "source": "https://thetackleroom.com/products/grand-slam-aluminum-crimp-sleeves",
+   "notes": "Retailer page rates by 'leader' test (mono implied; AFW says sleeves are sized to Grand Slam mono leader). The brief's 'Hi-Seas Quick Crimp' line could not be found as a separate product; Grand Slam is Hi-Seas' aluminum mono sleeve."
+  },
+  {
+   "line": "mono",
+   "lbRange": "130 lb",
+   "lineDiameter": null,
+   "sleeve": "1.3 mm (Grand Slam size G)",
+   "sleeveType": "aluminum (oval)",
+   "brand": "Hi-Seas Grand Slam (AFW)",
+   "crimpTool": "Standard oval-jaw crimper (Diamond, AFW or similar); heavy-duty crimper such as Diamond CH18 for 2.8 mm and larger (per retailer page)",
+   "source": "https://thetackleroom.com/products/grand-slam-aluminum-crimp-sleeves",
+   "notes": "Retailer page rates by 'leader' test (mono implied; AFW says sleeves are sized to Grand Slam mono leader). The brief's 'Hi-Seas Quick Crimp' line could not be found as a separate product; Grand Slam is Hi-Seas' aluminum mono sleeve."
+  },
+  {
+   "line": "mono",
+   "lbRange": "150 lb",
+   "lineDiameter": null,
+   "sleeve": "1.5 mm (Grand Slam size F)",
+   "sleeveType": "aluminum (oval)",
+   "brand": "Hi-Seas Grand Slam (AFW)",
+   "crimpTool": "Standard oval-jaw crimper (Diamond, AFW or similar); heavy-duty crimper such as Diamond CH18 for 2.8 mm and larger (per retailer page)",
+   "source": "https://thetackleroom.com/products/grand-slam-aluminum-crimp-sleeves",
+   "notes": "Retailer page rates by 'leader' test (mono implied; AFW says sleeves are sized to Grand Slam mono leader). The brief's 'Hi-Seas Quick Crimp' line could not be found as a separate product; Grand Slam is Hi-Seas' aluminum mono sleeve."
+  },
+  {
+   "line": "mono",
+   "lbRange": "200 lb",
+   "lineDiameter": null,
+   "sleeve": "1.7 mm (Grand Slam size E)",
+   "sleeveType": "aluminum (oval)",
+   "brand": "Hi-Seas Grand Slam (AFW)",
+   "crimpTool": "Standard oval-jaw crimper (Diamond, AFW or similar); heavy-duty crimper such as Diamond CH18 for 2.8 mm and larger (per retailer page)",
+   "source": "https://thetackleroom.com/products/grand-slam-aluminum-crimp-sleeves",
+   "notes": "Retailer page rates by 'leader' test (mono implied; AFW says sleeves are sized to Grand Slam mono leader). The brief's 'Hi-Seas Quick Crimp' line could not be found as a separate product; Grand Slam is Hi-Seas' aluminum mono sleeve."
+  },
+  {
+   "line": "mono",
+   "lbRange": "250-300 lb",
+   "lineDiameter": null,
+   "sleeve": "2.0 mm (Grand Slam size D)",
+   "sleeveType": "aluminum (oval)",
+   "brand": "Hi-Seas Grand Slam (AFW)",
+   "crimpTool": "Standard oval-jaw crimper (Diamond, AFW or similar); heavy-duty crimper such as Diamond CH18 for 2.8 mm and larger (per retailer page)",
+   "source": "https://thetackleroom.com/products/grand-slam-aluminum-crimp-sleeves",
+   "notes": "Retailer page rates by 'leader' test (mono implied; AFW says sleeves are sized to Grand Slam mono leader). The brief's 'Hi-Seas Quick Crimp' line could not be found as a separate product; Grand Slam is Hi-Seas' aluminum mono sleeve."
+  },
+  {
+   "line": "mono",
+   "lbRange": "400 lb",
+   "lineDiameter": null,
+   "sleeve": "2.3 mm (Grand Slam size C)",
+   "sleeveType": "aluminum (oval)",
+   "brand": "Hi-Seas Grand Slam (AFW)",
+   "crimpTool": "Standard oval-jaw crimper (Diamond, AFW or similar); heavy-duty crimper such as Diamond CH18 for 2.8 mm and larger (per retailer page)",
+   "source": "https://thetackleroom.com/products/grand-slam-aluminum-crimp-sleeves",
+   "notes": "Retailer page rates by 'leader' test (mono implied; AFW says sleeves are sized to Grand Slam mono leader). The brief's 'Hi-Seas Quick Crimp' line could not be found as a separate product; Grand Slam is Hi-Seas' aluminum mono sleeve."
+  },
+  {
+   "line": "mono",
+   "lbRange": "500 lb",
+   "lineDiameter": null,
+   "sleeve": "2.8 mm (Grand Slam size B)",
+   "sleeveType": "aluminum (oval)",
+   "brand": "Hi-Seas Grand Slam (AFW)",
+   "crimpTool": "Standard oval-jaw crimper (Diamond, AFW or similar); heavy-duty crimper such as Diamond CH18 for 2.8 mm and larger (per retailer page)",
+   "source": "https://thetackleroom.com/products/grand-slam-aluminum-crimp-sleeves",
+   "notes": "Retailer page rates by 'leader' test (mono implied; AFW says sleeves are sized to Grand Slam mono leader). The brief's 'Hi-Seas Quick Crimp' line could not be found as a separate product; Grand Slam is Hi-Seas' aluminum mono sleeve. Momoi lists 2.9 mm for 500 lb (vs 2.8 mm here)."
+  },
+  {
+   "line": "mono",
+   "lbRange": "600 lb",
+   "lineDiameter": null,
+   "sleeve": "3.3 mm (Grand Slam size A)",
+   "sleeveType": "aluminum (oval)",
+   "brand": "Hi-Seas Grand Slam (AFW)",
+   "crimpTool": "Standard oval-jaw crimper (Diamond, AFW or similar); heavy-duty crimper such as Diamond CH18 for 2.8 mm and larger (per retailer page)",
+   "source": "https://thetackleroom.com/products/grand-slam-aluminum-crimp-sleeves",
+   "notes": "Retailer page rates by 'leader' test (mono implied; AFW says sleeves are sized to Grand Slam mono leader). The brief's 'Hi-Seas Quick Crimp' line could not be found as a separate product; Grand Slam is Hi-Seas' aluminum mono sleeve."
+  },
+  {
+   "line": "mono",
+   "lbRange": "60-80 lb",
+   "lineDiameter": null,
+   "sleeve": "1.0B",
+   "sleeveType": "double barrel brass",
+   "brand": "Billfisher (Sea Striker) Double Sleeves",
+   "crimpTool": "Not stated by source; Oval/double-barrel crimper with round dies; hand swage up to ~200 lb, bench swage above 200 lb (per Saltwater Sportsman)",
+   "source": "https://tackleexpress.com/products/sea-striker-billfisher-double-sleeves",
+   "notes": "Retailer lists code only; mm not stated (code number presumably mm). 1.6B for 150-200 lb conflicts with Momoi 1.3 mm L for 150-200 and Grand Slam 1.5 mm for 150 / 1.7 mm for 200."
+  },
+  {
+   "line": "mono",
+   "lbRange": "125-130 lb",
+   "lineDiameter": null,
+   "sleeve": "1.3B",
+   "sleeveType": "double barrel brass",
+   "brand": "Billfisher (Sea Striker) Double Sleeves",
+   "crimpTool": "Not stated by source; Oval/double-barrel crimper with round dies; hand swage up to ~200 lb, bench swage above 200 lb (per Saltwater Sportsman)",
+   "source": "https://tackleexpress.com/products/sea-striker-billfisher-double-sleeves",
+   "notes": "Retailer lists code only; mm not stated (code number presumably mm). 1.6B for 150-200 lb conflicts with Momoi 1.3 mm L for 150-200 and Grand Slam 1.5 mm for 150 / 1.7 mm for 200."
+  },
+  {
+   "line": "mono",
+   "lbRange": "150-200 lb",
+   "lineDiameter": null,
+   "sleeve": "1.6B",
+   "sleeveType": "double barrel brass",
+   "brand": "Billfisher (Sea Striker) Double Sleeves",
+   "crimpTool": "Not stated by source; Oval/double-barrel crimper with round dies; hand swage up to ~200 lb, bench swage above 200 lb (per Saltwater Sportsman)",
+   "source": "https://tackleexpress.com/products/sea-striker-billfisher-double-sleeves",
+   "notes": "Retailer lists code only; mm not stated (code number presumably mm). 1.6B for 150-200 lb conflicts with Momoi 1.3 mm L for 150-200 and Grand Slam 1.5 mm for 150 / 1.7 mm for 200."
+  },
+  {
+   "line": "mono",
+   "lbRange": "250 lb",
+   "lineDiameter": null,
+   "sleeve": "1.9B",
+   "sleeveType": "double barrel brass",
+   "brand": "Billfisher (Sea Striker) Double Sleeves",
+   "crimpTool": "Not stated by source; Oval/double-barrel crimper with round dies; hand swage up to ~200 lb, bench swage above 200 lb (per Saltwater Sportsman)",
+   "source": "https://tackleexpress.com/products/sea-striker-billfisher-double-sleeves",
+   "notes": "Retailer lists code only; mm not stated (code number presumably mm). 1.6B for 150-200 lb conflicts with Momoi 1.3 mm L for 150-200 and Grand Slam 1.5 mm for 150 / 1.7 mm for 200."
+  },
+  {
+   "line": "mono",
+   "lbRange": "300-400 lb",
+   "lineDiameter": null,
+   "sleeve": "2.2B",
+   "sleeveType": "double barrel brass",
+   "brand": "Billfisher (Sea Striker) Double Sleeves",
+   "crimpTool": "Not stated by source; Oval/double-barrel crimper with round dies; hand swage up to ~200 lb, bench swage above 200 lb (per Saltwater Sportsman)",
+   "source": "https://tackleexpress.com/products/sea-striker-billfisher-double-sleeves",
+   "notes": "Retailer lists code only; mm not stated (code number presumably mm). 1.6B for 150-200 lb conflicts with Momoi 1.3 mm L for 150-200 and Grand Slam 1.5 mm for 150 / 1.7 mm for 200."
+  },
+  {
+   "line": "mono",
+   "lbRange": "125-150 lb",
+   "lineDiameter": null,
+   "sleeve": "1.5 mm",
+   "sleeveType": "aluminum",
+   "brand": "Billfisher Aluminum Sleeves",
+   "crimpTool": "Not stated by source; Oval/double-barrel crimper with round dies; hand swage up to ~200 lb, bench swage above 200 lb (per Saltwater Sportsman)",
+   "source": "https://sodiumusa.com/products/billfisher-aluminum-sleeves",
+   "notes": "Retailer gives lb only for these three sizes (also sold: 0.8, 1.2, 2.0 with no rating). 1.7 for 200 lb agrees with Grand Slam E 1.7 mm."
+  },
+  {
+   "line": "mono",
+   "lbRange": "200 lb",
+   "lineDiameter": null,
+   "sleeve": "1.7 mm",
+   "sleeveType": "aluminum",
+   "brand": "Billfisher Aluminum Sleeves",
+   "crimpTool": "Not stated by source; Oval/double-barrel crimper with round dies; hand swage up to ~200 lb, bench swage above 200 lb (per Saltwater Sportsman)",
+   "source": "https://sodiumusa.com/products/billfisher-aluminum-sleeves",
+   "notes": "Retailer gives lb only for these three sizes (also sold: 0.8, 1.2, 2.0 with no rating). 1.7 for 200 lb agrees with Grand Slam E 1.7 mm."
+  },
+  {
+   "line": "mono",
+   "lbRange": "400+ lb",
+   "lineDiameter": null,
+   "sleeve": "2.3 mm",
+   "sleeveType": "aluminum",
+   "brand": "Billfisher Aluminum Sleeves",
+   "crimpTool": "Not stated by source; Oval/double-barrel crimper with round dies; hand swage up to ~200 lb, bench swage above 200 lb (per Saltwater Sportsman)",
+   "source": "https://sodiumusa.com/products/billfisher-aluminum-sleeves",
+   "notes": "Retailer gives lb only for these three sizes (also sold: 0.8, 1.2, 2.0 with no rating). 1.7 for 200 lb agrees with Grand Slam E 1.7 mm."
+  },
+  {
+   "line": "mono",
+   "lbRange": "40 lb",
+   "lineDiameter": null,
+   "sleeve": "0.8 mm",
+   "sleeveType": "double barrel (black nickel finish)",
+   "brand": "Mustad DLT012",
+   "crimpTool": "Not stated by source; Oval/double-barrel crimper with round dies; hand swage up to ~200 lb, bench swage above 200 lb (per Saltwater Sportsman)",
+   "source": "https://mustad-fishing.com/us/product/dlt012",
+   "notes": "Mustad lists a 'Test Rating' per size, not explicitly a line type. Mono assumed; verify for wire."
+  },
+  {
+   "line": "mono",
+   "lbRange": "80 lb",
+   "lineDiameter": null,
+   "sleeve": "1.0 mm",
+   "sleeveType": "double barrel (black nickel finish)",
+   "brand": "Mustad DLT012",
+   "crimpTool": "Not stated by source; Oval/double-barrel crimper with round dies; hand swage up to ~200 lb, bench swage above 200 lb (per Saltwater Sportsman)",
+   "source": "https://mustad-fishing.com/us/product/dlt012",
+   "notes": "Mustad lists a 'Test Rating' per size, not explicitly a line type. Mono assumed; verify for wire."
+  },
+  {
+   "line": "mono",
+   "lbRange": "100 lb",
+   "lineDiameter": null,
+   "sleeve": "1.2 mm",
+   "sleeveType": "double barrel (black nickel finish)",
+   "brand": "Mustad DLT012",
+   "crimpTool": "Not stated by source; Oval/double-barrel crimper with round dies; hand swage up to ~200 lb, bench swage above 200 lb (per Saltwater Sportsman)",
+   "source": "https://mustad-fishing.com/us/product/dlt012",
+   "notes": "Mustad lists a 'Test Rating' per size, not explicitly a line type. Mono assumed; verify for wire."
+  },
+  {
+   "line": "mono",
+   "lbRange": "150 lb",
+   "lineDiameter": null,
+   "sleeve": "1.5 mm",
+   "sleeveType": "double barrel (black nickel finish)",
+   "brand": "Mustad DLT012",
+   "crimpTool": "Not stated by source; Oval/double-barrel crimper with round dies; hand swage up to ~200 lb, bench swage above 200 lb (per Saltwater Sportsman)",
+   "source": "https://mustad-fishing.com/us/product/dlt012",
+   "notes": "Mustad lists a 'Test Rating' per size, not explicitly a line type. Mono assumed; verify for wire."
+  },
+  {
+   "line": "mono",
+   "lbRange": "200 lb",
+   "lineDiameter": null,
+   "sleeve": "1.8 mm",
+   "sleeveType": "double barrel (black nickel finish)",
+   "brand": "Mustad DLT012",
+   "crimpTool": "Not stated by source; Oval/double-barrel crimper with round dies; hand swage up to ~200 lb, bench swage above 200 lb (per Saltwater Sportsman)",
+   "source": "https://mustad-fishing.com/us/product/dlt012",
+   "notes": "Mustad lists a 'Test Rating' per size, not explicitly a line type. Mono assumed; verify for wire."
+  },
+  {
+   "line": "mono",
+   "lbRange": "300 lb",
+   "lineDiameter": null,
+   "sleeve": "2.1 mm",
+   "sleeveType": "double barrel (black nickel finish)",
+   "brand": "Mustad DLT012",
+   "crimpTool": "Not stated by source; Oval/double-barrel crimper with round dies; hand swage up to ~200 lb, bench swage above 200 lb (per Saltwater Sportsman)",
+   "source": "https://mustad-fishing.com/us/product/dlt012",
+   "notes": "Mustad lists a 'Test Rating' per size, not explicitly a line type. Mono assumed; verify for wire."
+  },
+  {
+   "line": "mono",
+   "lbRange": "400 lb",
+   "lineDiameter": null,
+   "sleeve": "2.6 mm",
+   "sleeveType": "double barrel (black nickel finish)",
+   "brand": "Mustad DLT012",
+   "crimpTool": "Not stated by source; Oval/double-barrel crimper with round dies; hand swage up to ~200 lb, bench swage above 200 lb (per Saltwater Sportsman)",
+   "source": "https://mustad-fishing.com/us/product/dlt012",
+   "notes": "Mustad lists a 'Test Rating' per size, not explicitly a line type. Mono assumed; verify for wire."
+  },
+  {
+   "line": "mono",
+   "lbRange": "100 lb",
+   "lineDiameter": null,
+   "sleeve": "4F8 (1.12 mm)",
+   "sleeveType": "double barrel, black oxide",
+   "brand": "AFW",
+   "crimpTool": "Not stated by source; Oval/double-barrel crimper with round dies; hand swage up to ~200 lb, bench swage above 200 lb (per Saltwater Sportsman)",
+   "source": "https://tomostackle.com/afw-double-barrel-leader-sleeves"
+  },
+  {
+   "line": "cable",
+   "lbRange": "90-175 lb (49-strand)",
+   "lineDiameter": null,
+   "sleeve": "4F8 (1.12 mm)",
+   "sleeveType": "double barrel, black oxide",
+   "brand": "AFW",
+   "crimpTool": "Not stated by source; Oval/double-barrel crimper with round dies; hand swage up to ~200 lb, bench swage above 200 lb (per Saltwater Sportsman)",
+   "source": "https://tomostackle.com/afw-double-barrel-leader-sleeves",
+   "notes": "Same sleeve rated for both 49-strand cable and mono."
+  },
+  {
+   "line": "mono",
+   "lbRange": "130-200 lb",
+   "lineDiameter": null,
+   "sleeve": "7F8 (1.73 mm)",
+   "sleeveType": "double barrel, black oxide",
+   "brand": "AFW",
+   "crimpTool": "Not stated by source; Oval/double-barrel crimper with round dies; hand swage up to ~200 lb, bench swage above 200 lb (per Saltwater Sportsman)",
+   "source": "https://tomostackle.com/afw-double-barrel-leader-sleeves"
+  },
+  {
+   "line": "cable",
+   "lbRange": "275-400 lb (49-strand)",
+   "lineDiameter": null,
+   "sleeve": "7F8 (1.73 mm)",
+   "sleeveType": "double barrel, black oxide",
+   "brand": "AFW",
+   "crimpTool": "Not stated by source; Oval/double-barrel crimper with round dies; hand swage up to ~200 lb, bench swage above 200 lb (per Saltwater Sportsman)",
+   "source": "https://tomostackle.com/afw-double-barrel-leader-sleeves",
+   "notes": "Same sleeve rated for both 49-strand cable and mono."
+  },
+  {
+   "line": "mono",
+   "lbRange": "250-400 lb",
+   "lineDiameter": null,
+   "sleeve": "10F8 (2.44 mm)",
+   "sleeveType": "double barrel, black oxide",
+   "brand": "AFW",
+   "crimpTool": "Not stated by source; Oval/double-barrel crimper with round dies; hand swage up to ~200 lb, bench swage above 200 lb (per Saltwater Sportsman)",
+   "source": "https://tomostackle.com/afw-double-barrel-leader-sleeves"
+  },
+  {
+   "line": "cable",
+   "lbRange": "480-600 lb (49-strand)",
+   "lineDiameter": null,
+   "sleeve": "10F8 (2.44 mm)",
+   "sleeveType": "double barrel, black oxide",
+   "brand": "AFW",
+   "crimpTool": "Not stated by source; Oval/double-barrel crimper with round dies; hand swage up to ~200 lb, bench swage above 200 lb (per Saltwater Sportsman)",
+   "source": "https://tomostackle.com/afw-double-barrel-leader-sleeves",
+   "notes": "Same sleeve rated for both 49-strand cable and mono."
+  },
+  {
+   "line": "mono",
+   "lbRange": "500 lb",
+   "lineDiameter": null,
+   "sleeve": "14F8 (2.94 mm)",
+   "sleeveType": "double barrel, black oxide",
+   "brand": "AFW",
+   "crimpTool": "Not stated by source; Oval/double-barrel crimper with round dies; hand swage up to ~200 lb, bench swage above 200 lb (per Saltwater Sportsman)",
+   "source": "https://tomostackle.com/afw-double-barrel-leader-sleeves"
+  },
+  {
+   "line": "cable",
+   "lbRange": "800-900 lb (49-strand)",
+   "lineDiameter": null,
+   "sleeve": "14F8 (2.94 mm)",
+   "sleeveType": "double barrel, black oxide",
+   "brand": "AFW",
+   "crimpTool": "Not stated by source; Oval/double-barrel crimper with round dies; hand swage up to ~200 lb, bench swage above 200 lb (per Saltwater Sportsman)",
+   "source": "https://tomostackle.com/afw-double-barrel-leader-sleeves",
+   "notes": "Same sleeve rated for both 49-strand cable and mono."
+  },
+  {
+   "line": "cable",
+   "lbRange": "60-90 lb",
+   "lineDiameter": "0.024\"",
+   "sleeve": "1.0 mm (mini)",
+   "sleeveType": "double barrel brass (page also calls them copper -- inconsistent)",
+   "brand": "Epic (The Tackle Room)",
+   "crimpTool": "Crimper with shaped dies for double-barrel sleeves (page names AFW Cable and Wire Crimper)",
+   "source": "https://thetackleroom.com/blogs/news/how-to-crimp-fishing-leaders-step-by-step-for-wire-and-mono",
+   "notes": "Crimps per connection: 2. Cross-check vs AFW 49-strand: AFW 7F8 1.73 mm covers 275-400 lb, broadly matching 1.8 mm for 250-400 here."
+  },
+  {
+   "line": "cable",
+   "lbRange": "90-135 lb",
+   "lineDiameter": "0.027\"-0.032\"",
+   "sleeve": "1.2 mm",
+   "sleeveType": "double barrel brass (page also calls them copper -- inconsistent)",
+   "brand": "Epic (The Tackle Room)",
+   "crimpTool": "Crimper with shaped dies for double-barrel sleeves (page names AFW Cable and Wire Crimper)",
+   "source": "https://thetackleroom.com/blogs/news/how-to-crimp-fishing-leaders-step-by-step-for-wire-and-mono",
+   "notes": "Crimps per connection: 2. Cross-check vs AFW 49-strand: AFW 7F8 1.73 mm covers 275-400 lb, broadly matching 1.8 mm for 250-400 here."
+  },
+  {
+   "line": "cable",
+   "lbRange": "135-175 lb",
+   "lineDiameter": "0.032\"-0.036\"",
+   "sleeve": "1.4 mm",
+   "sleeveType": "double barrel brass (page also calls them copper -- inconsistent)",
+   "brand": "Epic (The Tackle Room)",
+   "crimpTool": "Crimper with shaped dies for double-barrel sleeves (page names AFW Cable and Wire Crimper)",
+   "source": "https://thetackleroom.com/blogs/news/how-to-crimp-fishing-leaders-step-by-step-for-wire-and-mono",
+   "notes": "Crimps per connection: 2. Cross-check vs AFW 49-strand: AFW 7F8 1.73 mm covers 275-400 lb, broadly matching 1.8 mm for 250-400 here."
+  },
+  {
+   "line": "cable",
+   "lbRange": "175-250 lb",
+   "lineDiameter": "0.036\"-0.041\"",
+   "sleeve": "1.6 mm",
+   "sleeveType": "double barrel brass (page also calls them copper -- inconsistent)",
+   "brand": "Epic (The Tackle Room)",
+   "crimpTool": "Crimper with shaped dies for double-barrel sleeves (page names AFW Cable and Wire Crimper)",
+   "source": "https://thetackleroom.com/blogs/news/how-to-crimp-fishing-leaders-step-by-step-for-wire-and-mono",
+   "notes": "Crimps per connection: 2. Cross-check vs AFW 49-strand: AFW 7F8 1.73 mm covers 275-400 lb, broadly matching 1.8 mm for 250-400 here."
+  },
+  {
+   "line": "cable",
+   "lbRange": "250-400 lb",
+   "lineDiameter": "0.041\"-0.054\"",
+   "sleeve": "1.8 mm",
+   "sleeveType": "double barrel brass (page also calls them copper -- inconsistent)",
+   "brand": "Epic (The Tackle Room)",
+   "crimpTool": "Crimper with shaped dies for double-barrel sleeves (page names AFW Cable and Wire Crimper)",
+   "source": "https://thetackleroom.com/blogs/news/how-to-crimp-fishing-leaders-step-by-step-for-wire-and-mono",
+   "notes": "Crimps per connection: 2-3. Cross-check vs AFW 49-strand: AFW 7F8 1.73 mm covers 275-400 lb, broadly matching 1.8 mm for 250-400 here."
+  },
+  {
+   "line": "mono",
+   "lbRange": "400-600 lb",
+   "lineDiameter": null,
+   "sleeve": "2.0-2.2 mm",
+   "sleeveType": "double barrel brass",
+   "brand": "Epic (The Tackle Room)",
+   "crimpTool": "Crimper with shaped dies for double-barrel sleeves (page names AFW Cable and Wire Crimper)",
+   "source": "https://thetackleroom.com/blogs/news/how-to-crimp-fishing-leaders-step-by-step-for-wire-and-mono",
+   "notes": "2-3 crimps; page also advises two sleeves ~1/4 in apart for mono/fluoro over 200 lb. Conflicts with Momoi/Grand Slam which use 2.2-3.3 mm sleeves in the 400-600 lb range."
+  },
+  {
+   "line": "mono",
+   "lbRange": "150-200 lb",
+   "lineDiameter": null,
+   "sleeve": "1.3 mm",
+   "sleeveType": "aluminum (oval double-barrel)",
+   "brand": "generic (Mola, quoted)",
+   "crimpTool": "Oval/double-barrel crimper with round dies; hand swage up to ~200 lb, bench swage above 200 lb (per Saltwater Sportsman)",
+   "source": "https://www.saltwatersportsman.com/?p=54091",
+   "notes": "Example grouping; same article warns 200 lb at 1.48 mm will not fit 1.3 mm."
+  },
+  {
+   "line": "mono",
+   "lbRange": "220-250 lb",
+   "lineDiameter": null,
+   "sleeve": "1.6 mm",
+   "sleeveType": "aluminum (oval double-barrel)",
+   "brand": "generic (Mola, quoted)",
+   "crimpTool": "Oval/double-barrel crimper with round dies; hand swage up to ~200 lb, bench swage above 200 lb (per Saltwater Sportsman)",
+   "source": "https://www.saltwatersportsman.com/?p=54091"
+  },
+  {
+   "line": "wire-single",
+   "lbRange": "69 lb",
+   "lineDiameter": "#7 0.46 mm",
+   "sleeve": "none -- haywire twist",
+   "sleeveType": "n/a",
+   "brand": "AFW Tooth Proof single strand",
+   "crimpTool": "Wire cutter / crimping pliers for cutting only",
+   "source": "https://www.tomostackle.com/afw-tooth-proof-single-strand-stainless-steel-wire/",
+   "notes": "Wire number/lb/diameter from AFW chart; AFW says attach hooks with a haywire twist and gives no sleeve. #3-#6 not on this chart (not found)."
+  },
+  {
+   "line": "wire-single",
+   "lbRange": "86 lb",
+   "lineDiameter": "#8 0.51 mm",
+   "sleeve": "none -- haywire twist",
+   "sleeveType": "n/a",
+   "brand": "AFW Tooth Proof single strand",
+   "crimpTool": "Wire cutter / crimping pliers for cutting only",
+   "source": "https://www.tomostackle.com/afw-tooth-proof-single-strand-stainless-steel-wire/",
+   "notes": "Wire number/lb/diameter from AFW chart; AFW says attach hooks with a haywire twist and gives no sleeve. #3-#6 not on this chart (not found)."
+  },
+  {
+   "line": "wire-single",
+   "lbRange": "105 lb",
+   "lineDiameter": "#9 0.56 mm",
+   "sleeve": "none -- haywire twist",
+   "sleeveType": "n/a",
+   "brand": "AFW Tooth Proof single strand",
+   "crimpTool": "Wire cutter / crimping pliers for cutting only",
+   "source": "https://www.tomostackle.com/afw-tooth-proof-single-strand-stainless-steel-wire/",
+   "notes": "Wire number/lb/diameter from AFW chart; AFW says attach hooks with a haywire twist and gives no sleeve. #3-#6 not on this chart (not found)."
+  },
+  {
+   "line": "wire-single",
+   "lbRange": "124 lb",
+   "lineDiameter": "#10 0.61 mm",
+   "sleeve": "none -- haywire twist",
+   "sleeveType": "n/a",
+   "brand": "AFW Tooth Proof single strand",
+   "crimpTool": "Wire cutter / crimping pliers for cutting only",
+   "source": "https://www.tomostackle.com/afw-tooth-proof-single-strand-stainless-steel-wire/",
+   "notes": "Wire number/lb/diameter from AFW chart; AFW says attach hooks with a haywire twist and gives no sleeve. #3-#6 not on this chart (not found)."
+  },
+  {
+   "line": "wire-single",
+   "lbRange": "140 lb",
+   "lineDiameter": "#11 0.66 mm",
+   "sleeve": "none -- haywire twist",
+   "sleeveType": "n/a",
+   "brand": "AFW Tooth Proof single strand",
+   "crimpTool": "Wire cutter / crimping pliers for cutting only",
+   "source": "https://www.tomostackle.com/afw-tooth-proof-single-strand-stainless-steel-wire/",
+   "notes": "Wire number/lb/diameter from AFW chart; AFW says attach hooks with a haywire twist and gives no sleeve. #3-#6 not on this chart (not found)."
+  },
+  {
+   "line": "wire-single",
+   "lbRange": "174 lb",
+   "lineDiameter": "#12 0.74 mm",
+   "sleeve": "none -- haywire twist",
+   "sleeveType": "n/a",
+   "brand": "AFW Tooth Proof single strand",
+   "crimpTool": "Wire cutter / crimping pliers for cutting only",
+   "source": "https://www.tomostackle.com/afw-tooth-proof-single-strand-stainless-steel-wire/",
+   "notes": "Wire number/lb/diameter from AFW chart; AFW says attach hooks with a haywire twist and gives no sleeve. #3-#6 not on this chart (not found)."
+  },
+  {
+   "line": "wire-single",
+   "lbRange": "195 lb",
+   "lineDiameter": "#13 0.79 mm",
+   "sleeve": "none -- haywire twist",
+   "sleeveType": "n/a",
+   "brand": "AFW Tooth Proof single strand",
+   "crimpTool": "Wire cutter / crimping pliers for cutting only",
+   "source": "https://www.tomostackle.com/afw-tooth-proof-single-strand-stainless-steel-wire/",
+   "notes": "Wire number/lb/diameter from AFW chart; AFW says attach hooks with a haywire twist and gives no sleeve. #3-#6 not on this chart (not found)."
+  },
+  {
+   "line": "wire-single",
+   "lbRange": "218 lb",
+   "lineDiameter": "#14 0.84 mm",
+   "sleeve": "none -- haywire twist",
+   "sleeveType": "n/a",
+   "brand": "AFW Tooth Proof single strand",
+   "crimpTool": "Wire cutter / crimping pliers for cutting only",
+   "source": "https://www.tomostackle.com/afw-tooth-proof-single-strand-stainless-steel-wire/",
+   "notes": "Wire number/lb/diameter from AFW chart; AFW says attach hooks with a haywire twist and gives no sleeve. #3-#6 not on this chart (not found)."
+  },
+  {
+   "line": "wire-single",
+   "lbRange": "240 lb",
+   "lineDiameter": "#15 0.89 mm",
+   "sleeve": "none -- haywire twist",
+   "sleeveType": "n/a",
+   "brand": "AFW Tooth Proof single strand",
+   "crimpTool": "Wire cutter / crimping pliers for cutting only",
+   "source": "https://www.tomostackle.com/afw-tooth-proof-single-strand-stainless-steel-wire/",
+   "notes": "Wire number/lb/diameter from AFW chart; AFW says attach hooks with a haywire twist and gives no sleeve. #3-#6 not on this chart (not found)."
+  },
+  {
+   "line": "wire-single",
+   "lbRange": "325 lb",
+   "lineDiameter": "#18 1.04 mm",
+   "sleeve": "none -- haywire twist",
+   "sleeveType": "n/a",
+   "brand": "AFW Tooth Proof single strand",
+   "crimpTool": "Wire cutter / crimping pliers for cutting only",
+   "source": "https://www.tomostackle.com/afw-tooth-proof-single-strand-stainless-steel-wire/",
+   "notes": "Wire number/lb/diameter from AFW chart; AFW says attach hooks with a haywire twist and gives no sleeve. #3-#6 not on this chart (not found)."
+  },
+  {
+   "line": "wire-single",
+   "lbRange": "360 lb",
+   "lineDiameter": "#19 1.09 mm",
+   "sleeve": "none -- haywire twist",
+   "sleeveType": "n/a",
+   "brand": "AFW Tooth Proof single strand",
+   "crimpTool": "Wire cutter / crimping pliers for cutting only",
+   "source": "https://www.tomostackle.com/afw-tooth-proof-single-strand-stainless-steel-wire/",
+   "notes": "Wire number/lb/diameter from AFW chart; AFW says attach hooks with a haywire twist and gives no sleeve. #3-#6 not on this chart (not found)."
+  }
+ ],
+ "swivels": [
+  {
+   "lbTest": "35 lb",
+   "swivelSize": "#10",
+   "type": "barrel (power swivel)",
+   "brand": "SPRO Power Swivel",
+   "source": "https://www.tacklewarehouse.com/SPRO_Power_Swivels/descpage-SPS.html"
+  },
+  {
+   "lbTest": "50 lb",
+   "swivelSize": "#8",
+   "type": "barrel (power swivel)",
+   "brand": "SPRO Power Swivel",
+   "source": "https://www.tacklewarehouse.com/SPRO_Power_Swivels/descpage-SPS.html"
+  },
+  {
+   "lbTest": "75 lb",
+   "swivelSize": "#7",
+   "type": "barrel (power swivel)",
+   "brand": "SPRO Power Swivel",
+   "source": "https://www.tacklewarehouse.com/SPRO_Power_Swivels/descpage-SPS.html"
+  },
+  {
+   "lbTest": "80 lb",
+   "swivelSize": "#6",
+   "type": "barrel (power swivel)",
+   "brand": "SPRO Power Swivel",
+   "source": "https://www.tacklewarehouse.com/SPRO_Power_Swivels/descpage-SPS.html"
+  },
+  {
+   "lbTest": "120 lb",
+   "swivelSize": "#5",
+   "type": "barrel (power swivel)",
+   "brand": "SPRO Power Swivel",
+   "source": "https://www.tacklewarehouse.com/SPRO_Power_Swivels/descpage-SPS.html"
+  },
+  {
+   "lbTest": "130 lb",
+   "swivelSize": "#4",
+   "type": "barrel (power swivel)",
+   "brand": "SPRO Power Swivel",
+   "source": "https://www.tacklewarehouse.com/SPRO_Power_Swivels/descpage-SPS.html"
+  },
+  {
+   "lbTest": "230 lb",
+   "swivelSize": "#2",
+   "type": "barrel (power swivel)",
+   "brand": "SPRO Power Swivel",
+   "source": "https://www.tacklewarehouse.com/SPRO_Power_Swivels/descpage-SPS.html"
+  },
+  {
+   "lbTest": "65 lb",
+   "swivelSize": "#2",
+   "type": "ball-bearing (welded rings)",
+   "brand": "SPRO",
+   "source": "https://www.fishusa.com/SPRO-Ball-Bearing-Swivels-wWelded-Rings"
+  },
+  {
+   "lbTest": "100 lb",
+   "swivelSize": "#3",
+   "type": "ball-bearing (welded rings)",
+   "brand": "SPRO",
+   "source": "https://www.fishusa.com/SPRO-Ball-Bearing-Swivels-wWelded-Rings"
+  },
+  {
+   "lbTest": "150 lb",
+   "swivelSize": "#4",
+   "type": "ball-bearing (welded rings)",
+   "brand": "SPRO",
+   "source": "https://www.fishusa.com/SPRO-Ball-Bearing-Swivels-wWelded-Rings"
+  },
+  {
+   "lbTest": "200 lb",
+   "swivelSize": "#5",
+   "type": "ball-bearing (welded rings)",
+   "brand": "SPRO",
+   "source": "https://www.fishusa.com/SPRO-Ball-Bearing-Swivels-wWelded-Rings"
+  },
+  {
+   "lbTest": "300 lb",
+   "swivelSize": "#6",
+   "type": "ball-bearing (welded rings)",
+   "brand": "SPRO",
+   "source": "https://www.fishusa.com/SPRO-Ball-Bearing-Swivels-wWelded-Rings"
+  },
+  {
+   "lbTest": "45 lb",
+   "swivelSize": "#2",
+   "type": "snap (ball-bearing w/ coastlock snap)",
+   "brand": "SPRO",
+   "source": "https://www.fishusa.com/SPRO-Ball-Bearing-Swivels-wCoastlock-Snaps/?revpage=1",
+   "notes": "Same size number is weaker with a snap than with welded rings (e.g., #4: 100 lb vs 150 lb)."
+  },
+  {
+   "lbTest": "60 lb",
+   "swivelSize": "#3",
+   "type": "snap (ball-bearing w/ coastlock snap)",
+   "brand": "SPRO",
+   "source": "https://www.fishusa.com/SPRO-Ball-Bearing-Swivels-wCoastlock-Snaps/?revpage=1",
+   "notes": "Same size number is weaker with a snap than with welded rings (e.g., #4: 100 lb vs 150 lb)."
+  },
+  {
+   "lbTest": "100 lb",
+   "swivelSize": "#4",
+   "type": "snap (ball-bearing w/ coastlock snap)",
+   "brand": "SPRO",
+   "source": "https://www.fishusa.com/SPRO-Ball-Bearing-Swivels-wCoastlock-Snaps/?revpage=1",
+   "notes": "Same size number is weaker with a snap than with welded rings (e.g., #4: 100 lb vs 150 lb)."
+  },
+  {
+   "lbTest": "165 lb",
+   "swivelSize": "#5",
+   "type": "snap (ball-bearing w/ coastlock snap)",
+   "brand": "SPRO",
+   "source": "https://www.fishusa.com/SPRO-Ball-Bearing-Swivels-wCoastlock-Snaps/?revpage=1",
+   "notes": "Same size number is weaker with a snap than with welded rings (e.g., #4: 100 lb vs 150 lb)."
+  },
+  {
+   "lbTest": "30 lb",
+   "swivelSize": "#1",
+   "type": "ball-bearing (welded rings)",
+   "brand": "Sampo",
+   "source": "https://www.tacklewarehouse.com/Sampo_Welded_Ring_Swivels/descpage-SWRS.html"
+  },
+  {
+   "lbTest": "45 lb",
+   "swivelSize": "#2",
+   "type": "ball-bearing (welded rings)",
+   "brand": "Sampo",
+   "source": "https://www.tacklewarehouse.com/Sampo_Welded_Ring_Swivels/descpage-SWRS.html"
+  },
+  {
+   "lbTest": "60 lb",
+   "swivelSize": "#3",
+   "type": "ball-bearing (welded rings)",
+   "brand": "Sampo",
+   "source": "https://www.tacklewarehouse.com/Sampo_Welded_Ring_Swivels/descpage-SWRS.html"
+  },
+  {
+   "lbTest": "150 lb",
+   "swivelSize": "#4",
+   "type": "ball-bearing (welded rings)",
+   "brand": "Sampo",
+   "source": "https://www.tacklewarehouse.com/Sampo_Welded_Ring_Swivels/descpage-SWRS.html"
+  },
+  {
+   "lbTest": "200 lb",
+   "swivelSize": "#5",
+   "type": "ball-bearing (welded rings)",
+   "brand": "Sampo",
+   "source": "https://www.tacklewarehouse.com/Sampo_Welded_Ring_Swivels/descpage-SWRS.html"
+  },
+  {
+   "lbTest": "10 lb",
+   "swivelSize": "#1",
+   "type": "ball-bearing (split rings)",
+   "brand": "Sampo Ringed Swivel",
+   "source": "https://www.tacklewarehouse.com/Sampo_Ringed_Swivels/descpage-SRS.html",
+   "notes": "Split-ring version is far weaker than welded-ring Sampo of the same size number."
+  },
+  {
+   "lbTest": "12 lb",
+   "swivelSize": "#2",
+   "type": "ball-bearing (split rings)",
+   "brand": "Sampo Ringed Swivel",
+   "source": "https://www.tacklewarehouse.com/Sampo_Ringed_Swivels/descpage-SRS.html",
+   "notes": "Split-ring version is far weaker than welded-ring Sampo of the same size number."
+  },
+  {
+   "lbTest": "15 lb",
+   "swivelSize": "#3",
+   "type": "ball-bearing (split rings)",
+   "brand": "Sampo Ringed Swivel",
+   "source": "https://www.tacklewarehouse.com/Sampo_Ringed_Swivels/descpage-SRS.html",
+   "notes": "Split-ring version is far weaker than welded-ring Sampo of the same size number."
+  },
+  {
+   "lbTest": "30 lb",
+   "swivelSize": "#4",
+   "type": "ball-bearing (split rings)",
+   "brand": "Sampo Ringed Swivel",
+   "source": "https://www.tacklewarehouse.com/Sampo_Ringed_Swivels/descpage-SRS.html",
+   "notes": "Split-ring version is far weaker than welded-ring Sampo of the same size number."
+  },
+  {
+   "lbTest": "50 lb",
+   "swivelSize": "#5",
+   "type": "ball-bearing (split rings)",
+   "brand": "Sampo Ringed Swivel",
+   "source": "https://www.tacklewarehouse.com/Sampo_Ringed_Swivels/descpage-SRS.html",
+   "notes": "Split-ring version is far weaker than welded-ring Sampo of the same size number."
+  },
+  {
+   "lbTest": "65 lb",
+   "swivelSize": "#2",
+   "type": "ball-bearing (welded rings)",
+   "brand": "AFW Hi-Seas",
+   "source": "https://barlowstackle.com/AFW-HI-SEAS-Ball-Bearing-Swivels-P2624"
+  },
+  {
+   "lbTest": "130 lb",
+   "swivelSize": "#3",
+   "type": "ball-bearing (welded rings)",
+   "brand": "AFW Hi-Seas",
+   "source": "https://barlowstackle.com/AFW-HI-SEAS-Ball-Bearing-Swivels-P2624"
+  },
+  {
+   "lbTest": "200 lb",
+   "swivelSize": "#4",
+   "type": "ball-bearing (welded rings)",
+   "brand": "AFW Hi-Seas",
+   "source": "https://barlowstackle.com/AFW-HI-SEAS-Ball-Bearing-Swivels-P2624"
+  },
+  {
+   "lbTest": "15 lb",
+   "swivelSize": "#12",
+   "type": "crane",
+   "brand": "Rosco 802",
+   "source": "https://fishermansheadquarters.com/products/rosco-802-black-crane-barrel-swivel"
+  },
+  {
+   "lbTest": "30 lb",
+   "swivelSize": "#10",
+   "type": "crane",
+   "brand": "Rosco 802",
+   "source": "https://fishermansheadquarters.com/products/rosco-802-black-crane-barrel-swivel"
+  },
+  {
+   "lbTest": "75 lb",
+   "swivelSize": "#7",
+   "type": "crane",
+   "brand": "Rosco 802",
+   "source": "https://fishermansheadquarters.com/products/rosco-802-black-crane-barrel-swivel"
+  },
+  {
+   "lbTest": "90 lb",
+   "swivelSize": "#5",
+   "type": "crane",
+   "brand": "Rosco 802",
+   "source": "https://fishermansheadquarters.com/products/rosco-802-black-crane-barrel-swivel"
+  },
+  {
+   "lbTest": "100 lb",
+   "swivelSize": "#3",
+   "type": "crane",
+   "brand": "Rosco 802",
+   "source": "https://fishermansheadquarters.com/products/rosco-802-black-crane-barrel-swivel"
+  },
+  {
+   "lbTest": "150 lb",
+   "swivelSize": "#1",
+   "type": "crane",
+   "brand": "Rosco 802",
+   "source": "https://fishermansheadquarters.com/products/rosco-802-black-crane-barrel-swivel"
+  },
+  {
+   "lbTest": "175 lb",
+   "swivelSize": "1/0",
+   "type": "crane",
+   "brand": "Rosco 802",
+   "source": "https://fishermansheadquarters.com/products/rosco-802-black-crane-barrel-swivel"
+  },
+  {
+   "lbTest": "225 lb",
+   "swivelSize": "2/0",
+   "type": "crane",
+   "brand": "Rosco 802",
+   "source": "https://fishermansheadquarters.com/products/rosco-802-black-crane-barrel-swivel"
+  },
+  {
+   "lbTest": "350 lb",
+   "swivelSize": "4/0",
+   "type": "crane",
+   "brand": "Rosco 802",
+   "source": "https://fishermansheadquarters.com/products/rosco-802-black-crane-barrel-swivel"
+  },
+  {
+   "lbTest": "600 lb",
+   "swivelSize": "6/0",
+   "type": "barrel (large roller)",
+   "brand": "Rosco",
+   "source": "https://tuppens.com/products/rosco-large-roller-barrel-swivel"
+  },
+  {
+   "lbTest": "900 lb",
+   "swivelSize": "8/0",
+   "type": "barrel (large roller)",
+   "brand": "Rosco",
+   "source": "https://tuppens.com/products/rosco-large-roller-barrel-swivel"
+  },
+  {
+   "lbTest": "1000 lb",
+   "swivelSize": "9/0",
+   "type": "barrel (large roller)",
+   "brand": "Rosco",
+   "source": "https://tuppens.com/products/rosco-large-roller-barrel-swivel"
+  },
+  {
+   "lbTest": "1500 lb",
+   "swivelSize": "12/0",
+   "type": "barrel (large roller)",
+   "brand": "Rosco",
+   "source": "https://tuppens.com/products/rosco-large-roller-barrel-swivel"
+  },
+  {
+   "lbTest": "30 lb",
+   "swivelSize": "#1",
+   "type": "snap (ball-bearing w/ coastlock snap)",
+   "brand": "Mustad DLT08",
+   "source": "https://mustad-fishing.com/us/products/dlt08"
+  },
+  {
+   "lbTest": "50 lb",
+   "swivelSize": "#2",
+   "type": "snap (ball-bearing w/ coastlock snap)",
+   "brand": "Mustad DLT08",
+   "source": "https://mustad-fishing.com/us/products/dlt08"
+  },
+  {
+   "lbTest": "75 lb",
+   "swivelSize": "#3",
+   "type": "snap (ball-bearing w/ coastlock snap)",
+   "brand": "Mustad DLT08",
+   "source": "https://mustad-fishing.com/us/products/dlt08"
+  },
+  {
+   "lbTest": "95 lb",
+   "swivelSize": "#4",
+   "type": "snap (ball-bearing w/ coastlock snap)",
+   "brand": "Mustad DLT08",
+   "source": "https://mustad-fishing.com/us/products/dlt08"
+  },
+  {
+   "lbTest": "120 lb",
+   "swivelSize": "#5",
+   "type": "snap (ball-bearing w/ coastlock snap)",
+   "brand": "Mustad DLT08",
+   "source": "https://mustad-fishing.com/us/products/dlt08"
+  },
+  {
+   "lbTest": "155 lb",
+   "swivelSize": "#6",
+   "type": "snap (ball-bearing w/ coastlock snap)",
+   "brand": "Mustad DLT08",
+   "source": "https://mustad-fishing.com/us/products/dlt08"
+  },
+  {
+   "lbTest": "200 lb",
+   "swivelSize": "#7",
+   "type": "snap (ball-bearing w/ coastlock snap)",
+   "brand": "Mustad DLT08",
+   "source": "https://mustad-fishing.com/us/products/dlt08"
+  },
+  {
+   "lbTest": "240 lb",
+   "swivelSize": "#8",
+   "type": "snap (ball-bearing w/ coastlock snap)",
+   "brand": "Mustad DLT08",
+   "source": "https://mustad-fishing.com/us/products/dlt08"
+  }
+ ],
+ "hooks": [
+  {
+   "target": "giant bluefin tuna (Nova Scotia, live bait)",
+   "lineOrLeader": "250 lb fluoro, crimped",
+   "hookStyle": "circle (Gamakatsu Heavy Duty Live Bait)",
+   "size": "11/0-12/0",
+   "source": "https://inthespread.com/blog/hooks-for-tuna-fishing"
+  },
+  {
+   "target": "yellowfin tuna, live pogies (Venice, spring)",
+   "lineOrLeader": "60-80 lb fluoro",
+   "hookStyle": "circle (Mustad 39950)",
+   "size": "6/0-7/0",
+   "source": "https://inthespread.com/blog/hooks-for-tuna-fishing"
+  },
+  {
+   "target": "yellowfin tuna, chunking (Venice, fall)",
+   "lineOrLeader": "130 lb fluoro (down to 80 or 60)",
+   "hookStyle": "circle (Mustad 39950)",
+   "size": "7/0-11/0 (up to 15/0)",
+   "source": "https://inthespread.com/blog/hooks-for-tuna-fishing"
+  },
+  {
+   "target": "tuna, live bait / chunk (Bahamas)",
+   "lineOrLeader": "80 lb fluoro (down to 60)",
+   "hookStyle": "circle, heavy wire (Owner Mutu)",
+   "size": "3/0-5/0",
+   "source": "https://inthespread.com/blog/hooks-for-tuna-fishing"
+  },
+  {
+   "target": "yellowfin tuna, porpoise schools (Costa Rica)",
+   "lineOrLeader": "60 lb fluoro (80 for big fish)",
+   "hookStyle": "circle (Mustad Demon)",
+   "size": "7/0 (10/0 bridled for biggest fish)",
+   "source": "https://inthespread.com/blog/hooks-for-tuna-fishing"
+  },
+  {
+   "target": "tuna, jigging",
+   "lineOrLeader": "100-120 lb fluoro",
+   "hookStyle": "assist (Shout Kudako)",
+   "size": "6/0 (5/0 on skinny jigs)",
+   "source": "https://inthespread.com/blog/hooks-for-tuna-fishing"
+  },
+  {
+   "target": "tuna, casting stickbaits",
+   "lineOrLeader": "120 lb fluoro bite leader",
+   "hookStyle": "treble (Owner ST-66) or inline single (Shout Kudako)",
+   "size": "4/0 treble; 5/0-6/0 single",
+   "source": "https://inthespread.com/blog/hooks-for-tuna-fishing"
+  }
+ ],
+ "rules": [
+  {
+   "rule": "Use the smallest sleeve the leader will pass through, even if tightly; measure leader diameter rather than trusting lb test (e.g., a 1.48 mm 200 lb mono will not fit a 1.3 mm sleeve).",
+   "source": "https://www.saltwatersportsman.com/?p=54091"
+  },
+  {
+   "rule": "Aluminum sleeves for mono and fluoro; zinc-plated brass for multistrand cable to avoid electrolysis; avoid stainless sleeves (they damage line).",
+   "source": "https://www.saltwatersportsman.com/?p=54091"
+  },
+  {
+   "rule": "Crimp mono up to ~200 lb with a hand swage; use a bench swage above 200 lb.",
+   "source": "https://www.saltwatersportsman.com/?p=54091"
+  },
+  {
+   "rule": "Never crimp at the very edge of the sleeve; on long sleeves crimp at least twice, each about 2-4 mm in from the sleeve ends; short sleeves usually get one center crimp.",
+   "source": "https://www.sportfishingmag.com/story/gear/how-to-make-good-crimps/"
+  },
+  {
+   "rule": "Crimps are preferred over knots from about 80 lb test up; one captain uses copper double-barrel for 130 lb and under and aluminum for 150 lb and up.",
+   "source": "https://www.sportfishingmag.com/story/gear/how-to-make-good-crimps/"
+  },
+  {
+   "rule": "Match the crimper die to the sleeve ID: one barrel's ID for double-barrel copper, the shortest inside dimension for oval aluminum.",
+   "source": "https://www.sportfishingmag.com/story/gear/how-to-make-good-crimps/"
+  },
+  {
+   "rule": "Use thimbles or chafe tubing sized to the leader at loops; friction can part the leader.",
+   "source": "https://georgepoveromo.com/crimping_insights.html"
+  },
+  {
+   "rule": "Long, thick sleeves for heavy tackle; short, thin sleeves for light tackle or line-shy fish.",
+   "source": "https://georgepoveromo.com/crimping_insights.html"
+  },
+  {
+   "rule": "For mono/fluoro over 200 lb consider two sleeves about 1/4 in apart; leader should pass through the double-barrel sleeve twice with a little room, else go up a size; over-flattening cuts the leader.",
+   "source": "https://thetackleroom.com/blogs/news/how-to-crimp-fishing-leaders-step-by-step-for-wire-and-mono"
+  },
+  {
+   "rule": "Single-strand wire is attached with a haywire twist, not crimped.",
+   "source": "https://www.tomostackle.com/afw-tooth-proof-single-strand-stainless-steel-wire/"
+  },
+  {
+   "rule": "Swivel size numbers are not comparable across brands or styles: a SPRO #4 is 130 lb (power swivel), 150 lb (welded-ring ball bearing) or 100 lb (with coastlock snap). Pick by the lb rating, not the size number, and choose a rating above the leader test.",
+   "source": "https://www.fishusa.com/SPRO-Ball-Bearing-Swivels-wWelded-Rings"
+  },
+  {
+   "rule": "Split-ring ball-bearing swivels are much weaker than welded-ring ones of the same size (Sampo #5: 50 lb split ring vs 200 lb welded ring).",
+   "source": "https://www.tacklewarehouse.com/Sampo_Ringed_Swivels/descpage-SRS.html"
+  }
+ ]
+}
