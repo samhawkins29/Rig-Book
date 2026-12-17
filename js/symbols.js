@@ -87,6 +87,39 @@
         <path class="c-wire nofill" d="M50 0 L54 8 L46 14 L54 20 L54 70 L46 76 L54 82 L50 90"/>` };
     },
 
+    // Lead-core line: a solid line with colored segments (the colors change
+    // every 10 yards on real lead core, so you can count how much is out).
+    'lead-core'() {
+      let segs = '';
+      const cls = ['c-braid', 'c-bead', 'c-mono', 'c-fluoro'];
+      for (let y = 0, k = 0; y < 90; y += 18, k++) {
+        segs += `<line class="${cls[k % 4]} thick" x1="50" y1="${y}" x2="50" y2="${y + 18}"/>`;
+      }
+      return { height: 90, branchAt: null, svg: segs +
+        '<line class="c-lead" x1="42" y1="45" x2="58" y2="45"/>' };
+    },
+
+    // Float: a popping cork / foam float with the line running through it.
+    float() {
+      return { height: 80, branchAt: null, svg: `
+        ${stem(0, 80, 'c-mono')}
+        <path class="c-float dim" d="M38 14 L62 14 L56 54 L44 54 Z"/>
+        <rect class="c-float nofill" x="44" y="54" width="12" height="8" rx="2"/>
+        <line class="c-metal" x1="50" y1="62" x2="50" y2="74"/>
+        <circle class="c-bead solid" cx="50" cy="10" r="4"/>` };
+    },
+
+    // Release clip: a pin-style clip that lets go of the line on a strike
+    // (outrigger or kite clip, rubber band or floss loop doing the same job).
+    'release-clip'() {
+      return { height: 64, branchAt: null, svg: `
+        ${stem(0, 64, 'c-mono')}
+        <path class="c-metal nofill" d="M50 10 L68 10 L68 24 Q68 32 60 32 L50 32"/>
+        <path class="c-metal nofill" d="M50 32 L50 46 L66 46"/>
+        <circle class="c-metal solid" cx="68" cy="10" r="3"/>
+        <path class="c-knot nofill" d="M74 28 l8 -8 M74 36 l10 0"/>` };
+    },
+
     // Barrel swivel: ring, barrel, ring.
     swivel() {
       return { height: 50, branchAt: null, svg: `
@@ -227,7 +260,8 @@
     'swivel': 'Swivel', 'snap-swivel': 'Snap swivel', 'three-way-swivel': 'Three-way swivel', 'crimp': 'Crimp',
     'trolling-lead': 'Trolling lead', 'sinker': 'Sinker', 'bead': 'Bead',
     'dropper-loop': 'Dropper loop', 'hook': 'Hook', 'assist-hook': 'Assist hook',
-    'jig': 'Jig', 'lure': 'Lure', 'light': 'Light', 'bimini-loop': 'Bimini loop'
+    'jig': 'Jig', 'lure': 'Lure', 'light': 'Light', 'bimini-loop': 'Bimini loop',
+    'lead-core': 'Lead-core line', 'float': 'Float', 'release-clip': 'Release clip'
   };
 
   // Parts that are tied in the line, not pulled from the tackle bag.

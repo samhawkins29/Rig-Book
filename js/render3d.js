@@ -35,10 +35,10 @@
     braid: '#ffd400', mono: '#4dfcff', fluoro: '#66ff99', wire: '#e6e6e6',
     metal: '#ffffff', lead: '#c9d3dc', bead: '#ff5c8a', hook: '#ff9e3d',
     cord: '#ffd9a0', jig: '#ff5cf0', lure: '#ff7b5c', light: '#fff36b',
-    knot: '#ffffff', muted: '#b8c4cc', dim: '#6f7c86'
+    knot: '#ffffff', float: '#ff6b6b', 'lead-core': '#ffb347', muted: '#b8c4cc', dim: '#6f7c86'
   };
 
-  const LINE_TYPES = ['braid', 'mono', 'fluoro', 'wire'];
+  const LINE_TYPES = ['braid', 'mono', 'fluoro', 'wire', 'lead-core'];
   const TIED_TYPES = ['bimini-loop', 'dropper-loop'];
 
   const TYPE_NAMES = {
@@ -46,7 +46,8 @@
     'swivel': 'Swivel', 'snap-swivel': 'Snap swivel', 'three-way-swivel': 'Three-way swivel',
     'crimp': 'Crimp', 'trolling-lead': 'Trolling lead', 'sinker': 'Sinker', 'bead': 'Bead',
     'dropper-loop': 'Dropper loop', 'hook': 'Hook', 'assist-hook': 'Assist hook',
-    'jig': 'Jig', 'lure': 'Lure', 'light': 'Light', 'bimini-loop': 'Bimini loop'
+    'jig': 'Jig', 'lure': 'Lure', 'light': 'Light', 'bimini-loop': 'Bimini loop',
+    'lead-core': 'Lead-core line', 'float': 'Float', 'release-clip': 'Release clip'
   };
 
   // Counter for unique gradient ids (see notes at the top).
@@ -112,6 +113,7 @@
       ${linear(P + 'hook', 0, 0, 1, 1, [[0, '#ffe2bd'], [0.45, '#ff9e3d'], [1, '#7a3a00']])}
       ${linear(P + 'jig', 0, 0, 1, 1, [[0, '#ffe0fc'], [0.22, '#ff5cf0'], [0.5, '#7a1876'], [0.72, '#ff9cf6'], [1, '#2e082c']])}
       ${linear(P + 'lure', 0, 0, 1, 0, cyl('#ff7b5c', '#ffd8cc', '#4a1408'))}
+      ${linear(P + 'float', 0, 0, 1, 0, cyl('#ff6b6b', '#ffe0e0', '#4a0a0a'))}
       ${radial(P + 'light', 0.4, 0.35, [[0, '#ffffff'], [0.4, '#fff36b'], [1, '#6a5c00']])}
       ${radial(P + 'halo', 0.5, 0.5, [[0, '#fff36b', 0.55], [0.5, '#fff36b', 0.18], [1, '#fff36b', 0]])}
       ${linear(P + 'cord', 0, 0, 1, 0, cyl('#ffd9a0', '#fff4e0', '#5a4020'))}
@@ -236,6 +238,27 @@
         ${o.flat ? '<ellipse cx="0" cy="9" rx="2.5" ry="1.2" fill="#000"/>' : ''}
         <ellipse cx="0" cy="29" rx="13" ry="20" fill="url(#${P}lead)"/>
         <ellipse cx="-4" cy="21" rx="3" ry="6" fill="#ffffff" opacity="0.35"/>` };
+    },
+
+    // Popping cork / foam float: a shaded cone with a bead on top.
+    float(o) {
+      const P = o.P;
+      return { h: 80, w: 30, svg: `
+        ${o.flat ? '' : stub(0, 80, o.line)}
+        <path d="M-13 14 L13 14 L7 54 L-7 54 Z" fill="url(#${P}float)"/>
+        <path d="M-9 17 L-5 50" stroke="#ffffff" stroke-width="1.2" opacity="0.7"/>
+        <rect x="-6" y="54" width="12" height="8" rx="2" fill="url(#${P}barrel)"/>
+        <circle cx="0" cy="9" r="4.5" fill="url(#${P}bead)"/>` };
+    },
+
+    // Release clip: shaded metal pin clip.
+    'release-clip'(o) {
+      return { h: 64, w: 40, svg: `
+        ${o.flat ? '' : stub(0, 64, o.line)}
+        <path d="M0 10 L18 10 L18 24 Q18 32 10 32 L0 32 L0 46 L16 46" fill="none" stroke="#dfe5ea"
+          stroke-width="3" stroke-linejoin="round"/>
+        <path d="M1 12 L16 12" stroke="#ffffff" stroke-width="1" opacity="0.8"/>
+        <circle cx="18" cy="10" r="3.2" fill="#ffffff"/>` };
     },
 
     bead(o) {
@@ -381,6 +404,10 @@
     } else if (type === 'wire') {
       core = `<path d="${d}" fill="none" stroke="${c}" stroke-width="2.2"/>
               <path d="${d}" fill="none" stroke="#000" stroke-width="2.2" stroke-dasharray="0.8 3" opacity="0.5"/>`;
+    } else if (type === 'lead-core') {
+      // Lead core: thick line with color-change segments.
+      core = `<path d="${d}" fill="none" stroke="${c}" stroke-width="3.4"/>
+              <path d="${d}" fill="none" stroke="#ff5c8a" stroke-width="3.4" stroke-dasharray="10 10"/>`;
     } else if (type === 'fluoro') {
       core = `<path d="${d}" fill="none" stroke="${c}" stroke-width="2.4" opacity="0.85"/>`;
     } else {

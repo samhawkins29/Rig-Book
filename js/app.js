@@ -89,6 +89,14 @@
     return `<a class="btn knot-btn"${id ? ` id="${id}"` : ''} href="#/knot/${encodeURIComponent(k.id)}/step/1">How to tie: ${esc(k.name)}</a>`;
   }
 
+  // A tap-to-open "Why?" note for a part. <details> is a native control, so
+  // the glasses can focus it and Enter opens it with no extra code.
+  function whyHtml(part) {
+    if (!part || !part.why) return '';
+    const src = part.whySource ? ` <a class="small-link" href="${esc(part.whySource)}" target="_blank" rel="noopener">Source</a>` : '';
+    return `<details class="why"><summary>Why?</summary><p>${esc(part.why)}${src}</p></details>`;
+  }
+
   function findRig(id) {
     return rigs.find((r) => r.id === id);
   }
@@ -389,6 +397,7 @@
         const prev = j === 0 ? p : p.branch.parts[j - 1];
         branchHtml += `<li>${shortLabel(bp)}
                        <span class="via">with ${connectionText(c)}</span>
+                       ${whyHtml(bp)}
                        ${knotLink(c, prev, bp, 'knot-btn-' + j)}</li>`;   // own id, so Back can refocus it
       });
       branchHtml += '</ul></div>';
@@ -407,6 +416,7 @@
           ${p.label && p.label !== RigSymbols.typeName(p.type) ? `<p class="part-type">${esc(RigSymbols.typeName(p.type))}</p>` : ''}
           ${p.size ? `<div class="field"><span class="field-name">Size</span> ${esc(p.size)}${matched(p)}</div>` : field('Size', p.size)}
           ${field('Length', p.length)}
+          ${whyHtml(p)}
           ${joinHtml}
           ${p.notes ? `<p class="note">${esc(p.notes)}</p>` : ''}
           ${branchHtml}

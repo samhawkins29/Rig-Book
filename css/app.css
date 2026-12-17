@@ -34,6 +34,7 @@
   --lure: #ff7b5c;
   --light: #fff36b;
   --knot: #ffffff;
+  --float: #ff6b6b;
 
   /* Type scales with the screen: about 27px on the glasses (600 px),
      20px minimum on phones, 34px maximum on a big iPad. */
@@ -164,6 +165,7 @@ a:focus, button:focus { outline: 5px solid var(--focus); outline-offset: 3px; ba
 .c-lure { color: var(--lure); }
 .c-light { color: var(--light); }
 .c-knot { color: var(--knot); }
+.c-float { color: var(--float); }
 .c-num { color: var(--muted); }
 .rig-svg .c-black { color: #000; stroke: #000; }
 
@@ -296,3 +298,19 @@ a:focus, button:focus { outline: 5px solid var(--focus); outline-offset: 3px; ba
 .pic-caption strong { font-size: 1rem; }
 .pic-text { color: var(--text); }
 .pic-credit { color: var(--muted); font-size: 0.75rem; }
+
+/* ---------- "Why?" notes on the rig card ---------- */
+.why { margin: 0.3rem 0; }
+.why summary {
+  display: inline-block;
+  padding: 0.15em 0.7em;
+  border: 2px solid var(--muted);
+  border-radius: 0.5em;
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+  list-style: none;
+}
+.why summary::-webkit-details-marker { display: none; }
+.why summary:focus-visible, .why summary:focus { outline: 5px solid var(--focus); outline-offset: 3px; background: #262626; }
+.why p { margin: 0.3rem 0 0; color: var(--muted); font-size: 0.9rem; }
