@@ -55,6 +55,8 @@
   let lastRigId = null;     // so Home can put focus back on the rig you came from
   let focusAfterRender = null; // id of the control to focus after the next draw
   let knotReturnHash = null; // rig screen that opened a knot guide (refocus its button on Back)
+  let knotReturnId = null;   // id of the "How to tie" button that was used on that screen
+  let lastKnotId = null;     // so the knot list can put focus back on the knot you came from
 
   /* ------------------------------------------------------------------ */
   /* Small helpers                                                       */
@@ -359,7 +361,7 @@
         const prev = j === 0 ? p : p.branch.parts[j - 1];
         branchHtml += `<li>${shortLabel(bp)}
                        <span class="via">with ${connectionText(c)}</span>
-                       ${knotLink(c, prev, bp, '')}</li>`;
+                       ${knotLink(c, prev, bp, 'knot-btn-' + j)}</li>`;   // own id, so Back can refocus it
       });
       branchHtml += '</ul></div>';
     }
@@ -402,9 +404,13 @@
     // A disabled button can't take focus (on part 1), so fall back to Next.
     if (!focusAfterRender || (focusAfterRender === 'prev-btn' && isFirst)) focusAfterRender = 'next-btn';
     // Coming Back from a knot guide: put focus on the button that opened it.
-    if (knotReturnHash === location.hash && document.getElementById('knot-btn')) focusAfterRender = 'knot-btn';
+    // (Branch buttons have their own ids, so the one you actually used gets focus.)
+    if (knotReturnHash === location.hash && document.getElementById(knotReturnId)) focusAfterRender = knotReturnId;
     knotReturnHash = null;
-    app.querySelectorAll('.knot-btn').forEach((a) => a.addEventListener('click', () => { knotReturnHash = location.hash; }));
+    app.querySelectorAll('.knot-btn').forEach((a) => a.addEventListener('click', () => {
+      knotReturnHash = location.hash;
+      knotReturnId = a.id;
+    }));
   }
 
   function renderParts(rig) {
@@ -493,8 +499,10 @@
       html += '</ul></section>';
     });
     app.innerHTML = html || '<p class="status">Knot guides not loaded. Connect once to download them.</p>';
+    // Coming Back from a guide: focus that knot again (like Home does for rigs).
     const first = RigKnots.all()[0];
-    if (first) focusAfterRender = 'knot-' + first.id;
+    if (lastKnotId && document.getElementById('knot-' + lastKnotId)) focusAfterRender = 'knot-' + lastKnotId;
+    else if (first) focusAfterRender = 'knot-' + first.id;
   }
 
   // One step of one knot. Next/Previous replace the history entry (like the
@@ -503,6 +511,7 @@
     const total = knot.steps.length;
     const i = Math.min(Math.max(n, 1), total) - 1;
     const isFirst = i === 0, isLast = i === total - 1;
+    lastKnotId = knot.id;
     titleEl.textContent = knot.name;
     const credit = (knot.sources || []).map((s) => s.title.split(':')[0]).join(', ');
     const sources = (knot.sources || []).map((s) =>
@@ -664,8 +673,8 @@
     // Start each screen at the top so the part name is always visible,
     // even if the focused button is further down a long screen.
     window.scrollTo(0, 0);
-    // On Home, scroll to the rig you came back from instead.
-    if (target) target.focus({ preventScroll: route !== '' });
+    // On Home and the knot list, scroll to the item you came back from instead.
+    if (target) target.focus({ preventScroll: route !== '' && route !== 'knots' });
   }
 
   /* ------------------------------------------------------------------ */
