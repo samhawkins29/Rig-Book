@@ -186,7 +186,22 @@
     { id: 'type', label: 'Type' },
     { id: 'captain', label: 'Captain' },
     { id: 'level', label: 'Level' },
-    { id: 'fish', label: 'Fish' }
+    { id: 'fish', label: 'Fish' },
+    { id: 'area', label: 'Area' },
+    { id: 'style', label: 'Style' }
+  ];
+
+  // Labels for the "regions" and "styles" tags in rigs.json (shown in this order).
+  const REGIONS = [
+    ['gulf', 'Gulf'], ['florida-keys', 'Florida Keys'], ['south-atlantic', 'South Atlantic'],
+    ['mid-atlantic', 'Mid-Atlantic'], ['northeast', 'Northeast'], ['pacific', 'Pacific'],
+    ['bahamas-caribbean', 'Bahamas/Caribbean']
+  ];
+  const STYLES = [
+    ['trolling', 'Trolling'], ['live-bait', 'Live bait'], ['dead-bait', 'Dead bait'], ['kite', 'Kite'],
+    ['drifting', 'Drifting'], ['chunking', 'Chunking'], ['bottom', 'Bottom'], ['jigging', 'Jigging'],
+    ['casting', 'Casting'], ['deep-drop', 'Deep drop'], ['surf', 'Surf'], ['pier-bridge', 'Pier and bridge'],
+    ['sight-fishing', 'Sight fishing']
   ];
 
   function getSort() {
@@ -217,6 +232,16 @@
       ['popular', 'advanced', 'captain'].forEach((t) =>
         rigs.filter((r) => r.origin !== 'samuel' && r.tier === t).forEach((r) => add(TIERS[t], r)));
       rigs.filter((r) => r.origin !== 'samuel' && !TIERS[r.tier]).forEach((r) => add('Other', r));
+    } else if (sortId === 'area' || sortId === 'style') {
+      // A rig appears under EACH of its regions (or styles).
+      const field = sortId === 'area' ? 'regions' : 'styles';
+      const labels = sortId === 'area' ? REGIONS : STYLES;
+      rigs.filter((r) => r.origin === 'samuel').forEach((r) => add('My rigs', r));
+      labels.forEach(([id, label]) =>
+        rigs.filter((r) => r.origin !== 'samuel' && (r[field] || []).includes(id)).forEach((r) => add(label, r)));
+      const known = labels.map((x) => x[0]);
+      rigs.filter((r) => r.origin !== 'samuel' && !(r[field] || []).some((t) => known.includes(t)))
+        .forEach((r) => add('Other', r));
     } else {
       // Fish: grouped by the first target species, A to Z.
       const fish = (r) => {
@@ -236,6 +261,7 @@
                   <button type="button" class="btn" id="sort-btn">Sort: ${sort.label}</button>
                   <a class="btn" id="knots-top" href="#/knots">Knots</a>
                 </div>`;
+    const shown = new Set();   // a rig can appear in several groups; only the first gets an id
     groupRigs(sort.id).forEach((group) => {
       const list = group.rigs;
       html += `<section class="group"><h2>${esc(group.label)}</h2><ul class="rig-list">`;
@@ -243,7 +269,9 @@
         // One short line under the name: who it is from and the fish.
         const from = r.origin === 'samuel' ? 'My rig' : (r.captain || TIERS[r.tier] || '');
         const targets = [from, (r.targets || []).join(', ')].filter(Boolean).join(' · ');
-        html += `<li><a class="rig-link" id="rig-${esc(r.id)}" href="#/rig/${encodeURIComponent(r.id)}">
+        const idAttr = shown.has(r.id) ? '' : ` id="rig-${esc(r.id)}"`;
+        shown.add(r.id);
+        html += `<li><a class="rig-link"${idAttr} href="#/rig/${encodeURIComponent(r.id)}">
                    <span class="rig-name">${esc(r.name)}</span>
                    ${targets ? `<span class="rig-sub">${esc(targets)}</span>` : ''}
                  </a></li>`;
