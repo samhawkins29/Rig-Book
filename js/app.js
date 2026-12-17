@@ -572,8 +572,11 @@
         text: ph.caption || '',
         credit: [ph.credit, ph.license].filter(Boolean).join(', '),
         link: ph.page,
+        // If the small copy fails, try the full-size original once, then show a note.
         html: `<img class="pic-photo" src="${esc(ph.src)}" alt="${esc(ph.caption || 'Photo')}"
-                    onerror="this.replaceWith(Object.assign(document.createElement('p'),{className:'status',textContent:'Photo needs a connection the first time.'}))">`
+                    data-fallback="${esc(ph.original || '')}"
+                    onerror="if (this.dataset.fallback) { this.src = this.dataset.fallback; this.dataset.fallback = ''; }
+                             else this.replaceWith(Object.assign(document.createElement('p'),{className:'status',textContent:'Photo needs a connection the first time.'}))">`
       });
     });
     // Every knot used in this rig, one picture per step.

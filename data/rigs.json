@@ -1618,7 +1618,32 @@
       ],
       "captain": null,
       "boat": null,
-      "photos": []
+      "photos": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/A_man_holding_a_freshly_caught_sailfish_next_to_a_woman-_Stuart%2C_Florida_%284328239184%29.jpg/500px-A_man_holding_a_freshly_caught_sailfish_next_to_a_woman-_Stuart%2C_Florida_%284328239184%29.jpg",
+          "caption": "Sailfish catch, Florida (historic photo)",
+          "credit": "State Library and Archives of Florida",
+          "license": "Public domain",
+          "page": "https://commons.wikimedia.org/wiki/File%3AA_man_holding_a_freshly_caught_sailfish_next_to_a_woman-_Stuart%2C_Florida_%284328239184%29.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/f/f0/A_man_holding_a_freshly_caught_sailfish_next_to_a_woman-_Stuart%2C_Florida_%284328239184%29.jpg"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Bullmahiincoming2.jpg/500px-Bullmahiincoming2.jpg",
+          "caption": "Bull mahi (dolphin) at the boat",
+          "credit": "(WT-en) Capnbilly at English Wikivoyage",
+          "license": "Public domain",
+          "page": "https://commons.wikimedia.org/wiki/File%3ABullmahiincoming2.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/5/54/Bullmahiincoming2.jpg"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Fish4499_-_Flickr_-_NOAA_Photo_Library.jpg/500px-Fish4499_-_Flickr_-_NOAA_Photo_Library.jpg",
+          "caption": "Yellowfin tuna",
+          "credit": "SEFSC Pascagoula Laboratory; Collection of Brandi Noble, NOAA/NMFS/SEFSC.",
+          "license": "Public domain",
+          "page": "https://commons.wikimedia.org/wiki/File%3AFish4499_-_Flickr_-_NOAA_Photo_Library.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/9/99/Fish4499_-_Flickr_-_NOAA_Photo_Library.jpg"
+        }
+      ]
     },
     {
       "id": "kingfish-single-treble-stinger-miller",
@@ -1723,7 +1748,16 @@
       "checks": [],
       "captain": "Capt. Bill Miller",
       "boat": null,
-      "photos": []
+      "photos": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Fish4434_-_Flickr_-_NOAA_Photo_Library.jpg/500px-Fish4434_-_Flickr_-_NOAA_Photo_Library.jpg",
+          "caption": "King mackerel",
+          "credit": "SEFSC Pascagoula Laboratory; Collection of Brandi Noble, NOAA/NMFS/SEFSC.",
+          "license": "Public domain",
+          "page": "https://commons.wikimedia.org/wiki/File%3AFish4434_-_Flickr_-_NOAA_Photo_Library.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Fish4434_-_Flickr_-_NOAA_Photo_Library.jpg"
+        }
+      ]
     },
     {
       "id": "cedar-plug-tuna-circle-hook",
@@ -1832,7 +1866,32 @@
       ],
       "captain": null,
       "boat": null,
-      "photos": []
+      "photos": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Fish4499_-_Flickr_-_NOAA_Photo_Library.jpg/500px-Fish4499_-_Flickr_-_NOAA_Photo_Library.jpg",
+          "caption": "Yellowfin tuna",
+          "credit": "SEFSC Pascagoula Laboratory; Collection of Brandi Noble, NOAA/NMFS/SEFSC.",
+          "license": "Public domain",
+          "page": "https://commons.wikimedia.org/wiki/File%3AFish4499_-_Flickr_-_NOAA_Photo_Library.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/9/99/Fish4499_-_Flickr_-_NOAA_Photo_Library.jpg"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Blackfin_tuna%2C_Duane_Raver_Jr.jpg/500px-Blackfin_tuna%2C_Duane_Raver_Jr.jpg",
+          "caption": "Blackfin tuna (illustration)",
+          "credit": "Duane Raver Jr.",
+          "license": "Public domain",
+          "page": "https://commons.wikimedia.org/wiki/File%3ABlackfin_tuna%2C_Duane_Raver_Jr.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/0/04/Blackfin_tuna%2C_Duane_Raver_Jr.jpg"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Bluefin-big.jpg/500px-Bluefin-big.jpg",
+          "caption": "Atlantic bluefin tuna",
+          "credit": "Unknown author",
+          "license": "Public domain",
+          "page": "https://commons.wikimedia.org/wiki/File%3ABluefin-big.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/1/18/Bluefin-big.jpg"
+        }
+      ]
     },
     {
       "id": "gagliardini-grabber-wahoo-ballyhoo",
@@ -1939,7 +1998,16 @@
       ],
       "captain": "Capt. Jimmy Gagliardini",
       "boat": null,
-      "photos": []
+      "photos": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Acanthocybium_solandri_%28Cuvier%2C_1832%29.jpg/500px-Acanthocybium_solandri_%28Cuvier%2C_1832%29.jpg",
+          "caption": "Wahoo",
+          "credit": "Bommerer",
+          "license": "CC BY 4.0",
+          "page": "https://commons.wikimedia.org/wiki/File%3AAcanthocybium_solandri_%28Cuvier%2C_1832%29.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Acanthocybium_solandri_%28Cuvier%2C_1832%29.jpg"
+        }
+      ]
     },
     {
       "id": "marlin-lure-single-hook-whitaker",
@@ -2058,7 +2126,16 @@
       ],
       "captain": "Capt. Rom Whitaker",
       "boat": "Release (Release Sportfishing, Hatteras NC)",
-      "photos": []
+      "photos": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Atlantic_blue_marlin.jpg/500px-Atlantic_blue_marlin.jpg",
+          "caption": "Atlantic blue marlin",
+          "credit": "NOAA",
+          "license": "Public domain",
+          "page": "https://commons.wikimedia.org/wiki/File%3AAtlantic_blue_marlin.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Atlantic_blue_marlin.jpg"
+        }
+      ]
     },
     {
       "id": "squid-daisy-chain-hooked",
@@ -2153,7 +2230,32 @@
       ],
       "captain": null,
       "boat": null,
-      "photos": []
+      "photos": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Bullmahiincoming2.jpg/500px-Bullmahiincoming2.jpg",
+          "caption": "Bull mahi (dolphin) at the boat",
+          "credit": "(WT-en) Capnbilly at English Wikivoyage",
+          "license": "Public domain",
+          "page": "https://commons.wikimedia.org/wiki/File%3ABullmahiincoming2.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/5/54/Bullmahiincoming2.jpg"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Fish4499_-_Flickr_-_NOAA_Photo_Library.jpg/500px-Fish4499_-_Flickr_-_NOAA_Photo_Library.jpg",
+          "caption": "Yellowfin tuna",
+          "credit": "SEFSC Pascagoula Laboratory; Collection of Brandi Noble, NOAA/NMFS/SEFSC.",
+          "license": "Public domain",
+          "page": "https://commons.wikimedia.org/wiki/File%3AFish4499_-_Flickr_-_NOAA_Photo_Library.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/9/99/Fish4499_-_Flickr_-_NOAA_Photo_Library.jpg"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Atlantic_blue_marlin.jpg/500px-Atlantic_blue_marlin.jpg",
+          "caption": "Atlantic blue marlin",
+          "credit": "NOAA",
+          "license": "Public domain",
+          "page": "https://commons.wikimedia.org/wiki/File%3AAtlantic_blue_marlin.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Atlantic_blue_marlin.jpg"
+        }
+      ]
     },
     {
       "id": "vermilion-chicken-rig",
@@ -2395,7 +2497,24 @@
       ],
       "captain": null,
       "boat": null,
-      "photos": []
+      "photos": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Fish4422_-_Flickr_-_NOAA_Photo_Library.jpg/500px-Fish4422_-_Flickr_-_NOAA_Photo_Library.jpg",
+          "caption": "Vermilion snapper (beeliner)",
+          "credit": "SEFSC Pascagoula Laboratory; Collection of Brandi Noble, NOAA/NMFS/SEFSC.",
+          "license": "Public domain",
+          "page": "https://commons.wikimedia.org/wiki/File%3AFish4422_-_Flickr_-_NOAA_Photo_Library.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Fish4422_-_Flickr_-_NOAA_Photo_Library.jpg"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Balistes_capriscus_NOAA.jpg/500px-Balistes_capriscus_NOAA.jpg",
+          "caption": "Gray triggerfish",
+          "credit": "SEFSC Pascagoula Laboratory; Collection of Brandi Noble, NOAA/NMFS/SEFSC",
+          "license": "Public domain",
+          "page": "https://commons.wikimedia.org/wiki/File%3ABalistes_capriscus_NOAA.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/5/53/Balistes_capriscus_NOAA.jpg"
+        }
+      ]
     },
     {
       "id": "red-snapper-130ft-sliding-sinker",
@@ -2534,7 +2653,32 @@
       ],
       "captain": "Capt. Marshall Hardin",
       "boat": null,
-      "photos": []
+      "photos": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Lutjanus_campechanus.jpg/500px-Lutjanus_campechanus.jpg",
+          "caption": "Red snapper",
+          "credit": "SEFSC Pascagoula Laboratory; Collection of Brandi Noble, NOAA/NMFS/SEFSC",
+          "license": "Public domain",
+          "page": "https://commons.wikimedia.org/wiki/File%3ALutjanus_campechanus.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/7/79/Lutjanus_campechanus.jpg"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Fish4335_-_Flickr_-_NOAA_Photo_Library.jpg/500px-Fish4335_-_Flickr_-_NOAA_Photo_Library.jpg",
+          "caption": "Gag grouper",
+          "credit": "SEFSC Pascagoula Laboratory; Collection of Brandi Noble, NOAA/NMFS/SEFSC.",
+          "license": "Public domain",
+          "page": "https://commons.wikimedia.org/wiki/File%3AFish4335_-_Flickr_-_NOAA_Photo_Library.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Fish4335_-_Flickr_-_NOAA_Photo_Library.jpg"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Balistes_capriscus_NOAA.jpg/500px-Balistes_capriscus_NOAA.jpg",
+          "caption": "Gray triggerfish",
+          "credit": "SEFSC Pascagoula Laboratory; Collection of Brandi Noble, NOAA/NMFS/SEFSC",
+          "license": "Public domain",
+          "page": "https://commons.wikimedia.org/wiki/File%3ABalistes_capriscus_NOAA.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/5/53/Balistes_capriscus_NOAA.jpg"
+        }
+      ]
     },
     {
       "id": "knocker-rig-gulf",
@@ -2648,7 +2792,32 @@
       ],
       "captain": null,
       "boat": null,
-      "photos": []
+      "photos": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Lutjanus_campechanus.jpg/500px-Lutjanus_campechanus.jpg",
+          "caption": "Red snapper",
+          "credit": "SEFSC Pascagoula Laboratory; Collection of Brandi Noble, NOAA/NMFS/SEFSC",
+          "license": "Public domain",
+          "page": "https://commons.wikimedia.org/wiki/File%3ALutjanus_campechanus.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/7/79/Lutjanus_campechanus.jpg"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Fish4335_-_Flickr_-_NOAA_Photo_Library.jpg/500px-Fish4335_-_Flickr_-_NOAA_Photo_Library.jpg",
+          "caption": "Gag grouper",
+          "credit": "SEFSC Pascagoula Laboratory; Collection of Brandi Noble, NOAA/NMFS/SEFSC.",
+          "license": "Public domain",
+          "page": "https://commons.wikimedia.org/wiki/File%3AFish4335_-_Flickr_-_NOAA_Photo_Library.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Fish4335_-_Flickr_-_NOAA_Photo_Library.jpg"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Balistes_capriscus_NOAA.jpg/500px-Balistes_capriscus_NOAA.jpg",
+          "caption": "Gray triggerfish",
+          "credit": "SEFSC Pascagoula Laboratory; Collection of Brandi Noble, NOAA/NMFS/SEFSC",
+          "license": "Public domain",
+          "page": "https://commons.wikimedia.org/wiki/File%3ABalistes_capriscus_NOAA.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/5/53/Balistes_capriscus_NOAA.jpg"
+        }
+      ]
     },
     {
       "id": "goodwin-grouper-sliding-sinker-livebait",
@@ -2755,7 +2924,16 @@
       ],
       "captain": "Capt. Scott Goodwin",
       "boat": null,
-      "photos": []
+      "photos": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Fish4335_-_Flickr_-_NOAA_Photo_Library.jpg/500px-Fish4335_-_Flickr_-_NOAA_Photo_Library.jpg",
+          "caption": "Gag grouper",
+          "credit": "SEFSC Pascagoula Laboratory; Collection of Brandi Noble, NOAA/NMFS/SEFSC.",
+          "license": "Public domain",
+          "page": "https://commons.wikimedia.org/wiki/File%3AFish4335_-_Flickr_-_NOAA_Photo_Library.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Fish4335_-_Flickr_-_NOAA_Photo_Library.jpg"
+        }
+      ]
     },
     {
       "id": "maisano-two-hook-triggerfish-chicken-rig",
@@ -2929,7 +3107,24 @@
       ],
       "captain": "Capt. Sam Maisano",
       "boat": null,
-      "photos": []
+      "photos": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Balistes_capriscus_NOAA.jpg/500px-Balistes_capriscus_NOAA.jpg",
+          "caption": "Gray triggerfish",
+          "credit": "SEFSC Pascagoula Laboratory; Collection of Brandi Noble, NOAA/NMFS/SEFSC",
+          "license": "Public domain",
+          "page": "https://commons.wikimedia.org/wiki/File%3ABalistes_capriscus_NOAA.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/5/53/Balistes_capriscus_NOAA.jpg"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Fish4422_-_Flickr_-_NOAA_Photo_Library.jpg/500px-Fish4422_-_Flickr_-_NOAA_Photo_Library.jpg",
+          "caption": "Vermilion snapper (beeliner)",
+          "credit": "SEFSC Pascagoula Laboratory; Collection of Brandi Noble, NOAA/NMFS/SEFSC.",
+          "license": "Public domain",
+          "page": "https://commons.wikimedia.org/wiki/File%3AFish4422_-_Flickr_-_NOAA_Photo_Library.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Fish4422_-_Flickr_-_NOAA_Photo_Library.jpg"
+        }
+      ]
     },
     {
       "id": "amberjack-heavy-carolina-livebait",
@@ -3050,7 +3245,16 @@
       ],
       "captain": null,
       "boat": null,
-      "photos": []
+      "photos": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Fish4446_-_Flickr_-_NOAA_Photo_Library.jpg/500px-Fish4446_-_Flickr_-_NOAA_Photo_Library.jpg",
+          "caption": "Greater amberjack",
+          "credit": "SEFSC Pascagoula Laboratory; Collection of Brandi Noble, NOAA/NMFS/SEFSC.",
+          "license": "Public domain",
+          "page": "https://commons.wikimedia.org/wiki/File%3AFish4446_-_Flickr_-_NOAA_Photo_Library.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/2/29/Fish4446_-_Flickr_-_NOAA_Photo_Library.jpg"
+        }
+      ]
     },
     {
       "id": "speed-jig-amberjack",
@@ -3184,7 +3388,32 @@
       ],
       "captain": null,
       "boat": null,
-      "photos": []
+      "photos": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Fish4446_-_Flickr_-_NOAA_Photo_Library.jpg/500px-Fish4446_-_Flickr_-_NOAA_Photo_Library.jpg",
+          "caption": "Greater amberjack",
+          "credit": "SEFSC Pascagoula Laboratory; Collection of Brandi Noble, NOAA/NMFS/SEFSC.",
+          "license": "Public domain",
+          "page": "https://commons.wikimedia.org/wiki/File%3AFish4446_-_Flickr_-_NOAA_Photo_Library.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/2/29/Fish4446_-_Flickr_-_NOAA_Photo_Library.jpg"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Fish4499_-_Flickr_-_NOAA_Photo_Library.jpg/500px-Fish4499_-_Flickr_-_NOAA_Photo_Library.jpg",
+          "caption": "Yellowfin tuna",
+          "credit": "SEFSC Pascagoula Laboratory; Collection of Brandi Noble, NOAA/NMFS/SEFSC.",
+          "license": "Public domain",
+          "page": "https://commons.wikimedia.org/wiki/File%3AFish4499_-_Flickr_-_NOAA_Photo_Library.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/9/99/Fish4499_-_Flickr_-_NOAA_Photo_Library.jpg"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Fish4434_-_Flickr_-_NOAA_Photo_Library.jpg/500px-Fish4434_-_Flickr_-_NOAA_Photo_Library.jpg",
+          "caption": "King mackerel",
+          "credit": "SEFSC Pascagoula Laboratory; Collection of Brandi Noble, NOAA/NMFS/SEFSC.",
+          "license": "Public domain",
+          "page": "https://commons.wikimedia.org/wiki/File%3AFish4434_-_Flickr_-_NOAA_Photo_Library.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Fish4434_-_Flickr_-_NOAA_Photo_Library.jpg"
+        }
+      ]
     },
     {
       "id": "bluefin-vertical-jig-capt-bobby-rice",
@@ -3262,7 +3491,16 @@
       ],
       "captain": "Capt. Bobby Rice",
       "boat": null,
-      "photos": []
+      "photos": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Bluefin-big.jpg/500px-Bluefin-big.jpg",
+          "caption": "Atlantic bluefin tuna",
+          "credit": "Unknown author",
+          "license": "Public domain",
+          "page": "https://commons.wikimedia.org/wiki/File%3ABluefin-big.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/1/18/Bluefin-big.jpg"
+        }
+      ]
     },
     {
       "id": "blackfin-diamond-jig-shock-leader",
@@ -3387,7 +3625,16 @@
       ],
       "captain": null,
       "boat": null,
-      "photos": []
+      "photos": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Blackfin_tuna%2C_Duane_Raver_Jr.jpg/500px-Blackfin_tuna%2C_Duane_Raver_Jr.jpg",
+          "caption": "Blackfin tuna (illustration)",
+          "credit": "Duane Raver Jr.",
+          "license": "Public domain",
+          "page": "https://commons.wikimedia.org/wiki/File%3ABlackfin_tuna%2C_Duane_Raver_Jr.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/0/04/Blackfin_tuna%2C_Duane_Raver_Jr.jpg"
+        }
+      ]
     },
     {
       "id": "flutter-jig-gulf-bottom",
@@ -3473,7 +3720,32 @@
       ],
       "captain": null,
       "boat": null,
-      "photos": []
+      "photos": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Fish4335_-_Flickr_-_NOAA_Photo_Library.jpg/500px-Fish4335_-_Flickr_-_NOAA_Photo_Library.jpg",
+          "caption": "Gag grouper",
+          "credit": "SEFSC Pascagoula Laboratory; Collection of Brandi Noble, NOAA/NMFS/SEFSC.",
+          "license": "Public domain",
+          "page": "https://commons.wikimedia.org/wiki/File%3AFish4335_-_Flickr_-_NOAA_Photo_Library.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Fish4335_-_Flickr_-_NOAA_Photo_Library.jpg"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Lutjanus_campechanus.jpg/500px-Lutjanus_campechanus.jpg",
+          "caption": "Red snapper",
+          "credit": "SEFSC Pascagoula Laboratory; Collection of Brandi Noble, NOAA/NMFS/SEFSC",
+          "license": "Public domain",
+          "page": "https://commons.wikimedia.org/wiki/File%3ALutjanus_campechanus.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/7/79/Lutjanus_campechanus.jpg"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Fish4446_-_Flickr_-_NOAA_Photo_Library.jpg/500px-Fish4446_-_Flickr_-_NOAA_Photo_Library.jpg",
+          "caption": "Greater amberjack",
+          "credit": "SEFSC Pascagoula Laboratory; Collection of Brandi Noble, NOAA/NMFS/SEFSC.",
+          "license": "Public domain",
+          "page": "https://commons.wikimedia.org/wiki/File%3AFish4446_-_Flickr_-_NOAA_Photo_Library.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/2/29/Fish4446_-_Flickr_-_NOAA_Photo_Library.jpg"
+        }
+      ]
     },
     {
       "id": "cod-diamond-jig-teaser",
@@ -3585,7 +3857,16 @@
       ],
       "captain": "Capts. Cory Blount, John Capuano and Russ Benn",
       "boat": null,
-      "photos": []
+      "photos": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Atlantic_cod.jpg/500px-Atlantic_cod.jpg",
+          "caption": "Atlantic cod",
+          "credit": "Unknown author",
+          "license": "Public domain",
+          "page": "https://commons.wikimedia.org/wiki/File%3AAtlantic_cod.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Atlantic_cod.jpg"
+        }
+      ]
     },
     {
       "id": "florida-daytime-swordfish-breakaway",
@@ -3862,7 +4143,16 @@
       ],
       "captain": "Capt. Nick Stanczyk and Capt. Dean Panos",
       "boat": null,
-      "photos": []
+      "photos": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Xiphias_gladius.jpg/500px-Xiphias_gladius.jpg",
+          "caption": "Swordfish on deck",
+          "credit": "Derke Snodgrass, NOAA/NMFS/SEFSC/SFD",
+          "license": "Public domain",
+          "page": "https://commons.wikimedia.org/wiki/File%3AXiphias_gladius.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/2/25/Xiphias_gladius.jpg"
+        }
+      ]
     },
     {
       "id": "deep-drop-dropper-loop-chicken-rig",
@@ -4110,7 +4400,24 @@
       ],
       "captain": null,
       "boat": null,
-      "photos": []
+      "photos": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Lopholatilus_chamaeleonticeps_NOAA.jpg/500px-Lopholatilus_chamaeleonticeps_NOAA.jpg",
+          "caption": "Golden tilefish at its burrow",
+          "credit": "R. Cooper, NOAA",
+          "license": "Public domain",
+          "page": "https://commons.wikimedia.org/wiki/File%3ALopholatilus_chamaeleonticeps_NOAA.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/1/16/Lopholatilus_chamaeleonticeps_NOAA.jpg"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Hyperoglyphe_perciformis.jpg/500px-Hyperoglyphe_perciformis.jpg",
+          "caption": "American barrelfish",
+          "credit": "NOAA",
+          "license": "Public domain",
+          "page": "https://commons.wikimedia.org/wiki/File%3AHyperoglyphe_perciformis.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Hyperoglyphe_perciformis.jpg"
+        }
+      ]
     },
     {
       "id": "night-drift-swordfish-panos",
@@ -4306,7 +4613,16 @@
       ],
       "captain": "Capt. Dean Panos",
       "boat": null,
-      "photos": []
+      "photos": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Xiphias_gladius.jpg/500px-Xiphias_gladius.jpg",
+          "caption": "Swordfish on deck",
+          "credit": "Derke Snodgrass, NOAA/NMFS/SEFSC/SFD",
+          "license": "Public domain",
+          "page": "https://commons.wikimedia.org/wiki/File%3AXiphias_gladius.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/2/25/Xiphias_gladius.jpg"
+        }
+      ]
     },
     {
       "id": "golden-tilefish-three-way-handcrank",
@@ -4538,7 +4854,24 @@
       ],
       "captain": null,
       "boat": null,
-      "photos": []
+      "photos": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Lopholatilus_chamaeleonticeps_NOAA.jpg/500px-Lopholatilus_chamaeleonticeps_NOAA.jpg",
+          "caption": "Golden tilefish at its burrow",
+          "credit": "R. Cooper, NOAA",
+          "license": "Public domain",
+          "page": "https://commons.wikimedia.org/wiki/File%3ALopholatilus_chamaeleonticeps_NOAA.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/1/16/Lopholatilus_chamaeleonticeps_NOAA.jpg"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Hyperoglyphe_perciformis.jpg/500px-Hyperoglyphe_perciformis.jpg",
+          "caption": "American barrelfish",
+          "credit": "NOAA",
+          "license": "Public domain",
+          "page": "https://commons.wikimedia.org/wiki/File%3AHyperoglyphe_perciformis.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Hyperoglyphe_perciformis.jpg"
+        }
+      ]
     },
     {
       "id": "gulf-chicken-rig-capt-billy-wells",
@@ -4909,7 +5242,32 @@
       ],
       "captain": "Capt. Billy Wells",
       "boat": null,
-      "photos": []
+      "photos": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Hyperoglyphe_perciformis.jpg/500px-Hyperoglyphe_perciformis.jpg",
+          "caption": "American barrelfish",
+          "credit": "NOAA",
+          "license": "Public domain",
+          "page": "https://commons.wikimedia.org/wiki/File%3AHyperoglyphe_perciformis.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Hyperoglyphe_perciformis.jpg"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Epinephelus_flavolimbatus.jpg/500px-Epinephelus_flavolimbatus.jpg",
+          "caption": "Yellowedge grouper",
+          "credit": "SEFSC Pascagoula Laboratory; Collection of Brandi Noble, NOAA/NMFS/SEFSC",
+          "license": "Public domain",
+          "page": "https://commons.wikimedia.org/wiki/File%3AEpinephelus_flavolimbatus.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Epinephelus_flavolimbatus.jpg"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Lopholatilus_chamaeleonticeps_NOAA.jpg/500px-Lopholatilus_chamaeleonticeps_NOAA.jpg",
+          "caption": "Golden tilefish at its burrow",
+          "credit": "R. Cooper, NOAA",
+          "license": "Public domain",
+          "page": "https://commons.wikimedia.org/wiki/File%3ALopholatilus_chamaeleonticeps_NOAA.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/1/16/Lopholatilus_chamaeleonticeps_NOAA.jpg"
+        }
+      ]
     },
     {
       "id": "tarpon-live-crab-float-circle-leader",
@@ -5034,7 +5392,16 @@
       ],
       "captain": "Capt. Mark Johnson",
       "boat": null,
-      "photos": []
+      "photos": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Atlantic_tarpon.jpg/500px-Atlantic_tarpon.jpg",
+          "caption": "Atlantic tarpon",
+          "credit": "NOAA Southeast Fisheries Science Center",
+          "license": "Public domain",
+          "page": "https://commons.wikimedia.org/wiki/File%3AAtlantic_tarpon.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Atlantic_tarpon.jpg"
+        }
+      ]
     },
     {
       "id": "popping-cork-trout-redfish",
@@ -5156,7 +5523,24 @@
       ],
       "captain": null,
       "boat": null,
-      "photos": []
+      "photos": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Cynoscion_nebulosus.jpg/500px-Cynoscion_nebulosus.jpg",
+          "caption": "Spotted seatrout (illustration)",
+          "credit": "United States Fish Commission",
+          "license": "Public domain",
+          "page": "https://commons.wikimedia.org/wiki/File%3ACynoscion_nebulosus.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/1/19/Cynoscion_nebulosus.jpg"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Channelbass.jpg/500px-Channelbass.jpg",
+          "caption": "Red drum (redfish), illustration",
+          "credit": "Hines, Robert W.",
+          "license": "Public domain",
+          "page": "https://commons.wikimedia.org/wiki/File%3AChannelbass.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/7/71/Channelbass.jpg"
+        }
+      ]
     },
     {
       "id": "redfish-carolina-crab-rig",
@@ -5264,7 +5648,16 @@
       ],
       "captain": "Capt. Charlie Gray",
       "boat": null,
-      "photos": []
+      "photos": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Channelbass.jpg/500px-Channelbass.jpg",
+          "caption": "Red drum (redfish), illustration",
+          "credit": "Hines, Robert W.",
+          "license": "Public domain",
+          "page": "https://commons.wikimedia.org/wiki/File%3AChannelbass.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/7/71/Channelbass.jpg"
+        }
+      ]
     },
     {
       "id": "sheepshead-fiddler-carolina-rig",
@@ -5375,7 +5768,16 @@
       ],
       "captain": null,
       "boat": null,
-      "photos": []
+      "photos": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Sheepshead.jpg/500px-Sheepshead.jpg",
+          "caption": "Sheepshead",
+          "credit": "Unknown author",
+          "license": "Public domain",
+          "page": "https://commons.wikimedia.org/wiki/File%3ASheepshead.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/6/66/Sheepshead.jpg"
+        }
+      ]
     },
     {
       "id": "snook-jupiter-rig",
@@ -5518,7 +5920,24 @@
       ],
       "captain": null,
       "boat": null,
-      "photos": []
+      "photos": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Centropomus_undecimalis.jpg/500px-Centropomus_undecimalis.jpg",
+          "caption": "Common snook",
+          "credit": "Bob Care - Florida Keys NMS",
+          "license": "Public domain",
+          "page": "https://commons.wikimedia.org/wiki/File%3ACentropomus_undecimalis.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Centropomus_undecimalis.jpg"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Atlantic_tarpon.jpg/500px-Atlantic_tarpon.jpg",
+          "caption": "Atlantic tarpon",
+          "credit": "NOAA Southeast Fisheries Science Center",
+          "license": "Public domain",
+          "page": "https://commons.wikimedia.org/wiki/File%3AAtlantic_tarpon.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Atlantic_tarpon.jpg"
+        }
+      ]
     },
     {
       "id": "cobia-live-eel-rig",
@@ -5610,7 +6029,16 @@
       ],
       "captain": null,
       "boat": null,
-      "photos": []
+      "photos": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Fish4418_-_Flickr_-_NOAA_Photo_Library.jpg/500px-Fish4418_-_Flickr_-_NOAA_Photo_Library.jpg",
+          "caption": "Cobia",
+          "credit": "SEFSC Pascagoula Laboratory; Collection of Brandi Noble, NOAA/NMFS/SEFSC.",
+          "license": "Public domain",
+          "page": "https://commons.wikimedia.org/wiki/File%3AFish4418_-_Flickr_-_NOAA_Photo_Library.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Fish4418_-_Flickr_-_NOAA_Photo_Library.jpg"
+        }
+      ]
     }
   ]
 }
