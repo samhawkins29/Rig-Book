@@ -13,6 +13,9 @@
     #/knots                All knot and crimp guides
     #/knot/<id>/step/<n>   Knot guide: step n of how to tie it (see knots.js)
     #/knot/<id>/sizes      Sleeve or swivel size chart for that knot
+    #/my                   My rigs: rigs you added or changed, export/import
+    #/edit/<id>            Form to edit a rig (fill in sizes); #/edit/new adds one
+                           (see myrigs.js)
 
   NAVIGATION AND BACK
     - Moving between screens uses ordinary links (<a href="#/...">). The
@@ -51,7 +54,8 @@
     { id: 'inshore', label: 'Inshore' }
   ];
 
-  let rigs = [];            // all rigs from data/rigs.json
+  let builtInRigs = [];     // rigs from data/rigs.json, as downloaded
+  let rigs = [];            // what the app shows: built-in rigs with your edits, plus your own rigs
   let depth = 0;            // how many Rig Book screens are behind this one
   let lastRigId = null;     // so Home can put focus back on the rig you came from
   let focusAfterRender = null; // id of the control to focus after the next draw
@@ -97,6 +101,27 @@
     return `<details class="why"><summary>Why?</summary><p>${esc(part.why)}${src}</p></details>`;
   }
 
+  // "My rigs": Samuel's starter rigs and any rig added on this device.
+  function isMine(r) {
+    return r.origin === 'samuel' || r.origin === 'user';
+  }
+
+  // Merge the rigs saved on this device into the list (after a save or import).
+  function refreshRigs() {
+    rigs = RigStore.merge(builtInRigs);
+  }
+
+  // How many part sizes are still "Not set" in a rig (loops tied in the line don't count).
+  function missingSizes(rig) {
+    let n = 0;
+    const count = (p) => { if (p.size === null && !RigSymbols.isTied(p.type)) n++; };
+    (rig.parts || []).forEach((p) => {
+      count(p);
+      if (p.branch) (p.branch.parts || []).forEach(count);
+    });
+    return n;
+  }
+
   function findRig(id) {
     return rigs.find((r) => r.id === id);
   }
@@ -109,6 +134,7 @@
   // Who a rig comes from, in a few words: "Capt. Billy Wells, Mexican Gulf Fishing Co."
   function creditLine(rig) {
     if (rig.origin === 'samuel') return "Samuel's own setup";
+    if (rig.origin === 'user') return 'Your own rig';
     const who = [rig.captain, rig.boat].filter(Boolean).join(', ');
     if (who) return who;
     const s = (rig.sources || [])[0];
@@ -230,25 +256,25 @@
     if (sortId === 'type') {
       CATEGORIES.forEach((cat) => rigs.filter((r) => r.category === cat.id).forEach((r) => add(cat.label, r)));
     } else if (sortId === 'captain') {
-      rigs.filter((r) => r.origin === 'samuel').forEach((r) => add('My rigs', r));
-      rigs.filter((r) => r.origin !== 'samuel' && r.captain)
+      rigs.filter(isMine).forEach((r) => add('My rigs', r));
+      rigs.filter((r) => !isMine(r) && r.captain)
         .sort((a, b) => a.captain.localeCompare(b.captain))
         .forEach((r) => add(r.captain, r));
-      rigs.filter((r) => r.origin !== 'samuel' && !r.captain).forEach((r) => add('Other sources', r));
+      rigs.filter((r) => !isMine(r) && !r.captain).forEach((r) => add('Other sources', r));
     } else if (sortId === 'level') {
-      rigs.filter((r) => r.origin === 'samuel').forEach((r) => add('My rigs', r));
+      rigs.filter(isMine).forEach((r) => add('My rigs', r));
       ['popular', 'advanced', 'captain'].forEach((t) =>
-        rigs.filter((r) => r.origin !== 'samuel' && r.tier === t).forEach((r) => add(TIERS[t], r)));
-      rigs.filter((r) => r.origin !== 'samuel' && !TIERS[r.tier]).forEach((r) => add('Other', r));
+        rigs.filter((r) => !isMine(r) && r.tier === t).forEach((r) => add(TIERS[t], r)));
+      rigs.filter((r) => !isMine(r) && !TIERS[r.tier]).forEach((r) => add('Other', r));
     } else if (sortId === 'area' || sortId === 'style') {
       // A rig appears under EACH of its regions (or styles).
       const field = sortId === 'area' ? 'regions' : 'styles';
       const labels = sortId === 'area' ? REGIONS : STYLES;
-      rigs.filter((r) => r.origin === 'samuel').forEach((r) => add('My rigs', r));
+      rigs.filter(isMine).forEach((r) => add('My rigs', r));
       labels.forEach(([id, label]) =>
-        rigs.filter((r) => r.origin !== 'samuel' && (r[field] || []).includes(id)).forEach((r) => add(label, r)));
+        rigs.filter((r) => !isMine(r) && (r[field] || []).includes(id)).forEach((r) => add(label, r)));
       const known = labels.map((x) => x[0]);
-      rigs.filter((r) => r.origin !== 'samuel' && !(r[field] || []).some((t) => known.includes(t)))
+      rigs.filter((r) => !isMine(r) && !(r[field] || []).some((t) => known.includes(t)))
         .forEach((r) => add('Other', r));
     } else {
       // Fish: grouped by the first target species, A to Z.
@@ -268,6 +294,7 @@
     let html = `<div class="sort-row">
                   <button type="button" class="btn" id="sort-btn">Sort: ${sort.label}</button>
                   <a class="btn" id="knots-top" href="#/knots">Knots</a>
+                  <a class="btn" id="my-top" href="#/my">My rigs</a>
                 </div>`;
     const shown = new Set();   // a rig can appear in several groups; only the first gets an id
     groupRigs(sort.id).forEach((group) => {
@@ -275,7 +302,7 @@
       html += `<section class="group"><h2>${esc(group.label)}</h2><ul class="rig-list">`;
       list.forEach((r) => {
         // One short line under the name: who it is from and the fish.
-        const from = r.origin === 'samuel' ? 'My rig' : (r.captain || TIERS[r.tier] || '');
+        const from = isMine(r) ? 'My rig' : RigStore.isEdited(r.id) ? 'Changed by you' : (r.captain || TIERS[r.tier] || '');
         const targets = [from, (r.targets || []).join(', ')].filter(Boolean).join(' · ');
         const idAttr = shown.has(r.id) ? '' : ` id="rig-${esc(r.id)}"`;
         shown.add(r.id);
@@ -307,6 +334,7 @@
     lastRigId = rig.id;
     titleEl.textContent = rig.name;
     const problems = checkRig(rig);
+    const missing = missingSizes(rig);
 
     let list = '<ol class="part-list">';
     rig.parts.forEach((p, i) => {
@@ -333,6 +361,7 @@
             <a class="btn primary" id="start-btn" href="${base}/step/1">Step through</a>
             <a class="btn" id="pics-btn" href="${base}/pics/1">Pictures</a>
             <a class="btn" id="parts-btn" href="${base}/parts">Parts list</a>
+            <a class="btn" id="edit-btn" href="#/edit/${encodeURIComponent(rig.id)}">${missing ? `Fill in sizes (${missing})` : 'Edit rig'}</a>
           </nav>
           ${list}
         </div>
@@ -344,10 +373,15 @@
 
   // Where a rig came from: Samuel's own spec, or research with links.
   function sourcesHtml(rig) {
+    // Changes you made on this device are noted first.
+    const yours = RigStore.isEdited(rig.id) ? '<p class="origin">You changed this rig on this device. Edit it to restore the original.</p>' : '';
     if (rig.origin === 'samuel') {
-      return '<p class="origin">Rig from Samuel\'s own setup.</p>';
+      return yours + '<p class="origin">Rig from Samuel\'s own setup.</p>';
     }
-    let html = '<section class="sources">';
+    if (rig.origin === 'user') {
+      return '<p class="origin">Rig you added. It is saved on this device; use My rigs &gt; Export to back it up.</p>';
+    }
+    let html = yours + '<section class="sources">';
     if (rig.notes) html += `<p>${esc(rig.notes)}</p>`;
     // Where sources disagreed or a value is uncertain.
     if (rig.checks && rig.checks.length) {
@@ -704,6 +738,9 @@
     if (route === '') renderHome();
     else if (route === 'symbols') renderSymbols();
     else if (route === 'knots') renderKnotList();
+    else if (route === 'my') focusAfterRender = RigEditor.renderMy();
+    else if (route === 'edit' && parts[1] === 'new') focusAfterRender = RigEditor.renderEdit('new', null);
+    else if (route === 'edit' && findRig(parts[1])) focusAfterRender = RigEditor.renderEdit(parts[1], findRig(parts[1]));
     else if (route === 'knot' && RigKnots.get(parts[1]) && parts[2] === 'sizes' && RigKnots.hasSizes(RigKnots.get(parts[1]))) renderKnotSizes(RigKnots.get(parts[1]));
     else if (route === 'knot' && RigKnots.get(parts[1])) renderKnotStep(RigKnots.get(parts[1]), parseInt(parts[3], 10) || 1);
     else if (route === 'rig' && findRig(parts[1])) {
@@ -768,12 +805,24 @@
       const res = await fetch('data/rigs.json');
       if (!res.ok) throw new Error('HTTP ' + res.status);
       const data = await res.json();
-      rigs = data.rigs || [];
+      builtInRigs = data.rigs || [];
+      refreshRigs();   // add the rigs saved on this device (myrigs.js)
     } catch (err) {
       app.innerHTML = `<p class="warning">Could not load the rigs (${esc(err.message)}). Connect once to download them.</p>`;
       return;
     }
     await knotsLoaded;
+    // Give the form screens (myrigs.js) the helpers they need.
+    RigEditor.init({
+      app, titleEl, esc,
+      categories: CATEGORIES,
+      rigs: () => rigs,
+      findRig,
+      checkRig,
+      refresh: refreshRigs,
+      replaceRoute,
+      goBack: () => backBtn.click()
+    });
     window.addEventListener('hashchange', onHashChange);
     render();
     registerServiceWorker();

@@ -15,6 +15,12 @@ Live app: https://samhawkins29.github.io/Rig-Book/
 - **Parts list** (`#/rig/<id>/parts`): what to pull from the tackle bag (tick boxes), plus
   every knot and crimp you will tie.
 - **Part symbols** (`#/symbols`): test page showing every part symbol.
+- **My rigs** (`#/my`): rigs you added or changed on this device, with Export and Import
+  (a JSON backup file in the same format as `data/rigs.json`).
+- **Rig form** (`#/edit/<id>`, or `#/edit/new`): add a rig, or fill in missing sizes on any
+  rig ("Fill in sizes" / "Edit rig" on the overview). Built phone-first; saved in the
+  browser's localStorage, so it works offline. Each device keeps its own copy: use
+  Export / Import to move rigs to another phone, iPad or the glasses.
 
 Back works through normal browser history: the glasses' Back gesture, the phone's back
 button, or the on-screen Back button.
@@ -27,6 +33,7 @@ button, or the on-screen Back button.
 | `css/app.css` | All styling and colors. Part colors are at the top. |
 | `js/symbols.js` | One drawing function per part type (braid, swivel, hook...). |
 | `js/diagram.js` | Stacks the symbols into a full rig drawing (SVG). |
+| `js/myrigs.js` | Rigs you add or edit: saving on the device, the form, export/import. |
 | `js/app.js` | Loads the rigs, picks the screen from the address, draws it. |
 | `data/rigs.json` | **Every rig.** Add a rig here; no code changes needed. |
 | `sw.js` | Service worker: caches everything so the app works offline. |
