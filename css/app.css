@@ -314,3 +314,46 @@ a:focus, button:focus { outline: 5px solid var(--focus); outline-offset: 3px; ba
 .why summary::-webkit-details-marker { display: none; }
 .why summary:focus-visible, .why summary:focus { outline: 5px solid var(--focus); outline-offset: 3px; background: #262626; }
 .why p { margin: 0.3rem 0 0; color: var(--muted); font-size: 0.9rem; }
+
+/* ---------- My rigs and the rig form (myrigs.js) ----------
+   Phone-first: one column, big touch targets. Inputs are dark with a bright
+   border so they still show on the glasses' additive display. */
+.saved-msg { color: var(--fluoro); font-weight: 700; }
+.form-error { color: var(--warn); font-weight: 700; min-height: 1em; }
+.rig-form { max-width: 40rem; }
+.f-row { display: block; margin: 0.4rem 0; }
+.f-label { display: block; color: var(--muted); font-size: 0.8rem; margin-bottom: 0.15rem; }
+.rig-form input, .rig-form select, .rig-form textarea {
+  width: 100%;
+  min-height: 2.2em;
+  padding: 0.25em 0.45em;
+  font: inherit;
+  color: var(--text);
+  background: #111;
+  border: 2px solid var(--muted);
+  border-radius: 0.4em;
+}
+.rig-form textarea { resize: vertical; }
+.rig-form input::placeholder { color: #7a8890; font-style: italic; }
+.rig-form select:focus-visible, .rig-form textarea:focus-visible, .rig-form input:focus-visible {
+  outline: 5px solid var(--focus);
+  outline-offset: 2px;
+}
+.part-box {
+  border: 2px solid var(--accent);
+  border-radius: 0.5em;
+  margin: 0.3rem 0;
+  padding: 0.3rem 0.6rem 0.6rem;
+}
+.part-box legend { color: var(--accent); font-weight: 700; padding: 0 0.3em; }
+.part-tools, .form-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.5rem; }
+.part-tools .btn { flex: 1; }
+.form-actions .btn { flex: 1; font-size: 1.1rem; }
+.conn-box { border-left: 4px solid var(--knot); margin: 0.3rem 0 0.3rem 0.6rem; padding-left: 0.6rem; }
+.add-btn { width: 100%; border-style: dashed; font-weight: 400; min-height: 2em; }
+.branch-box { margin-top: 0.6rem; padding-left: 0.6rem; border-left: 4px dashed var(--accent); }
+.btn.danger { border-color: var(--warn); color: var(--warn); }
+/* The file picker hides inside a button-styled label (a real <input>, so it stays tappable). */
+.file-btn { position: relative; overflow: hidden; }
+.file-btn input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
+.file-btn:focus-within { outline: 5px solid var(--focus); outline-offset: 3px; background: #262626; }
