@@ -2169,7 +2169,7 @@
           "type": "crimp",
           "name": "Crimped loop",
           "notes": "Chafe gear on the leader loop at the swivel. Sleeve size not given. Sport Fishing diagram: chafe gear protects the leader where it loops to the swivel.",
-          "size": "Hi-Seas Grand Slam 2.0 mm (Grand Slam size D) (or Jinkai size F / SF (short))",
+          "size": "Hi-Seas Grand Slam 2.0 mm (Grand Slam size D) to 3.3 mm (Grand Slam size A) (or Jinkai size F / SF (short) to Jinkai size C); test the fit",
           "sizeFrom": "chart"
         },
         {
@@ -2253,22 +2253,26 @@
       "sizes": [
         {
           "id": "small",
-          "label": "Smaller lures",
-          "for": "Capt. Rom Whitaker with smaller lures and baits: 300 lb leader, 400 lb cable hook-set and his own 300 lb snapless ball-bearing swivel.",
+          "label": "Smaller lures (Whitaker)",
+          "for": "Capt. Rom Whitaker with smaller lures and baits: 300 lb leader and 400 lb cable hook-set. He uses a 300 lb snapless ball-bearing swivel; the drawing matches one rated above the leader from the chart.",
           "parts": {
             "0": {
-              "size": "300 lb",
-              "sizeFrom": null
+              "notes": "Whitaker lists a 300 lb snapless ball-bearing swivel. The chart match is rated above the 300 lb leader; the strongest charted ball-bearing swivels stop at 300 lb, so it is a large roller swivel.",
+              "size": "Rated above 300 lb, e.g. Rosco 6/0 large roller (600 lb)",
+              "sizeFrom": "chart"
             },
             "1": {
-              "size": "300 lb"
+              "size": "300 lb",
+              "notes": null
             },
             "3": {
-              "size": "400 lb"
+              "size": "400 lb",
+              "notes": null
             }
           },
           "connections": {
             "0": {
+              "notes": null,
               "size": "Hi-Seas Grand Slam 2.0 mm (Grand Slam size D) (or Jinkai size F / SF (short))",
               "sizeFrom": "chart"
             }
@@ -2276,18 +2280,21 @@
         },
         {
           "id": "big",
-          "label": "Big lures",
-          "for": "Whitaker with big lures: 550 lb leader and 650 lb cable; the swivel is matched up to the leader from the chart.",
+          "label": "Big lures (Whitaker)",
+          "for": "Whitaker with big lures: 550 lb leader and 650 lb cable; the swivel and sleeve are matched to the leader from the chart.",
           "parts": {
             "1": {
-              "size": "550 lb"
+              "size": "550 lb",
+              "notes": null
             },
             "3": {
-              "size": "650 lb"
+              "size": "650 lb",
+              "notes": null
             }
           },
           "connections": {
             "0": {
+              "notes": null,
               "size": "Hi-Seas Grand Slam 3.3 mm (Grand Slam size A) (or Jinkai size C)",
               "sizeFrom": "chart"
             }
@@ -2295,22 +2302,31 @@
         },
         {
           "id": "toney",
-          "label": "Heavy (Toney)",
-          "for": "Capt. Toney's heavier spec (from the Rig Book's source check): 750 lb leader and 900 lb cable; swivel and sleeve matched from the chart.",
+          "label": "Heavy (Toney, combined)",
+          "for": "Capt. Toney (Kona) runs heavier: 750 lb Momoi leader, 900 lb cable, 10/0-11/0 Dozer needle-eye hook, double crimps and a ball-bearing swivel. Lures and the 28 ft leader length are Whitaker's; swivel and sleeve matched from the chart.",
           "parts": {
             "0": {
-              "size": "Rated at least 750 lb, e.g. Rosco 8/0 large roller (900 lb)",
+              "notes": "Toney uses a ball-bearing swivel (rating not given); matched above the 750 lb leader from the chart.",
+              "size": "Rated above 750 lb, e.g. Rosco 8/0 large roller (900 lb)",
               "sizeFrom": "chart"
             },
             "1": {
-              "size": "750 lb"
+              "size": "750 lb",
+              "notes": null
             },
             "3": {
-              "size": "900 lb"
+              "size": "900 lb",
+              "notes": null
+            },
+            "4": {
+              "size": "10/0-11/0",
+              "label": "Single hook (Dozer needle-eye)",
+              "notes": "Toney."
             }
           },
           "connections": {
             "0": {
+              "notes": "Toney double-crimps.",
               "size": "Jinkai size A",
               "sizeFrom": "chart"
             }
@@ -2930,18 +2946,21 @@
       "sizes": [
         {
           "id": "shallow",
-          "label": "Shallow, 30-70 ft (Capt. Hardin)",
-          "for": "Capt. Marshall Hardin's shallow rig: 18-24 in of 40 lb leader, 100 lb swivel, snelled 5/0 circle; 2-6 oz is Mudhole's most common weight.",
+          "label": "Shallow, 30-70 ft (Hardin, combined)",
+          "for": "Capt. Marshall Hardin's shallow rig (18-24 in of 40 lb leader, 100 lb swivel, snelled 5/0 circle). Hardin gives no weight or main line: 2-6 oz is Mudhole's most common weight and 50-65 lb braid is The Tackle Room's.",
           "parts": {
             "1": {
-              "size": "2-6 oz"
+              "size": "2-6 oz",
+              "notes": null
             },
             "4": {
               "size": "40 lb",
-              "length": "18-24 in"
+              "length": "18-24 in",
+              "notes": null
             },
             "5": {
-              "size": "5/0"
+              "size": "5/0",
+              "notes": null
             }
           },
           "connections": {
@@ -2956,35 +2975,41 @@
         },
         {
           "id": "deep100",
-          "label": "100 ft, little current",
-          "for": "The Tackle Room at 100 ft with no current: 6-8 oz, 3-6 ft of 40-60 lb leader (the most common range), 4/0-6/0 circle.",
+          "label": "100 ft, little current (combined)",
+          "for": "The Tackle Room at 100 ft with no current (6-8 oz, 3-6 ft of 40-60 lb leader, 4/0-6/0 circle), drawn on Capt. Hardin's bead-and-swivel layout. The Tackle Room itself runs the sinker on the leader with no bead or swivel.",
           "parts": {
             "1": {
-              "size": "6-8 oz"
+              "size": "6-8 oz",
+              "notes": null
             },
             "4": {
               "size": "40-60 lb",
-              "length": "3-6 ft"
+              "length": "3-6 ft",
+              "notes": null
             },
             "5": {
-              "size": "4/0-6/0"
+              "size": "4/0-6/0",
+              "notes": null
             }
           }
         },
         {
           "id": "deep150",
-          "label": "150 ft, 2-knot current",
-          "for": "The Tackle Room at 150 ft in a 2-knot Gulf current: 12-16 oz, 3-6 ft of 40-60 lb leader, 4/0-6/0 circle.",
+          "label": "150 ft, 2-knot current (combined)",
+          "for": "The Tackle Room at 150 ft in a 2-knot Gulf current (12-16 oz, 3-6 ft of 40-60 lb leader, 4/0-6/0 circle), drawn on Capt. Hardin's bead-and-swivel layout.",
           "parts": {
             "1": {
-              "size": "12-16 oz"
+              "size": "12-16 oz",
+              "notes": null
             },
             "4": {
               "size": "40-60 lb",
-              "length": "3-6 ft"
+              "length": "3-6 ft",
+              "notes": null
             },
             "5": {
-              "size": "4/0-6/0"
+              "size": "4/0-6/0",
+              "notes": null
             }
           }
         }
@@ -3146,63 +3171,86 @@
       "sizes": [
         {
           "id": "light",
-          "label": "Light: triggers and beeliners",
-          "for": "Triggerfish and vermilion snapper (beeliners) on small hooks: 1/2-2 oz and 1/0-2/0 (Florida Sportsman, Great Days), 20-30 lb braid (Poveromo) and the 20-50 lb fluoro of the light versions.",
+          "label": "Light: triggers and beeliners (combined)",
+          "for": "Combined from three sources for triggerfish and vermilion snapper (beeliners): 1/2-2 oz and 1/0-2/0 hooks (Florida Sportsman, Great Days), 20-30 lb braid (Poveromo), 20-50 lb fluoro (the light versions), about 4 ft (Bouncer Smith) to 15 ft (Poveromo) of leader.",
           "parts": {
             "0": {
-              "size": "20-30 lb"
+              "size": "20-30 lb",
+              "notes": null
             },
             "1": {
               "size": "20-50 lb",
-              "length": "4-15 ft"
+              "length": "4-15 ft",
+              "notes": null
             },
             "2": {
-              "size": "1/2-2 oz"
+              "size": "1/2-2 oz",
+              "notes": null
             },
             "4": {
-              "size": "1/0-2/0"
+              "size": "1/0-2/0",
+              "notes": null
             }
           }
         },
         {
           "id": "snapper",
-          "label": "Snapper and gag",
-          "for": "Snapper and gag on cut or small live bait: Poveromo (15 ft of 20 lb fluoro, 2 oz, 5/0 circle) and Capt. TJ Shea (50 lb braid and fluoro, 2 oz, 6/0 circle).",
+          "label": "Snapper and gag (combined)",
+          "for": "Combined from Poveromo (15 ft of 20 lb fluoro, 2 oz, 5/0 circle), Capt. TJ Shea (50 lb braid and fluoro, 2 oz, 6/0 circle) and Bouncer Smith (about 4 ft of leader).",
           "parts": {
             "0": {
-              "size": "20-50 lb"
+              "size": "20-50 lb",
+              "notes": null
             },
             "1": {
               "size": "20-50 lb",
-              "length": "4-15 ft"
+              "length": "4-15 ft",
+              "notes": null
             },
             "2": {
-              "size": "2 oz"
+              "size": "2 oz",
+              "notes": null
             },
             "4": {
-              "size": "5/0-6/0"
+              "size": "5/0-6/0",
+              "notes": null
             }
           }
         },
         {
           "id": "heavy",
-          "label": "Heavy: big snapper and grouper",
-          "for": "Big snapper and grouper on live grunts or pinfish: Florida Sportsman Top 10 (20-30 ft of 60-80 lb mono, 4-8 oz, 6/0-9/0 circle) on Shea's 50 lb braid.",
+          "label": "Heavy: big snapper and grouper (FS Top 10)",
+          "for": "Florida Sportsman Top 10 for big snapper and grouper on live grunts or pinfish: 20-30 ft of 60-80 lb mono, 4-8 oz, 6/0-9/0 circle. It doesn't give the main line or the hook knot.",
           "parts": {
             "0": {
-              "size": "50 lb"
+              "size": null,
+              "notes": null
             },
             "1": {
               "type": "mono",
               "label": "Leader (mono)",
               "size": "60-80 lb",
-              "length": "20-30 ft"
+              "length": "20-30 ft",
+              "notes": null
             },
             "2": {
-              "size": "4-8 oz"
+              "size": "4-8 oz",
+              "notes": null
             },
             "4": {
-              "size": "6/0-9/0"
+              "size": "6/0-9/0",
+              "notes": null
+            }
+          },
+          "connections": {
+            "0": {
+              "name": "Line-to-leader knot (not specified)",
+              "notes": null
+            },
+            "3": {
+              "type": "knot",
+              "name": "Hook knot (not specified)",
+              "notes": "Florida Sportsman Top 10 doesn't name the hook knot."
             }
           }
         }
@@ -3344,7 +3392,8 @@
           "for": "Goodwin: 5/0 Daiichi D84 circle for pilchards or herring, hooked through the nose.",
           "parts": {
             "4": {
-              "size": "5/0"
+              "size": "5/0",
+              "notes": null
             }
           }
         },
@@ -3354,7 +3403,8 @@
           "for": "Goodwin: 9/0 circle for pinfish, goggle-eyes and blue runners.",
           "parts": {
             "4": {
-              "size": "9/0"
+              "size": "9/0",
+              "notes": null
             }
           }
         }
@@ -3716,90 +3766,113 @@
         {
           "id": "mono",
           "label": "Heavy mono (Tobler)",
-          "for": "Louisiana, Capt. Tobler: 150 or 200 lb mono main line, usually 8 oz egg sinkers, 200 lb mono leader, triple-strong 8/0 circle.",
+          "for": "Louisiana, Capt. Tobler: 150 or 200 lb mono main line, usually 8 oz egg sinkers, 200 lb mono leader (length not given), triple-strong 8/0 circle. He doesn't give the swivel; it is matched from the chart.",
           "parts": {
             "0": {
-              "size": "150-200 lb"
+              "size": "150-200 lb",
+              "notes": null
             },
             "1": {
-              "size": "8 oz"
+              "size": "8 oz",
+              "notes": null
+            },
+            "2": {
+              "size": "Rated above 200 lb, e.g. Mustad DLT08 #8 snap swivel (240 lb)",
+              "sizeFrom": "chart",
+              "notes": null
             },
             "3": {
               "size": "200 lb",
-              "length": ""
+              "length": null,
+              "notes": null
             },
             "4": {
-              "size": "8/0"
+              "size": "8/0",
+              "notes": null
             }
           }
         },
         {
           "id": "fluoro",
-          "label": "Braid and fluorocarbon",
-          "for": "The Tackle Room and In The Spread: 80-100 lb braid, a ball-bearing snap swivel, 80-100 lb fluoro leader (4-6 ft Tackle Room, 6-12 ft In The Spread), 7/0-9/0 circle.",
+          "label": "Braid and fluorocarbon (combined)",
+          "for": "The Tackle Room and In The Spread: 80-100 lb braid, a ball-bearing snap swivel, 80-100 lb fluoro leader (4-6 ft Tackle Room, 6-12 ft In The Spread), 7/0-9/0 circle. Neither gives a weight: 8 oz is Tobler's.",
           "parts": {
             "0": {
               "type": "braid",
               "label": "Main line (braid)",
-              "size": "80-100 lb"
+              "size": "80-100 lb",
+              "notes": null
             },
             "1": {
-              "size": "8 oz (varies with current)"
+              "size": "8 oz (varies with current)",
+              "notes": null
             },
             "2": {
-              "size": "Rated at least 100 lb, e.g. SPRO #4 snap swivel (100 lb)",
-              "sizeFrom": "chart"
+              "size": "Rated above 100 lb, e.g. Mustad DLT08 #5 snap swivel (120 lb)",
+              "sizeFrom": "chart",
+              "notes": null
             },
             "3": {
               "type": "fluoro",
               "label": "Leader (fluorocarbon)",
               "size": "80-100 lb",
-              "length": "4-12 ft"
+              "length": "4-12 ft",
+              "notes": null
             },
             "4": {
-              "size": "7/0-9/0"
+              "size": "7/0-9/0",
+              "notes": null
             }
           },
           "connections": {
             "2": {
-              "size": "Hi-Seas Grand Slam 1.2 mm (Grand Slam size H) (or Jinkai size J)",
+              "notes": null,
+              "size": "Hi-Seas Grand Slam 1.0 mm (Grand Slam size I) to 1.2 mm (Grand Slam size H) (or Jinkai size J); test the fit",
               "sizeFrom": "chart"
             },
             "3": {
-              "size": "Hi-Seas Grand Slam 1.2 mm (Grand Slam size H) (or Jinkai size J)",
+              "notes": null,
+              "size": "Hi-Seas Grand Slam 1.0 mm (Grand Slam size I) to 1.2 mm (Grand Slam size H) (or Jinkai size J); test the fit",
               "sizeFrom": "chart"
             }
           }
         },
         {
           "id": "big",
-          "label": "Big baits, big fish",
-          "for": "Capt. McKnight: 250 lb mono, 32 oz weights, 400 lb leader, 13/0 circle; In The Spread uses 12/0-14/0 for large menhaden or fish over 80 lb.",
+          "label": "Big baits, big fish (combined)",
+          "for": "Capt. McKnight: 250 lb mono, 32 oz weights, 400 lb leader (length not given), 13/0 circle; In The Spread uses 12/0-14/0 for large menhaden or fish over 80 lb.",
           "parts": {
             "0": {
-              "size": "250 lb"
+              "size": "250 lb",
+              "notes": null
             },
             "1": {
-              "size": "32 oz"
+              "size": "32 oz",
+              "notes": null
             },
             "2": {
-              "size": "Rated at least 400 lb, e.g. Rosco 6/0 large roller (600 lb)",
-              "sizeFrom": "chart"
+              "size": "Rated above 400 lb, e.g. Rosco 6/0 large roller (600 lb)",
+              "sizeFrom": "chart",
+              "notes": null
             },
             "3": {
               "size": "400 lb",
-              "length": ""
+              "length": null,
+              "notes": null
             },
             "4": {
-              "size": "12/0-14/0"
+              "size": "12/0-14/0",
+              "notes": null
             }
           },
           "connections": {
             "2": {
+              "notes": null,
               "size": "Hi-Seas Grand Slam 2.3 mm (Grand Slam size C) (or Jinkai size E)",
               "sizeFrom": "chart"
             },
             "3": {
+              "notes": null,
               "size": "Hi-Seas Grand Slam 2.3 mm (Grand Slam size C) (or Jinkai size E)",
               "sizeFrom": "chart"
             }
@@ -3982,54 +4055,69 @@
       "sizes": [
         {
           "id": "jyg",
-          "label": "JYG Pro",
-          "for": "JYG Pro: 15-20 ft of 60-80 lb fluoro, a single 5/0-7/0 Kevlar assist hook, 200-400 g jigs for amberjack.",
+          "label": "JYG Pro (combined)",
+          "for": "JYG Pro for amberjack: 15-20 ft of 60-80 lb fluoro, a single 5/0-7/0 Kevlar assist hook, 200-400 g jigs, solid ring and split ring. JYG gives no amberjack braid: 50-80 lb is The Tackle Room's.",
           "parts": {
             "1": {
               "size": "60-80 lb",
-              "length": "15-20 ft"
+              "length": "15-20 ft",
+              "notes": null
             },
             "2": {
-              "size": "5/0-7/0"
+              "size": "5/0-7/0",
+              "notes": null
             },
             "3": {
-              "size": "200-400 g"
+              "size": "200-400 g",
+              "notes": null
             }
           }
         },
         {
           "id": "tackleroom",
-          "label": "The Tackle Room (big AJ)",
-          "for": "The Tackle Room for big amberjack on deep wrecks: 80 lb braid, 10-15 ft of 80-100 lb fluoro, heavy-gauge 9/0-10/0 assist, 200-300 g to start (up to 400 g in strong current).",
+          "label": "The Tackle Room, big AJ (combined)",
+          "for": "The Tackle Room for big amberjack on deep wrecks: 80 lb braid, 10-15 ft of 80-100 lb fluoro, heavy-gauge 9/0-10/0 assist, 200-300 g to start (up to 400 g in strong current), ball-bearing snap swivel to the jig. Its jigging guide double-crimps the leader; the FG knot shown is what most sources use.",
           "parts": {
             "0": {
-              "size": "80 lb"
+              "size": "80 lb",
+              "notes": null
             },
             "1": {
               "size": "80-100 lb",
-              "length": "10-15 ft"
+              "length": "10-15 ft",
+              "notes": null
             },
             "2": {
-              "size": "9/0-10/0"
+              "size": "9/0-10/0",
+              "notes": null
             },
             "3": {
-              "size": "200-400 g"
+              "size": "200-400 g",
+              "notes": null
+            }
+          },
+          "connections": {
+            "1": {
+              "name": "Ball-bearing snap swivel",
+              "notes": "The Tackle Room uses a ball-bearing snap swivel to the jig (rating not given)."
             }
           }
         },
         {
           "id": "fs",
-          "label": "Florida Sportsman",
-          "for": "Florida Sportsman: 60 lb mono leader joined with a Bimini and back-to-back uni, 3-4 oz jigs on 180 ft wrecks and 6-9 oz on current-swept seamounts.",
+          "label": "Florida Sportsman (combined)",
+          "for": "Florida Sportsman: 60 lb mono leader joined with a Bimini and back-to-back uni, 3-4 oz jigs on 180 ft wrecks and 6-9 oz on current-swept seamounts. It doesn't give the leader length or hook; the assist hook range is the other sources'.",
           "parts": {
             "1": {
               "type": "mono",
               "label": "Mono leader",
               "size": "60 lb",
-              "length": ""
+              "length": null,
+              "notes": null
             },
             "3": {
-              "size": "3-9 oz"
+              "size": "3-9 oz",
+              "notes": null
             }
           },
           "connections": {
@@ -4185,7 +4273,7 @@
         {
           "type": "swivel",
           "label": "Heavy-duty ball-bearing swivel",
-          "size": "Rated at least 130 lb, e.g. SPRO Power Swivel #4 (130 lb)",
+          "size": "Rated above 130 lb, e.g. SPRO #4 ball-bearing (150 lb)",
           "length": "",
           "notes": "Grommet on one end, split ring on the other. Size not given.",
           "sizeFrom": "chart",
@@ -4318,7 +4406,7 @@
         {
           "type": "swivel",
           "label": "Swivel",
-          "size": "Rated at least 80 lb, e.g. SPRO Power Swivel #6 (80 lb)",
+          "size": "Rated above 80 lb, e.g. SPRO Power Swivel #5 (120 lb)",
           "length": "",
           "notes": "Article: put a swivel in the system, joining line and leader or on the jig, to stop line twist. Size not given.",
           "sizeFrom": "chart",
@@ -6397,49 +6485,40 @@
       "sizes": [
         {
           "id": "clear",
-          "label": "Clear water, picky fish",
+          "label": "Clear water, picky fish (Trosset)",
           "for": "Trosset crew: drop to 40 lb fluoro in clear water or for picky fish, with a 6/0 circle.",
           "parts": {
             "2": {
-              "size": "40 lb"
+              "size": "40 lb",
+              "notes": null
             },
             "4": {
-              "size": "40 lb"
+              "size": "40 lb",
+              "notes": null
             },
             "5": {
-              "size": "6/0"
+              "size": "6/0",
+              "notes": null
             }
           }
         },
         {
           "id": "standard",
-          "label": "Standard",
-          "for": "Trosset crew trip rig: 60 lb fluoro (5 ft above the float, 3 ft below), 6/0 or 7/0 circle.",
+          "label": "Standard (Trosset)",
+          "for": "Trosset crew trip rig: 60 lb fluoro, 5 ft above the float and 3 ft below, 6/0 or 7/0 circle.",
           "parts": {
             "2": {
-              "size": "60 lb"
+              "size": "60 lb",
+              "length": "5 ft",
+              "notes": null
             },
             "4": {
-              "size": "60 lb"
+              "size": "60 lb",
+              "notes": null
             },
             "5": {
-              "size": "6/0-7/0"
-            }
-          }
-        },
-        {
-          "id": "murky",
-          "label": "Spring, murky water",
-          "for": "Capt. Mark Johnson: 80-100 lb fluoro in spring when the water is murky, with his 5/0 circle sized to the crab.",
-          "parts": {
-            "2": {
-              "size": "80-100 lb"
-            },
-            "4": {
-              "size": "80-100 lb"
-            },
-            "5": {
-              "size": "5/0"
+              "size": "6/0-7/0",
+              "notes": null
             }
           }
         }
@@ -6890,7 +6969,7 @@
         {
           "type": "swivel",
           "label": "Upper swivel",
-          "size": "Rated at least 80 lb, e.g. SPRO Power Swivel #6 (80 lb)",
+          "size": "Rated above 80 lb, e.g. SPRO Power Swivel #5 (120 lb)",
           "length": "",
           "notes": "Size not given.",
           "sizeFrom": "chart",

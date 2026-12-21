@@ -343,7 +343,8 @@
     focusAfterRender = 'start-btn';
   }
 
-  // "Sizes people run": rig.sizes is a list of matched sets, each one source's setup, written as changes to the
+  // "Sizes people run": rig.sizes is a list of matched sets, each named for its source (sets that mix sources say
+  // "combined" and name each source in "for"), written as changes to the
   // rig's parts and connections by index ({ id, label, for, parts: { "4": { size, length } }, connections: {...} }).
   // Shown as fold-outs listing what changes. The hotspot map draws each set with a size drop-down.
   function sizesListHtml(rig) {
@@ -359,7 +360,7 @@
       });
       Object.keys(sz.connections || {}).forEach((k) => {
         const c = Object.assign({}, rig.connections[Number(k)] || {}, sz.connections[k]);
-        rows.push(`<li>${esc(c.name || c.type || 'Connection')}${c.size ? `: <strong>${esc(c.size)}</strong>` : ''}</li>`);
+        rows.push(`<li>${esc(c.name || c.type || 'Connection')}${c.size ? `: <strong>${esc(c.size)}</strong>` : ''}${c.sizeFrom === 'chart' ? ' <span class="matched">matched</span>' : ''}</li>`);
       });
       html += `<details class="size-group"><summary>${esc(sz.label)}</summary>${sz.for ? `<p>${esc(sz.for)}</p>` : ''}<ul>${rows.join('')}</ul></details>`;
     });

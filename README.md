@@ -65,9 +65,12 @@ Add an entry to the `rigs` array in `data/rigs.json`:
 
 - `connections` must have exactly one fewer entry than `parts`. The overview shows a
   "Data problem" box if not.
-- `sizes` (optional): the sizes people run, each one source's matched set. Each entry is
-  `{ "id", "label", "for", "parts": { "<index>": { "size", "length", "type", "label", "sizeFrom" } },
-  "connections": { "<index>": { ... } } }`, listing only what changes from the rig as written. `for` says
+- `sizes` (optional): the sizes people run, each a matched set named for its source. A set that
+  fills gaps from other sources says "(combined)" in its label and names each source in `for`. Each entry is
+  `{ "id", "label", "for", "parts": { "<index>": { "size", "length", "type", "label", "notes", "sizeFrom" } },
+  "connections": { "<index>": { ... } } }`, listing only what changes from the rig as written. A changed part
+  drops the rig's notes unless the set gives its own (`"notes": null`); use `null` for a value the source
+  doesn't give. Swivels must be rated above the heaviest line on them. `for` says
   whose setup it is; every number must come from the rig's notes or checks, and swivels and crimp
   sleeves that change are re-matched from the sizing chart (`"sizeFrom": "chart"`). The overview lists
   them under "Sizes people run"; the hotspot map draws each set from a size drop-down.
