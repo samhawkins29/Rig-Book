@@ -1902,7 +1902,7 @@
      ]
     },
     {
-     "text": "Pass the tag back out through the loop, on the same side it went in.",
+     "text": "Pass the tag back up through the loop, next to the standing part and on the same side it went in.",
      "art": [
       {
        "k": "line",
@@ -1926,11 +1926,17 @@
       {
        "k": "line",
        "c": "a",
-       "d": "M138 74 C150 60 146 46 128 50 L112 54"
+       "d": "M138 76 C134 66 128 62 126 54 V20"
       },
       {
        "k": "arrow",
-       "d": "M108 58 L72 66"
+       "d": "M156 60 V22"
+      },
+      {
+       "k": "text",
+       "x": 172,
+       "y": 100,
+       "t": "out"
       }
      ]
     },
@@ -1955,6 +1961,16 @@
        "y2": 110,
        "n": 10,
        "w": 14
+      },
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M126 66 V50"
+      },
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M130 112 L142 124"
       },
       {
        "k": "arrow",
@@ -3159,7 +3175,7 @@
      "url": "https://leadertec.com/?p=1727"
     }
    ],
-   "note": "Aluminum sleeves are for mono and fluorocarbon only. On cable use brass or copper: aluminum corrodes against steel cable (Salt Water Sportsman, LeaderTec). On mono, one captain uses double-barrel copper for 130 lb and under and oval aluminum for 150 lb and up (Sport Fishing). Don't leave a bare wire tag: it cuts hands and line."
+   "note": "Aluminum sleeves are for mono and fluorocarbon only. On cable use brass or copper: aluminum corrodes against steel cable (Salt Water Sportsman, LeaderTec). One captain uses double-barrel copper for 130 lb and under and oval aluminum for 150 lb and up (Sport Fishing). Don't leave a bare wire tag: it cuts hands and line."
   }
  ]
 }

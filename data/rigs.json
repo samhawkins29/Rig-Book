@@ -1702,6 +1702,10 @@
               "size": "40-50 lb",
               "notes": null
             },
+            "1": {
+              "label": "Chugger or Ilander skirt (optional)",
+              "notes": null
+            },
             "2": {
               "size": "1/8-1/4 oz",
               "notes": null
@@ -5048,7 +5052,7 @@
         {
           "type": "snap-swivel",
           "label": "Ball-bearing snap swivel",
-          "size": "Rated at least 130 lb, e.g. Mustad DLT08 #6 (155 lb)",
+          "size": "Rated above 200 lb, e.g. Mustad DLT08 #8 snap swivel (240 lb)",
           "length": "",
           "notes": "Tackle Room gives no rating. The SWS blueline rig uses a 250 lb swivel at the top of the rig.",
           "sizeFrom": "chart",
@@ -5379,6 +5383,7 @@
           "for": "Salt Water Sportsman's blueline rig: 100 lb fluorocarbon, 10-12 ft total, 8 in dropper loops 20 in apart, 8/0 Owner Mutu circles, 16-32 oz, a 250 lb swivel at the top. Main line from The Tackle Room.",
           "parts": {
             "1": {
+              "label": "Swivel at the top of the rig (SWS)",
               "size": "250 lb",
               "sizeFrom": null,
               "notes": "SWS blueline rig: 250 lb swivel at the top of the rig."
@@ -6897,6 +6902,13 @@
               "length": "18 in-4 ft",
               "notes": null
             }
+          },
+          "connections": {
+            "2": {
+              "type": "knot",
+              "name": null,
+              "notes": "Neither source names the knot for a heavy leader; the clinch knot in the light versions isn't a good choice at 60-80 lb."
+            }
           }
         }
       ]
@@ -6932,7 +6944,7 @@
         {
           "type": "swivel",
           "label": "Barrel swivel",
-          "size": "Rated at least 40 lb, e.g. SPRO Power Swivel #8 (50 lb)",
+          "size": "Rated above 50 lb, e.g. SPRO Power Swivel #7 (75 lb)",
           "length": "",
           "notes": "Swivel joins main line and leader; size not given by Gray. Woodward (SF) uses an 80 lb barrel swivel on his short-leader rig.",
           "sizeFrom": "chart",
@@ -7035,7 +7047,7 @@
         {
           "id": "gray",
           "label": "Capt. Charlie Gray",
-          "for": "Capt. Charlie Gray (Dauphin Island, nearshore drop-offs 6-20 ft): 30-50 lb braid, 2-4 oz egg sinker, 3-4 ft of 30-40 lb fluoro, circle hook with a small blue crab.",
+          "for": "Capt. Charlie Gray (Dauphin Island, nearshore drop-offs 6-20 ft): 30-50 lb braid, 2-4 oz egg sinker, 3-4 ft of 30-40 lb fluoro, circle hook with a small blue crab 3-5 in across. He gives no hook size or swivel; the swivel is matched from the chart.",
           "parts": {
             "1": {
               "size": "2-4 oz",
@@ -7045,13 +7057,17 @@
               "size": "30-40 lb",
               "length": "3-4 ft",
               "notes": null
+            },
+            "4": {
+              "size": null,
+              "notes": null
             }
           }
         },
         {
           "id": "woodward",
           "label": "Short leader (Woodward)",
-          "for": "Woodward (Sport Fishing): 10 in of 80 lb mono, sinker within 6 in of the hook to cut gut-hooking and line wraps, 3-6 oz, 80 lb barrel swivel, non-stainless inline circle with at least 1/2 in gap. He gives no main line or hook number.",
+          "for": "Woodward (Sport Fishing): a short 10 in leader of 80 lb mono, which keeps the sinker close to the hook to cut gut-hooking and line wraps; 3-6 oz, 80 lb barrel swivel, non-stainless inline circle with at least 1/2 in gap. He gives no main line or hook number.",
           "parts": {
             "0": {
               "size": null,
@@ -7239,8 +7255,8 @@
         },
         {
           "id": "structure",
-          "label": "Heavy structure (Florida Sportsman)",
-          "for": "Florida Sportsman for heavy structure: 20 lb braid, 12-18 in of 20 lb fluoro on a Carolina rig, 1/0 short-shank hook for fiddlers (1/0-2/0 for shrimp).",
+          "label": "Heavy structure (Florida Sportsman, combined)",
+          "for": "Two Florida Sportsman pieces: 20 lb braid and 20 lb fluoro for heavy structure, plus Catch More Big Sheepshead's 12-18 in Carolina leader and 1/0 short-shank hook for fiddlers (1/0-2/0 for shrimp).",
           "parts": {
             "0": {
               "size": "20 lb",
@@ -7260,15 +7276,21 @@
         {
           "id": "saltstrong",
           "label": "Salt Strong (combined)",
-          "for": "Salt Strong: 15-30 lb mono leader and a #1 live-bait hook. It gives no main line or leader length; the swivel is matched from the chart.",
+          "for": "Salt Strong (Acevedo): 15-30 lb mono leader, a #1 live-bait hook tied with a Trilene knot, and a split shot instead of an egg sinker and swivel. It gives no main line, weight or leader length.",
           "parts": {
             "0": {
               "size": null,
               "notes": null
             },
+            "1": {
+              "label": "Split shot (Salt Strong)",
+              "size": null,
+              "notes": null
+            },
             "2": {
-              "size": "Rated above 30 lb, e.g. SPRO Power Swivel #10 (35 lb)",
-              "sizeFrom": "chart",
+              "label": "No swivel (Salt Strong uses none)",
+              "size": null,
+              "sizeFrom": null,
               "notes": null
             },
             "3": {
@@ -8272,7 +8294,8 @@
             },
             "4": {
               "size": "3/0",
-              "notes": null
+              "label": "Wacky worm hook + live shrimp",
+              "notes": "TackleDirect: 3/0 Gamakatsu wacky worm hook, live shrimp threaded through the tail plus a dead shrimp on top for scent."
             }
           }
         }
