@@ -15,7 +15,7 @@
   Note: the very first visit must be online.
 */
 
-const CACHE_VERSION = 'v6';  // bump to v2, v3... after changing app files
+const CACHE_VERSION = 'v7';  // bump to v2, v3... after changing app files
 const CACHE_PREFIX = 'rigbook-';               // only ever touch our own caches
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
 

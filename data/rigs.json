@@ -1480,7 +1480,7 @@
       "category": "jigging",
       "origin": "samuel",
       "targets": [],
-      "summary": "300 gram slow pitch jig with twin assist hooks.",
+      "summary": "300 gram slow pitch jig with twin assist hooks at the head (optional second pair on the tail).",
       "parts": [
         {
           "type": "braid",
@@ -1497,6 +1497,16 @@
           "notes": "Material not set yet: fluorocarbon or mono?"
         },
         {
+          "type": "assist-hook",
+          "label": "Twin assist hooks",
+          "count": 2,
+          "size": "6/0 to 8/0",
+          "length": null,
+          "notes": "On 250 lb assist cord. Hung from the top (head) ring of the jig; most slow pitch strikes hit the head.",
+          "why": "Hooks at the head end swing free of the jig, so a fish striking the head is hooked and can't lever the jig to throw the hook.",
+          "whySource": "https://oceanslegacy.co.nz/assist-hooks-for-metal-jigs-understanding-basic-configurations/"
+        },
+        {
           "type": "jig",
           "label": "Slow pitch jig",
           "size": "300 g",
@@ -1505,11 +1515,13 @@
         },
         {
           "type": "assist-hook",
-          "label": "Twin assist hooks",
+          "label": "Tail assist hooks (optional)",
           "count": 2,
           "size": "6/0 to 8/0",
           "length": null,
-          "notes": "On 250 lb assist cord."
+          "notes": "Optional second pair on the tail ring. Ocean's Legacy: a top and bottom setup with twin assist hooks is the better choice for slow pitch and deepwater jigging.",
+          "why": "Slow pitch jigs flutter on the fall and fish often hit the body or tail; tail hooks catch those bites.",
+          "whySource": "https://oceanslegacy.co.nz/assist-hooks-for-metal-jigs-understanding-basic-configurations/"
         }
       ],
       "connections": [
@@ -1519,17 +1531,27 @@
           "notes": ""
         },
         {
-          "type": null,
-          "name": null,
+          "type": "clip",
+          "name": "Solid ring and split ring on the jig's top eye",
+          "notes": "Leader and assist cord share the solid ring at the head."
+        },
+        {
+          "type": "clip",
+          "name": "Split ring",
           "notes": ""
         },
         {
-          "type": null,
-          "name": null,
+          "type": "clip",
+          "name": "Split ring on the tail eye",
           "notes": ""
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "title": "Assist Hooks for Metal Jigs: Understanding Basic Configurations (Ocean's Legacy)",
+          "url": "https://oceanslegacy.co.nz/assist-hooks-for-metal-jigs-understanding-basic-configurations/"
+        }
+      ],
       "verified": ""
     },
     {
@@ -2100,11 +2122,12 @@
       "parts": [
         {
           "type": "swivel",
-          "label": "Snapless ball-bearing swivel",
-          "size": "300 lb",
+          "label": "Snapless swivel",
+          "size": "Rated at least 550 lb, e.g. Rosco 6/0 large roller (600 lb)",
           "length": "",
-          "notes": "Main line is 130 lb braid plus mono on Penn International 80s (long riggers) and 130s (short and flat). Main-line-to-swivel connection not detailed.",
-          "why": "Ball-bearing swivel keeps a spinning lure from twisting the main line; snapless for strength in tournament fishing."
+          "notes": "Whitaker lists a 300 lb snapless ball-bearing swivel. Matched up to the heaviest leader (550 lb) by the swivel rule (rating above the leader test); the strongest charted ball-bearing swivels stop at 300 lb, so the chart match is a large roller swivel. Main line is 130 lb braid plus mono on Penn International 80s (long riggers) and 130s (short and flat). Main-line-to-swivel connection not detailed.",
+          "why": "Snapless swivel keeps a spinning lure from twisting the main line and has no snap to open under load; rated above the heavy leader so it is never the weak link.",
+          "sizeFrom": "chart"
         },
         {
           "type": "mono",
@@ -7725,9 +7748,9 @@
         {
           "type": "three-way-swivel",
           "label": "Three-way swivel",
-          "size": "70 lb",
+          "size": "Rated at least 80 lb",
           "length": "",
-          "notes": "70 lb test; no size number given.",
+          "notes": "Woodward lists a 70 lb three-way swivel. Matched up to the 80 lb leader by the swivel rule (rating above the leader test); no three-way size chart found, so match the rating to the heaviest line on it. SC DNR uses 50-80 lb mono for this short leader, so a 70 lb three-way also fits a 50-70 lb leader.",
           "branch": {
             "parts": [
               {
@@ -7760,7 +7783,8 @@
               }
             ]
           },
-          "why": "Joins main line, sinker and leader at one point so the hook can't sit more than 4 in from the weight."
+          "why": "Joins main line, sinker and leader at one point so the hook can't sit more than 4 in from the weight.",
+          "sizeFrom": "chart"
         },
         {
           "type": "mono",
