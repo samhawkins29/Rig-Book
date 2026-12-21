@@ -353,7 +353,9 @@
     rig.sizes.forEach((sz) => {
       const rows = [];
       Object.keys(sz.parts || {}).forEach((k) => {
-        const p = rig.parts[Number(k)], o = sz.parts[k];
+        // "4" is part 4; "4b0" is the first part of part 4's branch (a dropper's hook)
+        const [i, j] = k.split('b');
+        const p = j === undefined ? rig.parts[Number(i)] : (((rig.parts[Number(i)] || {}).branch || {}).parts || [])[Number(j)], o = sz.parts[k];
         if (!p) return;
         const bits = [o.size !== undefined ? o.size : p.size, o.length !== undefined ? o.length : p.length].filter(Boolean);
         rows.push(`<li>${esc(o.label || p.label)}: <strong>${esc(bits.join(', '))}</strong>${o.sizeFrom === 'chart' ? ' <span class="matched">matched</span>' : ''}</li>`);

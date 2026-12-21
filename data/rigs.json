@@ -1691,6 +1691,61 @@
       "styles": [
         "trolling",
         "dead-bait"
+      ],
+      "sizes": [
+        {
+          "id": "sailfish",
+          "label": "Sailfish (Florida Sportsman)",
+          "for": "Florida Sportsman (Grell) for sailfish: 40-50 lb leader, 6/0 circle, 1/8-1/4 oz egg sinker under the chin.",
+          "parts": {
+            "0": {
+              "size": "40-50 lb",
+              "notes": null
+            },
+            "2": {
+              "size": "1/8-1/4 oz",
+              "notes": null
+            },
+            "3": {
+              "size": "6/0",
+              "notes": null
+            }
+          },
+          "connections": {
+            "2": {
+              "notes": null,
+              "size": "Hi-Seas Grand Slam 0.8 mm (Grand Slam size J) (or Jinkai size K)",
+              "sizeFrom": "chart"
+            }
+          }
+        },
+        {
+          "id": "neill",
+          "label": "Standard (Neill, SWS)",
+          "for": "Salt Water Sportsman (Neill): a short piece of 100 lb mono and an 8/0-9/0 in-line circle; his main version has no sinker.",
+          "parts": {
+            "0": {
+              "size": "100 lb",
+              "notes": null
+            },
+            "2": {
+              "size": null,
+              "label": "Egg sinker (optional, not used by Neill)",
+              "notes": null
+            },
+            "3": {
+              "size": "8/0-9/0",
+              "notes": null
+            }
+          },
+          "connections": {
+            "2": {
+              "notes": null,
+              "size": "Hi-Seas Grand Slam 1.2 mm (Grand Slam size H) (or Jinkai size J)",
+              "sizeFrom": "chart"
+            }
+          }
+        }
       ]
     },
     {
@@ -5262,6 +5317,113 @@
         "deep-drop",
         "bottom",
         "dead-bait"
+      ],
+      "sizes": [
+        {
+          "id": "tilefish",
+          "label": "Tilefish (The Tackle Room)",
+          "for": "The Tackle Room for tilefish: 80 lb braid, 7/0-9/0 circle hooks, 3-5 lb for most uses.",
+          "parts": {
+            "0": {
+              "size": "80 lb",
+              "notes": null
+            },
+            "4b0": {
+              "size": "7/0-9/0",
+              "notes": null
+            },
+            "6b0": {
+              "size": "7/0-9/0",
+              "notes": null
+            },
+            "8b0": {
+              "size": "7/0-9/0",
+              "notes": null
+            },
+            "10": {
+              "size": "3-5 lb",
+              "notes": null
+            }
+          }
+        },
+        {
+          "id": "snowy",
+          "label": "Snowy grouper (The Tackle Room)",
+          "for": "The Tackle Room for snowy grouper: 100-130 lb braid, 10/0-12/0 circle hooks, 3-5 lb (6 lb or more in strong current at 1,000 ft).",
+          "parts": {
+            "0": {
+              "size": "100-130 lb",
+              "notes": null
+            },
+            "4b0": {
+              "size": "10/0-12/0",
+              "notes": null
+            },
+            "6b0": {
+              "size": "10/0-12/0",
+              "notes": null
+            },
+            "8b0": {
+              "size": "10/0-12/0",
+              "notes": null
+            },
+            "10": {
+              "size": "3-6+ lb",
+              "notes": null
+            }
+          }
+        },
+        {
+          "id": "blueline",
+          "label": "Blueline, scaled down (SWS, combined)",
+          "for": "Salt Water Sportsman's blueline rig: 100 lb fluorocarbon, 10-12 ft total, 8 in dropper loops 20 in apart, 8/0 Owner Mutu circles, 16-32 oz, a 250 lb swivel at the top. Main line from The Tackle Room.",
+          "parts": {
+            "1": {
+              "size": "250 lb",
+              "sizeFrom": null,
+              "notes": "SWS blueline rig: 250 lb swivel at the top of the rig."
+            },
+            "3": {
+              "type": "fluoro",
+              "label": "Rig backbone (top section)",
+              "size": "100 lb",
+              "notes": null
+            },
+            "5": {
+              "type": "fluoro",
+              "size": "100 lb",
+              "length": "20 in",
+              "notes": null
+            },
+            "7": {
+              "type": "fluoro",
+              "size": "100 lb",
+              "length": "20 in",
+              "notes": null
+            },
+            "9": {
+              "type": "fluoro",
+              "size": "100 lb",
+              "notes": null
+            },
+            "4b0": {
+              "size": "8/0",
+              "notes": null
+            },
+            "6b0": {
+              "size": "8/0",
+              "notes": null
+            },
+            "8b0": {
+              "size": "8/0",
+              "notes": null
+            },
+            "10": {
+              "size": "16-32 oz",
+              "notes": null
+            }
+          }
+        }
       ]
     },
     {
@@ -6677,6 +6839,66 @@
       "styles": [
         "casting",
         "live-bait"
+      ],
+      "sizes": [
+        {
+          "id": "fs",
+          "label": "Florida Sportsman",
+          "for": "Florida Sportsman: about 2 ft of 30 lb mono or fluoro under the cork and a 3/8 oz jighead with a 4 in paddletail, tied with a loop knot.",
+          "parts": {
+            "3": {
+              "size": "30 lb",
+              "length": "2 ft",
+              "notes": null
+            },
+            "4": {
+              "size": "3/8 oz",
+              "notes": null
+            }
+          }
+        },
+        {
+          "id": "top10",
+          "label": "Florida Sportsman Top 10",
+          "for": "Florida Sportsman Top 10: 2-4 ft of 20 lb mono and a 1/4 oz jighead with a soft plastic (or a 3/0 live-bait hook with a split shot 8 in above it).",
+          "parts": {
+            "3": {
+              "type": "mono",
+              "label": "Mono leader below cork",
+              "size": "20 lb",
+              "length": "2-4 ft",
+              "notes": null
+            },
+            "4": {
+              "size": "1/4 oz",
+              "notes": null
+            }
+          }
+        },
+        {
+          "id": "clear",
+          "label": "Clear water (Markham, combined)",
+          "for": "Markham (Sport Fishing): 15-20 lb fluoro in clear water, and over about 6 ft is hard to cast. Markham gives no jig; the 1/4-3/8 oz jighead is Florida Sportsman's.",
+          "parts": {
+            "3": {
+              "size": "15-20 lb",
+              "length": null,
+              "notes": null
+            }
+          }
+        },
+        {
+          "id": "bull",
+          "label": "Bull reds, murky water, docks (combined)",
+          "for": "Salt Strong: 60 lb for bull reds in murky water, 18 in to 4 ft; Stoughton (Sport Fishing): up to 80 lb around docks. Jighead from Florida Sportsman.",
+          "parts": {
+            "3": {
+              "size": "60-80 lb",
+              "length": "18 in-4 ft",
+              "notes": null
+            }
+          }
+        }
       ]
     },
     {
@@ -6808,6 +7030,55 @@
         "bottom",
         "live-bait",
         "dead-bait"
+      ],
+      "sizes": [
+        {
+          "id": "gray",
+          "label": "Capt. Charlie Gray",
+          "for": "Capt. Charlie Gray (Dauphin Island, nearshore drop-offs 6-20 ft): 30-50 lb braid, 2-4 oz egg sinker, 3-4 ft of 30-40 lb fluoro, circle hook with a small blue crab.",
+          "parts": {
+            "1": {
+              "size": "2-4 oz",
+              "notes": null
+            },
+            "3": {
+              "size": "30-40 lb",
+              "length": "3-4 ft",
+              "notes": null
+            }
+          }
+        },
+        {
+          "id": "woodward",
+          "label": "Short leader (Woodward)",
+          "for": "Woodward (Sport Fishing): 10 in of 80 lb mono, sinker within 6 in of the hook to cut gut-hooking and line wraps, 3-6 oz, 80 lb barrel swivel, non-stainless inline circle with at least 1/2 in gap. He gives no main line or hook number.",
+          "parts": {
+            "0": {
+              "size": null,
+              "notes": null
+            },
+            "1": {
+              "size": "3-6 oz",
+              "notes": null
+            },
+            "2": {
+              "size": "80 lb",
+              "sizeFrom": null,
+              "notes": "Woodward uses an 80 lb barrel swivel."
+            },
+            "3": {
+              "type": "mono",
+              "label": "Mono leader",
+              "size": "80 lb",
+              "length": "10 in",
+              "notes": null
+            },
+            "4": {
+              "size": null,
+              "notes": null
+            }
+          }
+        }
       ]
     },
     {
@@ -6944,6 +7215,76 @@
         "bottom",
         "live-bait",
         "pier-bridge"
+      ],
+      "sizes": [
+        {
+          "id": "anderson",
+          "label": "St. Augustine (Capt. Anderson, combined)",
+          "for": "Capt. Dominic Anderson (St. Augustine, Florida Sportsman): 15 lb braid, about 12 in of 25 lb fluoro, 1/0 J hook through a back leg hole of the fiddler. The piece doesn't say if he uses a swivel; the swivel is from Florida Sportsman's Carolina rig.",
+          "parts": {
+            "0": {
+              "size": "15 lb",
+              "notes": null
+            },
+            "3": {
+              "size": "25 lb",
+              "length": "12 in",
+              "notes": null
+            },
+            "4": {
+              "size": "1/0",
+              "notes": null
+            }
+          }
+        },
+        {
+          "id": "structure",
+          "label": "Heavy structure (Florida Sportsman)",
+          "for": "Florida Sportsman for heavy structure: 20 lb braid, 12-18 in of 20 lb fluoro on a Carolina rig, 1/0 short-shank hook for fiddlers (1/0-2/0 for shrimp).",
+          "parts": {
+            "0": {
+              "size": "20 lb",
+              "notes": null
+            },
+            "3": {
+              "size": "20 lb",
+              "length": "12-18 in",
+              "notes": null
+            },
+            "4": {
+              "size": "1/0",
+              "notes": null
+            }
+          }
+        },
+        {
+          "id": "saltstrong",
+          "label": "Salt Strong (combined)",
+          "for": "Salt Strong: 15-30 lb mono leader and a #1 live-bait hook. It gives no main line or leader length; the swivel is matched from the chart.",
+          "parts": {
+            "0": {
+              "size": null,
+              "notes": null
+            },
+            "2": {
+              "size": "Rated above 30 lb, e.g. SPRO Power Swivel #10 (35 lb)",
+              "sizeFrom": "chart",
+              "notes": null
+            },
+            "3": {
+              "type": "mono",
+              "label": "Mono leader",
+              "size": "15-30 lb",
+              "length": null,
+              "notes": null
+            },
+            "4": {
+              "size": "#1",
+              "label": "Live-bait hook + fiddler crab",
+              "notes": null
+            }
+          }
+        }
       ]
     },
     {
@@ -7665,6 +8006,27 @@
             "https://coastalanglermag.com/?p=7846"
           ]
         }
+      ],
+      "sizes": [
+        {
+          "id": "nelson",
+          "label": "Light fluoro (Nelson, combined)",
+          "for": "Nelson (Ft. Pierce): 20-30 ft of 20-30 lb fluoro, 'nearly invisible', and a #4 circle with a pilchard, greenie, sardine or finger mullet hooked through the lips. Main line, sinker and swivel are Rowley's.",
+          "parts": {
+            "3": {
+              "type": "fluoro",
+              "label": "Long fluorocarbon leader",
+              "size": "20-30 lb",
+              "length": "20-30 ft",
+              "notes": null
+            },
+            "4": {
+              "size": "#4",
+              "label": "Circle hook + live bait",
+              "notes": null
+            }
+          }
+        }
       ]
     },
     {
@@ -7878,6 +8240,41 @@
             "https://www.sportfishingmag.com/story/howto/fall-favorite-florida-keys-bonefish/",
             "https://hooked.tackledirect.com/shrimpin-bonefish"
           ]
+        }
+      ],
+      "sizes": [
+        {
+          "id": "tackledirect",
+          "label": "Braid version (Stanczyk, TackleDirect)",
+          "for": "TackleDirect's trip with Capt. Richard Stanczyk: 30 lb braid, 3/8 oz sinker, 50 lb SPRO barrel swivel, 3 ft of 25 lb fluoro, 3/0 hook.",
+          "parts": {
+            "0": {
+              "type": "braid",
+              "label": "Braided main line",
+              "size": "30 lb",
+              "notes": null
+            },
+            "1": {
+              "size": "3/8 oz",
+              "notes": null
+            },
+            "2": {
+              "size": "50 lb",
+              "sizeFrom": null,
+              "notes": "TackleDirect: 50 lb SPRO barrel swivel."
+            },
+            "3": {
+              "type": "fluoro",
+              "label": "Fluorocarbon leader",
+              "size": "25 lb",
+              "length": "3 ft",
+              "notes": null
+            },
+            "4": {
+              "size": "3/0",
+              "notes": null
+            }
+          }
         }
       ]
     },
