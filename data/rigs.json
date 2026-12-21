@@ -1851,13 +1851,9 @@
         {
           "title": "Rig Baits for Kingfish (Florida Sportsman, Terry Lacoss)",
           "url": "https://www.floridasportsman.com/editorial/rig-baits-kingfish/398932"
-        },
-        {
-          "title": "How to Build a Stinger Rig (FishTrack)",
-          "url": "https://fishtrack.com/article/how-to-build-a-stinger-rig"
         }
       ],
-      "verified": "Miller's numbers confirmed; FS confirms swivel is haywired at the leader top. Lacoss (FS): No. 3-5 wire, 18 in leader, 30 lb swivel, 3/0 nose hook, No. 4 4X treble. FishTrack: #3-#5 wire, 2/0-4/0 hook, haywire twists. Consistent.",
+      "verified": "Miller's numbers confirmed; FS confirms swivel is haywired at the leader top. Lacoss (FS): No. 3-5 wire, 18 in leader, 30 lb swivel, 3/0 nose hook, No. 4 4X treble.",
       "checks": [
         {
           "field": "regions",
@@ -2259,13 +2255,9 @@
         {
           "title": "Rigging Lures for Blue Marlin (Marlin Magazine, Capt. Bryan Toney)",
           "url": "https://www.marlinmag.com/rigging-lures-blue-marlin/"
-        },
-        {
-          "title": "The Single-Hook Cable Rig (FishTrack, Glen Booth)",
-          "url": "https://fishtrack.com/article/the-single-hook-cable-rig"
         }
       ],
-      "verified": "Whitaker numbers confirmed. Toney (Kona) runs heavier: 750 lb Momoi leader, 900 lb cable, 10/0-11/0 Dozer needle-eye, double crimps, ball-bearing swivel. FishTrack: 600-900 lb cable, heat shrink and chafe tube at the cable joint. The Baker thimble detail was not re-checked.",
+      "verified": "Whitaker numbers confirmed. Toney (Kona) runs heavier: 750 lb Momoi leader, 900 lb cable, 10/0-11/0 Dozer needle-eye, double crimps, ball-bearing swivel. The Baker thimble detail was not re-checked.",
       "checks": [
         {
           "field": "parts[1].size",
@@ -2277,10 +2269,9 @@
         },
         {
           "field": "parts[3].size",
-          "issue": "650 lb (400 lb small baits) per Whitaker; Toney 900 lb; FishTrack 600 lb minimum, 900 lb preferred.",
+          "issue": "650 lb (400 lb small baits) per Whitaker; Toney 900 lb.",
           "sources": [
-            "https://www.marlinmag.com/rigging-lures-blue-marlin/",
-            "https://fishtrack.com/article/the-single-hook-cable-rig"
+            "https://www.marlinmag.com/rigging-lures-blue-marlin/"
           ]
         },
         {
@@ -3975,7 +3966,7 @@
           "length": "",
           "notes": "Disputed: JYG Pro 5/0-7/0 single Kevlar assist (300 g+ jigs; gap must not exceed jig width); Tackle Room 9/0-10/0 heavy-gauge. Hook loops onto the solid ring at the head of the jig. No trebles on the tail.",
           "why": "Single top assist hook hooks well and tangles less than a double; skip bottom hooks around structure to avoid snags.",
-          "whySource": "https://fishtrack.com/article/how-to-rig-a-speed-jig"
+          "whySource": "https://jygprofishing.com/pages/how-to-rig-your-jig"
         },
         {
           "type": "jig",
@@ -3984,7 +3975,7 @@
           "length": "",
           "notes": "Tackle Room: 200-300 g (7-10 oz) to start, up to 400 g (14 oz) in strong current. JYG Pro: 200-400 g for AJ. Florida Sportsman: 3-4 oz on 180 ft wrecks, 6-9 oz on current-swept seamounts.",
           "why": "Metal jig flutters on the drop and darts on the lift; the split ring lets it swing freely off the solid ring.",
-          "whySource": "https://fishtrack.com/article/how-to-rig-a-speed-jig"
+          "whySource": "https://jygprofishing.com/pages/how-to-rig-your-jig"
         }
       ],
       "connections": [
@@ -4016,10 +4007,6 @@
         {
           "title": "Florida Sportsman - Xtra Big Amberjack Attack",
           "url": "https://www.floridasportsman.com/editorial/xtra_big_amber_jack_attack/396721"
-        },
-        {
-          "title": "FishTrack - How to Rig a Speed Jig",
-          "url": "https://fishtrack.com/article/how-to-rig-a-speed-jig"
         },
         {
           "title": "The Tackle Room - How to Catch Greater Amberjack: Deep Reef and Wreck Tactics",
@@ -4069,9 +4056,9 @@
         },
         {
           "field": "sources",
-          "issue": "Florida Sportsman and FishTrack were not re-opened (fetch budget). FishTrack gives only the solid ring/split ring layout, no numbers.",
+          "issue": "Florida Sportsman was not re-opened (fetch budget).",
           "sources": [
-            "https://fishtrack.com/article/how-to-rig-a-speed-jig"
+            "https://jygprofishing.com/pages/how-to-rig-your-jig"
           ]
         }
       ],
@@ -10363,7 +10350,7 @@
           "label": "Mono main line",
           "size": "200 lb",
           "length": "",
-          "notes": "200 lb mono over backing on 130-class reels (Capt. Corky Decker, FishTrack). FishTrack's Northeast article says anything under 80W class is too light for a true giant.",
+          "notes": "200 lb mono over backing on 130-class reels. Estimate: the article this came from was removed (its site does not allow reuse); not yet tied to a free source.",
           "why": "Heavy mono shock-absorbs the first run of a giant and resists chafe against the anchor line and other boats' gear."
         },
         {
@@ -10371,7 +10358,7 @@
           "label": "Balloon",
           "size": null,
           "length": "",
-          "notes": "FishTrack photo caption: baits are staggered using balloons. Balloon size, attachment method and stagger depths not given by any source read.",
+          "notes": "Baits staggered under balloons (estimate, source removed). Balloon size, attachment method and stagger depths not given by any source read.",
           "why": "Suspends the live bait at a set depth and lets you stagger several baits at different depths off an anchored boat."
         },
         {
@@ -10379,7 +10366,7 @@
           "label": "Clear fluorocarbon leader",
           "size": "130 lb",
           "length": "50 ft",
-          "notes": "Decker: 130 lb clear fluoro, 50 ft; wiped clean every hour. Other Cape Cod giant crews black out hardware with markers and clean leaders with alcohol (OTW Giant Tuna Fishing).",
+          "notes": "130 lb clear fluoro, about 50 ft (estimate, source removed). Other Cape Cod giant crews black out hardware with markers and clean leaders with alcohol (OTW Giant Tuna Fishing).",
           "why": "Long, clear 130 lb fluoro is hard for line-shy giants to see yet tough enough for a long fight."
         },
         {
@@ -10387,7 +10374,7 @@
           "label": "Live-bait hook + live mackerel",
           "size": "6/0-8/0",
           "length": "",
-          "notes": "Owner 6/0-8/0 live-bait hooks, buried in the bait's back; exposed hook can be painted with nail polish to match. Decker goes back and forth on circles and says hiding the hook matters more. Capt. Ryan Collins (Miss Loretta) uses an elastic bridle threaded through the bait instead of hooking the back.",
+          "notes": "6/0-8/0 live-bait hooks (estimate, source removed), buried in the bait's back; exposed hook can be painted with nail polish to match. Capt. Ryan Collins (Miss Loretta) uses an elastic bridle threaded through the bait instead of hooking the back.",
           "why": "Hook buried in the mackerel's back stays hidden from wary bluefin while the bait swims naturally."
         }
       ],
@@ -10412,14 +10399,6 @@
       ],
       "sources": [
         {
-          "title": "Targeting New England Giants (FishTrack)",
-          "url": "https://fishtrack.com/article/targeting-new-england-giants"
-        },
-        {
-          "title": "Northeast Bluefin Secrets (FishTrack)",
-          "url": "https://fishtrack.com/article/northeast-bluefin-secrets"
-        },
-        {
           "title": "Kite Fishing for Bluefin Tuna 101 (Patch, Capt. Ryan Collins)",
           "url": "https://patch.com/massachusetts/plymouth/kite-fishing-for-bluefin-tuna-101"
         },
@@ -10435,7 +10414,7 @@
         "live-bait",
         "kite"
       ],
-      "captain": "Capt. Corky Decker",
+      "captain": "Capt. Ryan Collins (kite version)",
       "boat": null,
       "photos": [
         {
@@ -10447,28 +10426,35 @@
           "original": "https://upload.wikimedia.org/wikipedia/commons/1/18/Bluefin-big.jpg"
         }
       ],
-      "verified": "FishTrack (Decker) re-read: 200 lb mono, 50 ft 130 lb clear fluoro, Owner 6/0-8/0 live-bait hooks, balloons stagger baits confirmed. OTW (Capt. Lou Defusco crew) supports fresh fluoro, cleaned leaders, hidden hooks/hardware; no balloon specs found anywhere.",
-      "notes": "Northeast Bluefin Secrets: 50-100 boats at anchor flying kites and drifting balloons off Stellwagen and Cape Cod's north side; boats east of the Cape drift. Live baits: mackerel, menhaden, live bluefish (bridled through the eye socket for kites/balloons), whiting in Cape Cod Bay. Kite version (Collins): 100 lb braid kite line, ball-bearing swivels on the line with braided drop lines to roller clips; Boston Big Game, Power Chute or Mega Mouth kites. Bluefin are federally regulated (HMS permit required); rules not verified here.",
+      "verified": "OTW (Capt. Lou Defusco crew) supports fresh fluoro, cleaned leaders, hidden hooks and hardware. Mono, fluoro and hook sizes are estimates waiting on a free source (the earlier source was removed on 2026-12-21 because its site does not allow reuse). No balloon specs found anywhere.",
+      "notes": "Off New England, many boats at anchor flying kites and drifting balloons off Stellwagen and Cape Cod's north side; boats east of the Cape drift. Live baits: mackerel, menhaden, live bluefish (bridled through the eye socket for kites/balloons), whiting in Cape Cod Bay. Kite version (Collins): 100 lb braid kite line, ball-bearing swivels on the line with braided drop lines to roller clips; Boston Big Game, Power Chute or Mega Mouth kites. Bluefin are federally regulated (HMS permit required); rules not verified here.",
       "checks": [
         {
           "field": "parts[1]",
           "issue": "Balloon size, attachment (rubber band/clip) and depths unknown.",
           "sources": [
-            "https://fishtrack.com/article/targeting-new-england-giants"
+            "https://onthewater.com/giant-tuna-fishing"
           ]
         },
         {
           "field": "connections[2]",
           "issue": "Leader-to-hook join unknown; crimp and chart sleeve are assumptions.",
           "sources": [
-            "https://fishtrack.com/article/targeting-new-england-giants"
+            "https://onthewater.com/giant-tuna-fishing"
           ]
         },
         {
           "field": "category",
           "issue": "Anchored balloon/kite live-bait fishing has no exact category; kept under trolling (offshore pelagic).",
           "sources": [
-            "https://fishtrack.com/article/targeting-new-england-giants"
+            "https://onthewater.com/giant-tuna-fishing"
+          ]
+        },
+        {
+          "field": "parts",
+          "issue": "Mono 200 lb, fluoro 130 lb x 50 ft and 6/0-8/0 hooks need a free source (earlier source removed 2026-12-21).",
+          "sources": [
+            "https://onthewater.com/giant-tuna-fishing"
           ]
         }
       ]
