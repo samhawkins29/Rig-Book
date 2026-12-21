@@ -7783,8 +7783,7 @@
               }
             ]
           },
-          "why": "Joins main line, sinker and leader at one point so the hook can't sit more than 4 in from the weight.",
-          "sizeFrom": "chart"
+          "why": "Joins main line, sinker and leader at one point so the hook can't sit more than 4 in from the weight."
         },
         {
           "type": "mono",
