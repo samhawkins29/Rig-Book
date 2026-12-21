@@ -1820,6 +1820,161 @@
    ]
   },
   {
+   "id": "albright",
+   "name": "Albright knot",
+   "aka": [
+    "Albright special"
+   ],
+   "kind": "line-to-leader",
+   "use": "Joins lines of very different size: braid or mono to a much heavier leader, or mono to single-strand wire.",
+   "match": [
+    "albright"
+   ],
+   "sources": [
+    {
+     "title": "Animated Knots by Grog",
+     "url": "https://www.animatedknots.com/albright-knot"
+    },
+    {
+     "title": "Take Me Fishing: How to tie an Albright knot",
+     "url": "https://www.takemefishing.org/how-to-fish/how-tie-fishing-knots/how-to-tie-an-albright-knot/"
+    },
+    {
+     "title": "NetKnots: Albright special",
+     "url": "https://www.netknots.com/fishing_knots/albright-special"
+    }
+   ],
+   "note": "About 10 wraps. Keep the wraps neat and side by side, and don't let them slide off the end of the loop when you tighten.",
+   "steps": [
+    {
+     "text": "Fold a loop in the heavier line (leader or wire). Pass about 10 in of the lighter line through the loop.",
+     "art": [
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M108 196 V64 C108 36 132 36 132 64 V196"
+      },
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M120 8 V150"
+      },
+      {
+       "k": "text",
+       "x": 168,
+       "y": 110,
+       "t": "10 in"
+      }
+     ]
+    },
+    {
+     "text": "Hold the three strands together. Wrap the lighter line's tag back over itself and both sides of the loop, about 10 times, working toward the bend of the loop.",
+     "art": [
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M108 196 V64 C108 36 132 36 132 64 V196"
+      },
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M120 8 V150"
+      },
+      {
+       "k": "coil",
+       "c": "a",
+       "x": 120,
+       "y1": 74,
+       "y2": 150,
+       "n": 10,
+       "w": 18
+      },
+      {
+       "k": "arrow",
+       "d": "M168 150 V84"
+      },
+      {
+       "k": "text",
+       "x": 172,
+       "y": 178,
+       "t": "10x"
+      }
+     ]
+    },
+    {
+     "text": "Pass the tag back out through the loop, on the same side it went in.",
+     "art": [
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M108 196 V64 C108 36 132 36 132 64 V196"
+      },
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M120 8 V150"
+      },
+      {
+       "k": "coil",
+       "c": "a",
+       "x": 120,
+       "y1": 74,
+       "y2": 150,
+       "n": 10,
+       "w": 18
+      },
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M138 74 C150 60 146 46 128 50 L112 54"
+      },
+      {
+       "k": "arrow",
+       "d": "M108 58 L72 66"
+      }
+     ]
+    },
+    {
+     "text": "Wet it. Pull the light line's standing part and tag to slide the wraps snug toward the bend, then pull all four ends hard. Trim both tags.",
+     "art": [
+      {
+       "k": "line",
+       "c": "b",
+       "d": "M110 196 V70 C110 52 130 52 130 70 V196"
+      },
+      {
+       "k": "line",
+       "c": "a",
+       "d": "M120 8 V110"
+      },
+      {
+       "k": "coil",
+       "c": "a",
+       "x": 120,
+       "y1": 72,
+       "y2": 110,
+       "n": 10,
+       "w": 14
+      },
+      {
+       "k": "arrow",
+       "d": "M80 70 V16"
+      },
+      {
+       "k": "arrow",
+       "d": "M80 140 V192"
+      },
+      {
+       "k": "text",
+       "x": 166,
+       "y": 64,
+       "t": "trim"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "cats-paw",
    "name": "Cat's paw (wind-on)",
    "aka": [
@@ -2953,12 +3108,12 @@
      ]
     },
     {
-     "text": "Melt the tag into a blob with a lighter. Test pull hard.",
+     "text": "Trim the tag close to the sleeve: on cable, flush, with no more than 1/16 in showing. Test pull hard.",
      "art": [
       {
        "k": "line",
        "c": "a",
-       "d": "M96 8 V150 C96 170 110 170 110 150 V88"
+       "d": "M96 8 V150 C96 170 110 170 110 150 V92"
       },
       {
        "k": "sleeve",
@@ -2968,15 +3123,16 @@
        "h": 40
       },
       {
-       "k": "blob",
-       "x": 110,
-       "y": 86
-      },
-      {
        "k": "eye",
        "x": 103,
        "y": 158,
        "r": 9
+      },
+      {
+       "k": "text",
+       "x": 150,
+       "y": 96,
+       "t": "trim"
       },
       {
        "k": "arrow",
@@ -2993,9 +3149,17 @@
     {
      "title": "Salt Water Sportsman: Crimping on mono and cable",
      "url": "https://saltwatersportsman.com/crimping-on-mono-and-cable"
+    },
+    {
+     "title": "The Tackle Room: How to crimp fishing leaders",
+     "url": "https://thetackleroom.com/blogs/news/how-to-crimp-fishing-leaders-step-by-step-for-wire-and-mono"
+    },
+    {
+     "title": "LeaderTec: Fishing leader crimping techniques",
+     "url": "https://leadertec.com/?p=1727"
     }
    ],
-   "note": "Double-barrel copper sleeves for 130 lb and under, oval aluminum for 150 lb and up (Sport Fishing). For cable, bury the tag inside the sleeve."
+   "note": "Aluminum sleeves are for mono and fluorocarbon only. On cable use brass or copper: aluminum corrodes against steel cable (Salt Water Sportsman, LeaderTec). On mono, one captain uses double-barrel copper for 130 lb and under and oval aluminum for 150 lb and up (Sport Fishing). Don't leave a bare wire tag: it cuts hands and line."
   }
  ]
 }
