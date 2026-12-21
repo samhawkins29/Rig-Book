@@ -65,6 +65,12 @@ Add an entry to the `rigs` array in `data/rigs.json`:
 
 - `connections` must have exactly one fewer entry than `parts`. The overview shows a
   "Data problem" box if not.
+- `sizes` (optional): the sizes people run, each one source's matched set. Each entry is
+  `{ "id", "label", "for", "parts": { "<index>": { "size", "length", "type", "label", "sizeFrom" } },
+  "connections": { "<index>": { ... } } }`, listing only what changes from the rig as written. `for` says
+  whose setup it is; every number must come from the rig's notes or checks, and swivels and crimp
+  sleeves that change are re-matched from the sizing chart (`"sizeFrom": "chart"`). The overview lists
+  them under "Sizes people run"; the hotspot map draws each set from a size drop-down.
 - `null` means unknown: the app shows **Not set** in orange. `""` means "does not apply" and
   is hidden.
 - `count` (optional) draws multiples, e.g. `"count": 2` for twin assist hooks.

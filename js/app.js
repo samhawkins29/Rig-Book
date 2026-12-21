@@ -338,8 +338,32 @@
         </div>
       </div>
       ${problems.length ? `<div class="warning"><strong>Data problem:</strong> ${problems.map(esc).join(' ')}</div>` : ''}
+      ${sizesListHtml(rig)}
       ${sourcesHtml(rig)}`;
     focusAfterRender = 'start-btn';
+  }
+
+  // "Sizes people run": rig.sizes is a list of matched sets, each one source's setup, written as changes to the
+  // rig's parts and connections by index ({ id, label, for, parts: { "4": { size, length } }, connections: {...} }).
+  // Shown as fold-outs listing what changes. The hotspot map draws each set with a size drop-down.
+  function sizesListHtml(rig) {
+    if (!rig.sizes || !rig.sizes.length) return '';
+    let html = '<section class="sizes"><h2>Sizes people run</h2>';
+    rig.sizes.forEach((sz) => {
+      const rows = [];
+      Object.keys(sz.parts || {}).forEach((k) => {
+        const p = rig.parts[Number(k)], o = sz.parts[k];
+        if (!p) return;
+        const bits = [o.size !== undefined ? o.size : p.size, o.length !== undefined ? o.length : p.length].filter(Boolean);
+        rows.push(`<li>${esc(o.label || p.label)}: <strong>${esc(bits.join(', '))}</strong>${o.sizeFrom === 'chart' ? ' <span class="matched">matched</span>' : ''}</li>`);
+      });
+      Object.keys(sz.connections || {}).forEach((k) => {
+        const c = Object.assign({}, rig.connections[Number(k)] || {}, sz.connections[k]);
+        rows.push(`<li>${esc(c.name || c.type || 'Connection')}${c.size ? `: <strong>${esc(c.size)}</strong>` : ''}</li>`);
+      });
+      html += `<details class="size-group"><summary>${esc(sz.label)}</summary>${sz.for ? `<p>${esc(sz.for)}</p>` : ''}<ul>${rows.join('')}</ul></details>`;
+    });
+    return html + '</section>';
   }
 
   // Where a rig came from: Samuel's own spec, or research with links.
