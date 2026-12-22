@@ -7292,6 +7292,13 @@
               "label": "Live-bait hook + fiddler crab",
               "notes": null
             }
+          },
+          "connections": {
+            "0": {
+              "type": "loop",
+              "name": "Split shot pinched on the line",
+              "notes": null
+            }
           }
         }
       ]
