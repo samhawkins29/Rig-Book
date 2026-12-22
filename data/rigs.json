@@ -1911,7 +1911,7 @@
           "type": "mono",
           "label": "Mono or fluorocarbon leader",
           "size": "up to 100 lb",
-          "length": null,
+          "length": "3-4 ft (8 ft on the traditional rig)",
           "notes": "Leader length not given in the primary source; others use 3-4 ft (HF Depot) or 8 ft (Florida Sport Fishing via BoatTest).",
           "why": "Rated leader the plug and hook ride on; mono or fluoro up to 100 lb handles tuna."
         },
@@ -7849,7 +7849,7 @@
           "type": "fluoro",
           "label": "Fluorocarbon leader",
           "size": "15-20 lb",
-          "length": null,
+          "length": "about an arm's length to 10 ft",
           "notes": "Adler: 15-20 lb fluoro. Rowland: 15 lb fluoro, one arm's length. Bradeen: 10 ft. Scotty Mark: no leader when fish are finicky.",
           "why": "Yellowtail have sharp eyes; light fluoro is hard to see, and lighter leader gets more bites.",
           "whySource": "https://tom-rowland-0tus.squarespace.com/blog/2015/6/29/florida-keys-yellowtail"
